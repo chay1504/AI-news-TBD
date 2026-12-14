@@ -16,6 +16,8 @@ order comes from the numbers in the titles. Confirm the order with upload dates.
 \* **03** has no number in its title. It is placed between 02 and 04 because it sits between them in the list you shared.
 \* **05a / 05b**: two videos say "05". 05b may really be week 06 and `vvVu4jzGXDw` week 07. Check the upload dates and correct this table.
 
+**Caption check (2026-12-14):** YouTube lists Telugu (`te`, `te-orig`) and English (`en`, `en-orig`) captions for Ep 06 (`vvVu4jzGXDw`). The captions exist, but YouTube blocks downloading them from cloud servers. Run `tools/fetch_transcripts.py` on a laptop instead.
+
 ## Title DNA, read straight from the titles (real data, not guessed)
 
 - **Formula from Ep 03 on:** `AI is <escalating state>` + alarm emoji + `| <series tag>`
