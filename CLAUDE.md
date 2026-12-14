@@ -1,0 +1,67 @@
+# AI-news-TBD: Weekly AI Updates script engine (Tech Boy Deepak)
+
+This repo turns a weekly dump of AI news research into **two shoot-ready scripts, one in
+Telugu and one in English**, written in the exact storytelling style of the TechBoyDeepak
+"AI Updates Week-NN" series. The style is captured as a 30-parameter "style DNA" taken from
+the series' own transcripts.
+
+## When the user drops AI news research → do this
+1. Load `skills/tbd-research-to-script/SKILL.md` and follow it step by step.
+2. It pulls in the other skills in order. The deliverable goes to
+   `scripts/YYYY-MM-DD-week-NN/te.md`, `en.md` and `notes.md`.
+3. Hard rule: **only facts from the research dump.** Gaps become `[CHECK: …]`. Never fill AI news from memory.
+
+## Skill index
+| # | Skill | Path | Use it for | DNA params |
+|---|---|---|---|---|
+| 0 | **Style DNA (master)** | `skills/tbd-style-dna/SKILL.md` | The 30 parameters, findings, rules and Voice card. Read first, always. | P01–P30 |
+| 1 | Research → script (**entry point**) | `skills/tbd-research-to-script/SKILL.md` | Full workflow from research dump to Telugu and English scripts | all |
+| 2 | Story architecture | `skills/tbd-story-architecture/SKILL.md` | Triage, running order, time budget, per-item beat sheet, open loops | P03 P04 P05 P07 P30 |
+| 3 | Hook, intro and title | `skills/tbd-hook-intro/SKILL.md` | Thesis, title, thumbnail text, cold open, intro | P01 P02 P29 |
+| 4 | Explainer craft | `skills/tbd-explainer-craft/SKILL.md` | Definitions, examples, "why it matters", comparisons, numbers, sources, opinion | P09–P16 |
+| 5 | Emotion and tonality | `skills/tbd-emotion-tonality/SKILL.md` | Emotional arc, emotion per item, hype ceiling, humour, stance on AI | P16 P23–P26 P28 |
+| 6 | Transitions and pacing | `skills/tbd-transitions-pacing/SKILL.md` | Bridges, sentence rhythm, WPM, runtime fitting | P06 P21 P27 |
+| 7 | Outro and CTA | `skills/tbd-outro-cta/SKILL.md` | Wrap-up, take, engagement question, CTA, sign-off | P08 |
+| 8 | Telugu script writer | `skills/tbd-telugu-script/SKILL.md` | Spoken Telugu-English code-mix, phrases, address, dialect, format | P17–P22 |
+| 9 | English script writer | `skills/tbd-english-script/SKILL.md` | Natural Indian-English version, phrase mapping, 1:1 sections | P17–P22 |
+| 10 | Script QA | `skills/tbd-script-qa/SKILL.md` | 28-point scorecard against the DNA, plus a sounds-like-him test | all |
+| 11 | Transcript ingest | `skills/tbd-transcript-ingest/SKILL.md` | Fetch or paste, clean and segment transcripts | — |
+| 12 | Style analysis | `skills/tbd-style-analysis/SKILL.md` | Method to extract or refresh the DNA from transcripts | all |
+
+`.claude/skills` is a link to `skills/`, so Claude Code also picks these up as project skills (e.g. `/tbd-research-to-script`).
+
+## The 30 parameters at a glance
+**A. Architecture:** P01 cold-open hook · P02 intro and series framing · P03 story selection and order · P04 time budget · P05 segment beat anatomy · P06 transitions · P07 retention devices · P08 outro and CTA
+**B. Explanation:** P09 context depth · P10 definition style · P11 examples and analogies · P12 "why it matters to you" · P13 comparisons · P14 numbers · P15 sources and certainty · P16 opinion and prediction
+**C. Language:** P17 Telugu–English code-mix · P18 signature phrases · P19 audience address · P20 rhetorical questions · P21 sentence rhythm · P22 register and dialect
+**D. Emotion and delivery:** P23 emotional arc · P24 emotion per news type · P25 hype calibration · P26 humour · P27 pacing and WPM · P28 stance on AI
+**E. Packaging:** P29 title–thumbnail–hook alignment · P30 visual and screen cues
+
+## Folder map
+| Path | What's in it |
+|---|---|
+| `transcripts/videos.md` | The 7 source episodes (IDs, titles, order) and the title DNA |
+| `transcripts/epNN-<id>.md` | Timestamped, segmented transcripts (one per episode) |
+| `transcripts/raw/` | Raw transcript JSON (machine-readable) |
+| `analysis/per-video/` | One DNA sheet per episode (`TEMPLATE.md` to copy) |
+| `analysis/stats.md` | Output of `tools/transcript_stats.py` (WPM, code-mix, pace, phrases) |
+| `analysis/phrase-bank.md` | Verbatim phrases by function, plus fixed English equivalents |
+| `analysis/glossary.md` | How each AI term was explained on air |
+| `analysis/cross-video-synthesis.md` | Parameter-by-parameter patterns across episodes |
+| `research/` | Weekly research dumps (input) |
+| `scripts/` | Weekly script output (`TEMPLATE.md` to copy) |
+| `tools/fetch_transcripts.py` | Fetch transcripts (run on a laptop) or import pasted ones |
+| `tools/transcript_stats.py` | Measure WPM, pace, code-mix and recurring phrases |
+
+## Current status
+- ✅ Skills, the 30-parameter framework, templates and tools are built.
+- ⏳ **Transcripts not yet in the repo.** YouTube blocks transcript downloads from cloud
+  servers. Add them with `skills/tbd-transcript-ingest/SKILL.md` (run the fetch script on a
+  laptop, or paste each video's "Show transcript" text). Then run `tbd-style-analysis` to fill
+  in the DNA.
+- Until then, scripts follow the `PROVISIONAL` rules and say so.
+
+## Team preferences
+- Telugu script format: _not chosen yet_. Options: Telugu script with English words in Latin
+  script (default), or full Roman Tenglish.
+- English script audience: _not chosen yet_ (pan-India English viewers vs a reference copy).
