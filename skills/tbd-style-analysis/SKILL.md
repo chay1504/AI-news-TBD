@@ -57,3 +57,11 @@ The English writer pulls from the meaning column, never from a word-for-word tra
 - No `PROVISIONAL` line is left unconfirmed or uncorrected.
 - The Voice card and phrase bank are filled in.
 - The status table at the top of the DNA file is updated.
+
+## Adding a new episode later
+1. Ingest it with `skills/tbd-transcript-ingest/SKILL.md` (json3 → restore_english → markers).
+2. Re-run `python3 -I tools/transcript_stats.py transcripts/ep*.md --out analysis/stats.md`.
+3. Write `analysis/per-video/epNN.md` from the template (the 7 existing sheets show the depth expected).
+4. Update the side-by-side tables in `analysis/cross-video-synthesis.md`. Change a DNA rule only
+   when the new episode moves a pattern's confidence, or shows a format change (latest wins).
+5. Add new phrases to the phrase bank and new on-air definitions to the glossary.

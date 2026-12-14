@@ -11,9 +11,10 @@ lives in the details.
 ## 0. Load
 1. `skills/tbd-style-dna/SKILL.md`: the Voice card first, then any parameter you need.
 2. `analysis/phrase-bank.md` and `analysis/glossary.md` (if they exist yet).
-3. Check the DNA status table. **If findings are still pending**, tell the user in one line
-   that the script follows the provisional style framework, not the measured DNA, and
-   continue anyway.
+3. Read 2 minutes of `transcripts/ep06-*.md` to get his voice in your ear (EP05b and EP06 are
+   the current format).
+4. Find the last episode's title state in `transcripts/videos.md` and `scripts/` so the new
+   one escalates and doesn't repeat.
 
 ## 1. Intake
 - Save the research dump as is to `research/YYYY-MM-DD-week-NN.md`, with no edits.
@@ -34,6 +35,8 @@ Pick the thesis → 3 titles → 3 thumbnail texts → hook → intro.
 ## 4. Body (`tbd-explainer-craft` + `tbd-emotion-tonality` + `tbd-transitions-pacing`)
 Write each item from its beat sheet: definitions and examples from explainer-craft,
 emotion and hype level from emotion-tonality, bridges and rhythm from transitions-pacing.
+Place the mid-video subscribe ask after item 3–6 (`tbd-outro-cta`). If the research has a tool
+the team can demo, end the body with the demo and promise it in the hook.
 
 ## 5. Outro (`skills/tbd-outro-cta/SKILL.md`)
 

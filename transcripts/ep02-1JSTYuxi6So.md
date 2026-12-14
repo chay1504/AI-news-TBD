@@ -8,10 +8,25 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open) | 00:00 | 01:03 | Teaser montage (shock claim first): 1 fresh line "ఇప్పటి నుంచి AI ని AI అని పిలవద్దంట SI అని పిలవాలంట" + 7 soundbites lifted from the body (SI, Trump "enemy" post, Janhvi Kapoor, spy device, AI out of control, Musk vs Ambani) + 1 news clip; closes "let's dive into the video." · shock/alarm |
+| CLIP (inside HOOK): English news report on the OpenAI listening device | 00:28 | 00:38 | Not his voice. "Open aiping on the company open ai at the last gpటలింగ్ device inside an executive conference at headquarters" [ASR?] |
+| INTRO (greeting, series framing) | 01:03 | 01:31 | "welcome to AI tech news." No week number, no item count; explains the Friday plan and why two weeks are covered · warm/earnest |
+| CTA (inside INTRO): like + subscribe | 01:15 | 01:31 | "90% of the viewers మన page ని subscribe చేసుకోవట్లేదు ... please do like please do subscribe let's go" |
+| NEWS 1 — US govt (Trump): call AI "SI" (super intelligence), CEO pledge, SI force, public wants guardrails | 01:31 | 03:43 | hero 132 s · intrigue then concern |
+| NEWS 2 — OpenAI: insider planted a spy device in HQ, traced by OpenAI's own AI | 03:43 | 06:14 | hero 151 s · suspense (thriller) |
+| NEWS 3 — Google: Gemini 4 Argon launch and benchmark claims | 06:14 | 07:29 | hero 75 s · scepticism; opens the "US new models" cluster |
+| NEWS 4 — Meta: "wonder" and "wonderful", its first frontier models | 07:29 | 08:20 | quick 51 s · curiosity + scepticism; screen cue (benchmark chart) |
+| NEWS 5 — OpenAI (CFO Sarah Friar): model solved the Navier-Stokes maths problem | 08:20 | 09:38 | hero 78 s · awe, then doubt (no proof) |
+| NEWS 6 — OpenAI: ads inside ChatGPT while an image generates | 09:38 | 10:27 | quick 49 s · curiosity (money) |
+| NEWS 7 — Anthropic: internal agent sent a false murder tip to Philadelphia police | 10:27 | 11:50 | hero 83 s · alarm (fear peak of the episode) |
+| MID-VIDEO CTA: comment prompt | 11:45 | 11:50 | "అసలు ఈ AI threatఆ లేకుంటే అసలు ఏం జరుగుతుందో మీ opinion ఏందో comments లో కూడా చెప్పండి" |
+| NEWS 8 — OpenAI: three safety researchers fired for leaking | 11:50 | 12:27 | quick 37 s · concern |
+| NEWS 9 — China: DeepSeek + Huawei; Chinese models about 3% behind US | 12:27 | 12:55 | quick 28 s · neutral |
+| NEWS 10 — Elon Musk vs Ambani: Starlink kept out of India (not an AI story) | 12:55 | 14:49 | hero 114 s · drama/debate, no verdict |
+| PLUG (inside NEWS 10): his own Instagram reel as social proof | 13:04 | 13:08 | "దాని మీద నేను Instagram లో కూడా reel post చేసిన almost అది 7 లక్షల మంది చూస్తున్నారు" |
+| MID-VIDEO CTA: opinion poll on Starlink | 14:26 | 14:49 | "అసలు ఈ Star link గురించి మీ opinion ఏంది? మీరేమనుకుంటున్నారు Starlink Indiaకి రావడం correctఆ కాదా" |
+| NEWS 11 — India: AI-morphed Janhvi Kapoor video goes viral, NTR reacts | 14:49 | 15:55 | hero 66 s · concern, then moral outrage + empathy |
+| OUTRO / CTA | 15:55 | 16:51 | Sign-off: "keep supporting keep learning thank you so much signing off tech Boy Deepak" |
 
 ## Transcript
 
@@ -413,7 +428,7 @@
 [12:46] models కూడా race తో ఇంకా fast గా
 [12:48] వెళ్తున్నాయని Bloomberg intelligence
 [12:49] document చెప్పింది. దాంతో పాటుగా
-[12:51] వీళ్ళు Alibaba Claude మీద work
+[12:51] వీళ్ళు Alibaba cloud మీద work
 [12:52] చేస్తున్నారు. అలా different things మీద
 [12:54] China వాళ్ళు కూడా work చేస్తున్నారు. so
 [12:56] ఇప్పుడు India గురించి మాట్లాడుకుంటే

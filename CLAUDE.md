@@ -42,7 +42,9 @@ the series' own transcripts.
 |---|---|
 | `transcripts/videos.md` | The 7 source episodes (IDs, titles, order) and the title DNA |
 | `transcripts/epNN-<id>.md` | Timestamped, segmented transcripts (one per episode) |
-| `transcripts/raw/` | Raw transcript JSON (machine-readable) |
+| `transcripts/raw/` | Raw caption JSON with word timings (`raw/json3/` holds the original YouTube files) |
+| `transcripts/asr/` | Exact captions as YouTube wrote them (English words still in Telugu letters) |
+| `transcripts/te-en-wordmap.json` | Caption word → what he said (English restored), plus phrase fixes |
 | `analysis/per-video/` | One DNA sheet per episode (`TEMPLATE.md` to copy) |
 | `analysis/stats.md` | Output of `tools/transcript_stats.py` (WPM, code-mix, pace, phrases) |
 | `analysis/phrase-bank.md` | Verbatim phrases by function, plus fixed English equivalents |
@@ -50,16 +52,20 @@ the series' own transcripts.
 | `analysis/cross-video-synthesis.md` | Parameter-by-parameter patterns across episodes |
 | `research/` | Weekly research dumps (input) |
 | `scripts/` | Weekly script output (`TEMPLATE.md` to copy) |
-| `tools/fetch_transcripts.py` | Fetch transcripts (run on a laptop) or import pasted ones |
-| `tools/transcript_stats.py` | Measure WPM, pace, code-mix and recurring phrases |
+| `tools/fetch_transcripts.py` | Import transcripts: YouTube json3 captions, pasted text, or a direct fetch |
+| `tools/restore_english.py` | Rebuild the reading copies from raw captions with the word map |
+| `tools/transcript_stats.py` | Measure WPM, pace, pauses, code-mix, section timings and recurring phrases |
 
-## Current status
-- ✅ Skills, the 30-parameter framework, templates and tools are built.
-- ⏳ **Transcripts not yet in the repo.** YouTube blocks transcript downloads from cloud
-  servers. Add them with `skills/tbd-transcript-ingest/SKILL.md` (run the fetch script on a
-  laptop, or paste each video's "Show transcript" text). Then run `tbd-style-analysis` to fill
-  in the DNA.
-- Until then, scripts follow the `PROVISIONAL` rules and say so.
+## Current status (2026-12-14)
+- ✅ All 7 episode transcripts are in `transcripts/` (timestamped, Telugu with English words in
+  English letters, section markers filled).
+- ✅ Every episode is analysed on all 30 parameters (`analysis/per-video/`), merged in
+  `analysis/cross-video-synthesis.md`, and the measured rules are in `skills/tbd-style-dna/SKILL.md`
+  (Findings, Rules, Confidence, Voice card). Every craft and language skill uses the measured values.
+- Headline numbers: 175 WPM · ≈39% English words · Telangana verb forms · 9–11 news segments ·
+  60–75 s teaser-montage hook · mid-video subscribe ask · fixed sign-off.
+- To add a new episode, follow `skills/tbd-transcript-ingest/SKILL.md`, then the "Adding a new
+  episode" section of `skills/tbd-style-analysis/SKILL.md`.
 
 ## Team preferences
 - Telugu script format: _not chosen yet_. Options: Telugu script with English words in Latin

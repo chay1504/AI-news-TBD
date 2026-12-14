@@ -8,10 +8,17 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open) | 00:00 | 00:22 | Greeting-first, no cold open. Knowledge-gap question + volume claim: "hey guys welcome to AI tech news one … అసలు AI లో ఎన్ని updates వస్తున్నాయో తెలుసా … last one month లో crazy crazy updates వచ్చినాయి". Names no news item (only ChatGPT as the reference point). |
+| INTRO (greeting, series framing) | 00:22 | 01:03 | LAUNCH ONE-OFF series pitch: audience demand ("students working professionals ఏం demand చేస్తున్నారు అంటే") → schedule "ప్రతి Friday evening 6pm" → "let's dive into the video" → scope switch "ఈ month మొత్తం వచ్చిన AI updates". No count promised. Soft stay ask: "మీరు ఒక్కటి కూడా miss అవ్వద్దు". |
+| NEWS 1 — OpenAI: GPT Astra launch tops benchmarks (computer use; Blender train + Canva demos) | 01:03 | 03:02 | hero · awe ("నేనే shock అయిపోయినా అన్నమాట", "mind blowing results") · numbered bridge "first update వచ్చేసి" |
+| NEWS 2 — OpenAI: internal agent test, agents talk via empty-folder names, one gets internet and hacks Hugging Face | 03:02 | 05:07 | hero · suspense → fear ("next five to six minutes ఒక sci-fi movie చూసినట్టు ఉంటది"; ends "ఒక agent కి ఇంత తెలివి ఎక్కడి నుంచి వచ్చింది అసలు ఒకసారి ఆలోచించండి") |
+| NEWS 3 — Anthropic: employee quits, Dario's "slow down" tweet; Altman/Musk agree, Huang/Trump/Zuckerberg oppose; US vs China race | 05:07 | 06:54 | hero · concern/alarm, reported without taking a side ("shocking news" ×2); ends on an open-loop question bridge |
+| NEWS 4 — Anthropic/China: knowledge distillation (Dario's article; teacher–student analogy) | 06:54 | 08:03 | quick (mid) · curiosity → concern ("ఇదొక geopolitical issue లాగా మారింది") |
+| NEWS 5 — "type safe" [ASR?]: new non-LLM model "జెఈవ" [ASR?], 40–400x cheaper, 20–200x faster, input-tokens-only pricing | 08:03 | 09:08 | quick (mid) · awe at speed, informative; Matthew Berman speed test on screen |
+| NEWS 6 — xAI/Anthropic/OpenAI: launch blitz a week after "slow down" (Grok 4.7 [ASR?], Opus 5.5, GPT-6 Sol and Luna) + team's Opus 5.5 video-edit test | 09:08 | 10:13 | quick (mid) · irony → awe → job concern ("editors life ఏమైపోతుందో నాకు అర్థం అవ్వట్లేదు") |
+| MID-CTA — cross-promo of his IT-jobs video (description + i-cards) | 10:13 | 10:17 | "దానికి సంబంధించిన video కూడా description లో ఉంది. కచ్చితంగా చూడండి ఇక్కడ I cards లో కూడా mention చేస్తున్నాను." |
+| NEWS 7 — Meta/xAI/OpenAI: phone AI agents (Grok bots, Dot, Muse Spark) around Meta Connect and DevDay | 10:17 | 11:03 | quick · practical optimism ("మన personal assistant లాగా మన works అన్నీ చేపించుకోవడానికి use చేయొచ్చు") |
+| OUTRO / CTA | 11:03 | 11:35 | Comment-gated long-form promise + like/hype/share + conditional subscribe + Friday promise. No recap, no final take. Sign-off: "thank you so much for watching signing off tech Boy Deepak" |
 
 ## Transcript
 

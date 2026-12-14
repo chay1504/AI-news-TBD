@@ -3808,6 +3808,38 @@
   [
    "\\bsigning of\\b",
    "signing off"
+  ],
+  [
+   "\\bAlibaba Claude\\b",
+   "Alibaba cloud"
+  ],
+  [
+   "\\bClaude (?=లో train)",
+   "cloud "
+  ],
+  [
+   "\\bAzure Claude ఆ Claude teams\\b",
+   "Azure cloud ఆ cloud teams"
+  ],
+  [
+   "\\bClaude of Duty\\b",
+   "Call of Duty"
+  ],
+  [
+   "\\bClaude server\\b",
+   "cloud server"
+  ],
+  [
+   "\\b(Claude|system|laptop) of (?=లో|అయి)",
+   "\\1 off "
+  ],
+  [
+   "\\blay of\\b",
+   "layoff"
+  ],
+  [
+   "(?<=\\s)of (?=చేస)",
+   "off "
   ]
  ],
  "_about_phrase_fixes": "Regex fixes applied per line after the word swap, for names the recognizer split across two words."

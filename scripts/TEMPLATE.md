@@ -1,38 +1,56 @@
 # AI Updates Week-NN — <Telugu | English> script
 
-Date: YYYY-MM-DD · Target runtime: mm:ss · Estimated runtime: mm:ss (words ÷ WPM)
-Thesis: AI is <state>
+Date: YYYY-MM-DD · Target runtime: mm:ss · Words: ____ · Estimated runtime: mm:ss (words ÷ 175 Telugu / 165 English)
+Title: AI is <state> <‼️|🚨> | AI Updates Week-NN
 Research: `research/YYYY-MM-DD-week-NN.md`
 
 ---
 
-## HOOK (0:00–0:xx) · emotion: … · ~__ words
-<one spoken sentence per line>
+## HOOK (0:00–~1:10) · shock/wonder · 6–9 teasers · ~160–220 words
+<teaser 1: reported shock (-అంట) or "అసలు … ఏంటి?">
+(sting)
+<teaser 2>
+[CLIP: … (optional, 3–10 s)]
+…
+<closer: "ఇదంతా just one week లోనే జరిగింది…" or a demo promise>
+ఇక మొదలెడదామా? let's go.
 
-## INTRO (0:xx–0:xx) · ~__ words
+## INTRO · 10–25 s · ~30–70 words
+welcome back to AI news featuring Tech Boy Deepak.
+<one FOMO or "interesting" line>
 
-## NEWS 1 — <Company>: <what> · HERO · emotion: … · ~__ s / __ words
-[VISUAL: …]
-<headline line>
+## NEWS 1 — <Company>: <what> · HERO · emotion: … · ~110 s / ~320 words
+[ON SCREEN: …]
+<bridge + headline: "so first news వచ్చేసి…">
 <context>
 <what's new>
-<definition / how it works>
+<definition>
+<number, restated with "అంటే">
 <example>
-<why it matters to you>
-<reaction / opinion>
+<twist (optional)>
+<his take>
+<"you" line: ఎవరైతే … వాళ్ళకి …>
+<closer: "అదన్నమాట <Company> నుంచి update.">
 
-## NEWS 2 — … · QUICK · ~__ s
-<bridge>
-…
+## NEWS 2 — … · STANDARD · ~80 s
 
-## OUTRO / CTA · ~__ words
-<loop payoff>
-<wrap + take>
-<engagement question>
-<CTA>
-<next-week tease>
-<sign-off, verbatim>
+## NEWS 3 — … · QUICK · ~50 s
+
+## MID-VIDEO CTA · 15–25 s (after item 3–6)
+video middle లో interrupt చేస్తున్నందుకు sorry. … please support.
+
+## NEWS n …
+
+## DEMO (optional) · 2–4 min
+
+## OUTRO · 25–40 s · ~75–115 words
+so ఇదన్నమాట ఈ week AI news.
+<one takeaway or prediction>
+<Friday evening 6:30 line>
+thank you so much for watching, signing off, Tech Boy Deepak.
 
 ---
 ### [CHECK] list
 - [ ] …
+### Open loops (set-up → pay-off)
+- [ ] hook teaser 1 → NEWS _

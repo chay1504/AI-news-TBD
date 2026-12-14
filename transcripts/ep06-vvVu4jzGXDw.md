@@ -8,10 +8,31 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open, part 1) | 00:00 | 00:32 | Teaser montage, separately recorded (not lifted from the body). Opens on a fragment "exponential growth rate." [ASR?/probable clip], then "Elon Musk already singularity లో ఉన్నామంటున్నాడు. అసలు ఈ singularity అంటే ఏంటి?" (question hook). 3.3 s cut at 00:10 |
+| CLIP — Elon Musk (in hook) | 00:32 | 00:34 | English, other voice: "Universal epic income in 5 to 10 years is my prediction." Not his voice |
+| HOOK (cold open, part 2) | 00:34 | 01:20 | Rest of the montage (Claude/Google products, ChatGPT "నానా బూతులు" tease [never paid off], real-estate agent, Claude explore, prompting question, Nano Banana 3) + open loop "video last లో ఈ Nano Banana 3 అసలు ఎలా work చేస్తదో three minutes tutorial కూడా చూపిస్తా. అస్సలు miss అవ్వకండి." ~4 s sting/cut at 01:16 |
+| INTRO (greeting, series framing) | 01:20 | 01:30 | "ఈసారి కూడా many papers [ASR?] తో వచ్చిన ఈ week మొత్తం AI news ని cover చేసినా… videoని last వరకు చూడండి. welcome back to AI news featuring tech Boy Deepak on screen action [ASR?]." No week number, no item count. (End 01:30 = last word of the 01:29 line, from raw word timings) |
+| INTRO GRAPHIC / title music (no captions) | 01:30 | 02:17 | 47 s with zero caption events in the raw json3: no speech. Not a sponsor (no brand named anywhere) and not a clip (English clips get captioned, cf. 00:32). Same slot as EP05b's [సంగీతం] block at 01:12–01:55. Confirm visually |
+| NEWS 1 — Elon Musk (Tim Pool podcast): "we are in singularity" + universal "epic"/high income | 02:17 | 05:46 | hero, 209 s · awe/wonder, hedged at the end ("Elon Musk prediction మాత్రమే") → leans yes · ends with comment ask |
+| NEWS 2 — Infosys founder Narayana Murthy: "turn AI from job eliminator to job creator" | 05:46 | 07:57 | hero, 131 s · reassurance + India pride; advice to companies, freshers, students. Hard cut into CTA |
+| CTA (mid-video) — subscribe, "50k by December 31" | 07:57 | 08:20 | "video middle లో interrupt చేస్తున్నందుకు sorry. 90% of the viewers…" · humble request |
+| NEWS 3a — Google: Gemini agent → new "Minis" (AI colleague with its own email/drive) | 08:20 | 09:42 | mid, 82 s · interest/utility ("చాలా interesting గా ఉంది") · his item no. "third update" |
+| NEWS 3b — Google: Gemini 4 Live voice agent (0.34 s reply, live translation) | 09:42 | 10:54 | mid, 72 s · excitement + prediction ("text చేసే రోజులు పోయినాయి") |
+| NEWS 3c — Google: Nano Banana 3 launched (tease, tutorial deferred) | 10:54 | 11:14 | quick, 20 s · hype ("crazy crazy update", "మీరు కూడా shock అవుతారు"); re-arms the end-tutorial open loop |
+| NEWS 4a — OpenAI: ChatGPT Live voice | 11:14 | 12:08 | quick, 54 s · anticipation/prediction · his "news four" · comment ask |
+| NEWS 4b — OpenAI: ChatGPT real-estate agent/plugin | 12:08 | 13:36 | mid, 88 s · curiosity ("నాకు నిజంగా interesting గా అనిపించింది") + strategy read |
+| NEWS 5a — Anthropic: Claude Explore (tool marketplace for teams) | 13:36 | 15:15 | mid, 99 s · practical/helpful · unnumbered "next news" |
+| NEWS 5b — Anthropic: Boris Cherny prompting advice + "harness audit" | 15:15 | 17:10 | mid, 115 s · caution → mentor advice ("చాలా జాగ్రత్తగా వినండి") |
+| NEWS 6 — Anthropic: PhD student uses Claude to find a hidden dwarf ("ninth") planet | 17:10 | 19:21 | hero, 131 s · awe peak ("ఇది నిజమేనా అనిపించింది") → personal endorsement of Claude with prices · his "news number six" |
+| CTA (mid-video) — plug of his "Claude master class" video | 19:21 | 19:36 | "almost 30,000 members చూసినారు" |
+| NEWS 7 — AI solves the 160-year Riemann problem + a 60-year problem; benchmarks explained | 19:36 | 20:31 | quick, 55 s · awe + uncertainty ("AI ఎక్కడిదాకా తీసుకెళ్తాదో తెలియదు") · callback to NEWS 1 · his "news seven" |
+| CTA (mid-video) — Google form for content suggestions | 20:31 | 20:51 | "description లో ఒక Google form పెడుతున్నాం" |
+| NEWS 8 — Google: Nano Banana 3 tutorial, set-up (Gemini access, Jio SIM offer) | 20:51 | 21:23 | hero (whole tutorial 402 s) · pay-off of the 01:11 open loop · screen recording starts 21:08 |
+| NEWS 8.1 — Nano Banana feature 1: photo templates ("direct Flash") | 21:23 | 22:05 | demo · "prompt… చెప్పాల్సిన అవసరం లేదు" |
+| NEWS 8.2 — feature 2: image → layers, edit one layer (T-shirt colour) | 22:05 | 24:35 | demo · voice-dictated prompt "change this color to red color T shirt." (his voice) · playful |
+| NEWS 8.3 — feature 3: move objects in an image (sofa, table, light) | 24:35 | 25:42 | demo · "నాకు నచ్చిన feature ఇదే" |
+| NEWS 8.4 — reveal of the three results + recap | 25:42 | 27:33 | demo · delight ("ఒక game ఆడుకోవచ్చు") · "మీకు నచ్చింది అనుకుంటున్నా." |
+| OUTRO / CTA | 27:33 | 27:55 | "ఇదన్నమాట ఈ రోజుకి AI news… కచ్చితంగా Friday evening 6:30 కి మన channel లో ఒక video పడతది… thank you so much for watching signing off tech Boy Deepak." |
 
 ## Transcript
 

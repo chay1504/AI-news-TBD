@@ -1,58 +1,75 @@
 ---
 name: tbd-story-architecture
-description: Select, rank, order and time-budget the week's AI news items, and lay out each item's internal beat structure in Tech Boy Deepak's style (DNA P03, P04, P05, P07, P30). Use when turning a research dump into a running order and segment skeletons.
+description: Select, rank, order and time-budget the week's AI news items, and lay out each item's beat structure in Tech Boy Deepak's measured style (DNA P03, P04, P05, P07, P30). Use when turning a research dump into a running order and segment skeletons.
 ---
 
 # Story architecture: selection, order, time budget and beats
 
-Read first: `skills/tbd-style-dna/SKILL.md` → P03, P04, P05, P07, P30.
+Read first: `skills/tbd-style-dna/SKILL.md` → P03, P04, P05, P07, P30. Numbers come from 7
+episodes; see "Numbers at a glance" in that file.
 
 ## 1. Triage the research dump
 For every candidate item, fill in one row:
 
-| # | Item (company: what) | Category | Source/date confirmed? | Stakes for viewer (students / jobs / India / everyone) | Wow factor 1–5 | Visual available? | Hero or quick |
+| # | Item (company: what) | Category | Source/date confirmed? | Who is affected (students / IT jobs / India / everyone) | Wow 1–5 | Visual/clip? | Hero / standard / quick |
 |---|---|---|---|---|---|---|---|
 
-- **Category** comes from P03 (model launch, product feature, robotics, policy/legal,
-  funding/money, India-specific, celebrity/deepfake/misuse, jobs/careers, free tool).
-- **Drop** anything whose source or date can't be confirmed from the research, or that is
-  older than the episode's week. If a story is big but unconfirmed, keep it only as a clearly
-  labelled rumour (see P15).
-- **Hero vs quick**: use the hero:quick ratio measured in P04. Until it is measured, use
-  `PROVISIONAL`: about 3–4 hero items and the rest quick (a "13+ updates" episode is mostly quick).
+- **Category** (P03): frontier model launch · product/tool you can use · AI safety or rogue-AI
+  incident · security breach or hack · money (IPO, valuation, funding, layoffs) · corporate
+  scandal · geopolitics (US vs China) · India story · robotics · science/health · celebrity CEO
+  statement.
+- **His usual cast:** OpenAI, Anthropic/Claude, Google/Gemini, Meta, xAI/Musk, Nvidia, Microsoft,
+  Chinese labs. Non-AI tech stories qualify if they are big and touch security or money (EP04
+  Binance hack).
+- **Drop** anything with no confirmable source or date. A big unconfirmed story stays only as a
+  labelled rumour (P15: "talk వచ్చింది", "reports ప్రకారం").
+- **Fold** small follow-ups into a parent item ("దాంతో పాటుగా వీళ్ళు X అని ఒకటి launch చేశారు").
 
-## 2. Running order
-Apply the order logic measured in P03. Until it is measured, use this `PROVISIONAL` default,
-which matches the escalating-thesis titles:
-1. **Opener**: the item that proves the title's thesis (the hook pays it off).
-2. **Momentum block**: fast quick items, varied categories, no two from the same company back to back.
-3. **Mid-video peak**: a second hero item around the middle, to stop drop-off.
-4. **Practical block**: free tools and student-useful items (fits the brand's "useful" promise).
-5. **Closer**: the most emotional or forward-looking item. Set it up as an open loop early (P07).
+## 2. How many and how big (P04)
+- **9–11 segments.** That is 3–5 hero items, 3–5 standard and 2–4 quick.
+- **Hero 100–125 s** (≈290–360 words) · **standard 75–90 s** (≈220–260) · **quick 40–60 s** (≈120–170).
+- Hook 60–75 s · intro 10–25 s · mid-video CTA 15–25 s · outro 25–40 s.
+- Body 13–18 min. A demo or tutorial (optional, newest format) adds 2–4 min at the end.
+- Words = seconds × 175 ÷ 60. Write the word budget per section in the script header.
 
-## 3. Time budget
-Fill in from the P04 baselines: hook __ s · intro __ s · hero item __ s · quick item __ s ·
-outro __ s · target runtime __ min. Convert to words with the WPM from P27
-(words = seconds × WPM ÷ 60). Write the per-section word budget into the script header.
+## 3. Running order (P03)
+1. **Opener**: the most alarming or viral item, the one that hook line 1 is about. Number it:
+   "first news వచ్చేసి…".
+2. **Hero items in the first half.** EP05b put all three hero items first.
+3. **India story** goes 2nd, framed as "మన home" (EP06), or near the end after "ఇప్పటి వరకు మనం
+   America నుంచి వచ్చిన updates విన్నాం…" (EP02).
+4. **Company clusters**: same-company items sit together ("Google నుంచి second update…").
+5. **Alternate tension and calm** (P23): never two alarm items back to back. Put one fear or
+   unease peak after the midpoint.
+6. **Mid-video CTA** after item 3–6 (P08).
+7. **Closer**: good news, a breakthrough, or a useful tool, then the demo if there is one.
+8. Use 1–2 **cause chains** (item B happened because of item A) to bridge without a number.
 
-## 4. Beat sheet for each item (P05)
-Use the beat order measured in P05. Until it is measured, use this skeleton:
-
+## 4. Beat sheet per item (P05)
 ```
-[NEWS n: <Company>: <what>]  (hero | quick)  target __ s / __ words
-1. Headline line: one sentence; the "what" in plain words
-2. Who/context: one line of backstory (P09), only if the viewer needs it
-3. What's new: the concrete change (feature, number, date)
-4. How it works / definition: only for hero items (P10)
-5. Example: a relatable scenario (P11)
-6. Why it matters to YOU (P12)
-7. Reaction / opinion: one line (P16, emotion from P24)
-8. Bridge to next item (P06)
-[VISUAL: …] cues wherever a screen or demo is available (P30)
+[NEWS n — <Company>: <what>]  (hero | standard | quick)  target __ s / __ words  · emotion: <P24>
+1. Bridge + headline: "next update వచ్చేసి <Company> నుంచి అన్నమాట. <Company> వాళ్ళు X అని ఒకటి launch చేసినారు."
+2. Context (hero only, 2–4 sentences): "అసలు ఏం జరిగింది అంటే…" / "ఇన్ని రోజులు … కానీ ఇప్పుడు…"
+3. What's new: "X speciality ఏంటి అంటే…" / "X ఏం చేస్తది అంటే…"
+4. Definition (P10): "so basic గా X అంటే ఏంటి అంటే…" or an inline "X అంటే Y"
+5. Number (P14): one number, restated with "అంటే"
+6. Example (P11): "మీరు … అనుకోండి" / human days vs AI hours
+7. Twist (optional): "కానీ twist ఏంటి అంటే…"
+8. His take (P16): "దీని నుంచి నాకేం అర్థమయింది అంటే…" (1–3 sentences)
+9. You line (P12): "ఎవరైతే … ఉన్నారో వాళ్ళకి…" + an action, and whether it reaches India
+10. Closer: "అదన్నమాట <Company> నుంచి update." → next bridge
+[ON SCREEN: …] for B-roll (not narrated) · [CLIP: …] for clips · 1–3 spoken screen cues per episode
 ```
-Quick items compress to: Headline → What's new → Why it matters / reaction → Bridge.
+- **Standard items** drop the twist and shorten the context.
+- **Quick items:** 1 → 3 → one example or definition → 10. No opinion needed.
+- Every hero item ends on his take or a "you" line, never on a bare fact.
 
 ## 5. Retention plan (P07)
-- Plan at least one open loop: set it up in the intro or first third, pay it off late.
-- Mark where each loop is set up and paid off in the script margin.
-- Add a pattern interrupt about every __ s (fill from P07; `PROVISIONAL` 60–90 s).
+- **Open loops:** each hook teaser is an open loop. List set-up → pay-off times in notes; all must close.
+- **Hold back:** keep one juicy story for the last third.
+- **Callbacks:** at least one "ఇందాక చెప్పిన కదా…" within the episode, and one "last week / last
+  video లో చూసుకున్నాం…" to an earlier episode, if the research links to it.
+- **Micro-reveals:** 1–2 "twist ఏంటి అంటే" or self-answered yes/no ("ఆగిండా? ఆగలేదు.").
+- **Demo:** promise it in the hook, re-promise it mid-video, deliver it last.
+- **Late-breaking news** after the script is locked goes in as a live insert: "so guys video
+  మొత్తం edit అయిపోయినాక ఇంకో news వచ్చింది, అందుకే ఇది edit లేకుండా పెడుతున్న."

@@ -105,6 +105,13 @@ def analyse(path: Path):
     # With word-level timings (raw caption JSON), a pause is a start-to-start gap
     # between consecutive words of more than 1.5 s.
     words = [w for s in segs for w in s.get("words", [])]
+    raw = path.parent / "raw" / f"{path.stem}.json"
+    if path.suffix == ".md" and raw.exists():
+        # Reading copies have no word timings: take them from the matching raw JSON.
+        raw_segs = json.loads(raw.read_text(encoding="utf-8"))["segments"]
+        words = [w for s in raw_segs for w in s.get("words", [])]
+        if words:
+            pauses = []
     for a, b in zip(words, words[1:]):
         if b[0] - a[0] > 1.5:
             pauses.append((a[0], round(b[0] - a[0], 1)))

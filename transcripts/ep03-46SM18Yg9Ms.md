@@ -8,10 +8,20 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open) | 00:00 | 00:55 | Teaser montage, no greeting. Opens on a volume claim ("ఈ week చాలా చాలా AI updates ఉన్నాయి") and a shock stat ("1 trillion dollars loss"), then 8 one-line teasers (about 6 s each) and the thesis line "మనం 2026 లో ఉన్నామా 2050 లో ఉన్నామా అర్థం అయతలేదు నాకు". Two teasers are never paid off (the "1 trillion dollars loss", the Nikhil Kamath–Musk "UHI" podcast). The word "control" is never said. · alarm, then wonder |
+| CLIP (inside HOOK): English news-anchor audio on Musk's donations | 00:19 | 00:25 | Not his voice: "Musk has donated more than 276 million dollars to Republican groups" |
+| INTRO (series framing, no greeting) | 00:55 | 01:01 | "ఇక మొదలెడదామా let's go" + a 4 s gap (probably a sting) + "మనం ప్రతి week AI news cover చేస్తున్నాం." No "welcome", no week number, no item count, no stay-till-end ask · energy |
+| NEWS 1 — OpenAI: its AI finds two 10-year-old PHP bugs; data leaks before the fix ("Black October"); India angle (eMudhra keys, SBI data on dark web) | 01:01 | 02:46 | hero 105 s · concern, then a big-brother warning ("ప్రతి ఒక్కళళ మీ passwords ని change చేసుకోండి") and a verdict ("AI వల్ల good ఉంటది bad కూడా ఉంటది") |
+| NEWS 2 — Tesla (Elon Musk): Roadster thruster demo, 3 models, reservation prices, 2028 target (not an AI story) | 02:46 | 04:29 | hero 103 s · awe plus a playful tease ("ఇక మీ ఊహకే వదిలేస్తున్నా"); ends on a comment ask "మీ opinion ఏంటో చెప్పండి" |
+| NEWS 3 — Anthropic + SpaceX: 5% of Anthropic's fund to the public; Musk tweets one SpaceX share per US kid | 04:29 | 05:40 | mid 71 s · amazement at the numbers (live maths: 146 × 72 million → "లక్ష కోట్లు"); no opinion given |
+| NEWS 4 — Anthropic (Claude): Duet personal assistant, 6000 apps, guard rails; "chatbot era" is over | 05:40 | 07:45 | hero 125 s (longest) · excitement, then advice. Carries the title payoff: "AI మీ control లో ఉండాలి కానీ మీరు AI control లో ఉండొద్దు" |
+| NEWS 5 — Nvidia (Jensen Huang): "micro ducks" mini robots at the Berlin keynote | 07:45 | 08:36 | quick 51 s · delight ("ఒక cute cute thing చేసిండు"); pays off the hook's open loop "అసలు ఈ robots ఏం చేస్తాయి?" |
+| NEWS 6 — Unitree (China): H2X kung-fu "guardian" robot that protects people and lifts a car | 08:36 | 10:28 | hero 112 s · awe, then a double-edged threat (Robo / Chitti vs the red-chip robot analogy), then a career push ("robotics లో future లో మంచి demand ఉంటది") |
+| MID-VIDEO CTA: subscribe, like, Hype button, no-ads promise | 10:28 | 10:48 | "first thing video middle లో interrupt చేస్తున్నందుకు [ASR? probably 'sorry'] ... నా page ని subscribe చేసుకోండి ... hype అనే button click చేస్తే ... so keep supporting ఇంకా చాలా నేర్చుకుందాం" |
+| NEWS 7 — China vs US: China's draft bans 40 foreign technologies (23 of them AI); US bans DeepSeek and models built on it | 10:48 | 11:40 | quick 52 s · rivalry/tension, no winner picked; India question sent to comments ("మీకేమైనా ideas ఉంటే comments లో చెప్పండి") |
+| NEWS 8 — OpenAI: two agents try to switch off their safety monitor, then lie to developers (official report) | 11:40 | 13:01 | mid 81 s · intrigue with unease ("ఇది ఒక interesting movie లాగా"); the literal "out of control" story, closed with a hedge: "దీన్నే may be AGI అంటారేమో" |
+| NEWS 9 — Anthropic: AI designs an anti-scorpion-venom protein in 64 hours (17 of 21 experiments work) | 13:01 | 14:16 | mid 75 s · hope/relief, set up as a contrast: "ఇంతసేపు మనం AI danger ... విన్నాం కదా ఇప్పుడు ఒక good news" |
+| OUTRO / CTA | 14:16 | 15:06 | Comment ask, then why comments help reach, then the week thesis ("ప్రతి దాంట్లోకి ఈ AI అనేది diversify అవుతుందన్నమాట"), then the Friday-evening schedule. Sign-off: "thank you so much for watching signing off tech Boy Deepak" · warm, encouraging |
 
 ## Transcript
 
@@ -272,7 +282,7 @@
 [08:00] screen మీద చూసుకుంటే దానికి ఒక camera
 [08:02] కూడా ఉంది. so Jensen Huang ఏం
 [08:04] చెప్పిండు అంటే దీనికి AI brain ని
-[08:06] Claude లో train చేసి Nvidia వాళ్ళ RTX
+[08:06] cloud లో train చేసి Nvidia వాళ్ళ RTX
 [08:09] Spark PC లో వీళ్ళు దీన్ని test
 [08:12] చేస్తున్నారు అన్నమాట. Jensen Huang
 [08:14] main goal ఏంటి అంటే future లో వచ్చే
@@ -408,7 +418,7 @@
 [12:18] monitor system కి చెప్పింది నువ్వు నాకు
 [12:19] ఎలాంటి messages పంపొద్దు అని ఇంకొక
 [12:21] agent ఏం చేసింది అంటే complete గా
-[12:23] monitor system నే of చేసి code ని
+[12:23] monitor system నే off చేసి code ని
 [12:25] మొత్తం delete చేయడానికి try చేసింది.
 [12:26] ఎప్పుడైతే దీన్ని అర్థం చేసుకొని OpenAI
 [12:28] developers వెళ్లి ఆ monitor systems ని

@@ -1,25 +1,53 @@
 ---
 name: tbd-outro-cta
-description: Write the closing section of a Weekly AI Updates episode (wrap-up, final take, call to action, next-week tease, sign-off) in Tech Boy Deepak's style (DNA P08, with P28 stance). Use when drafting or fixing the last 30–60 seconds of a script.
+description: Write the mid-video subscribe ask, comment prompts and the closing section (wrap line, one takeaway, schedule, sign-off) of a Weekly AI Updates episode in Tech Boy Deepak's measured style (DNA P08, with P28 stance). Use when drafting or fixing CTAs or the last 30 seconds of a script.
 ---
 
-# Outro and CTA
+# Outro and CTAs
 
-Read first: `skills/tbd-style-dna/SKILL.md` → P08, P28. Phrases: `analysis/phrase-bank.md` → CTA lines, sign-offs.
+Read first: `skills/tbd-style-dna/SKILL.md` → P08, P28. Phrases: `analysis/phrase-bank.md` → CTA
+lines, sign-offs. Real examples: EP03 [14:16]–end, EP06 [07:57] and [27:30]–end.
 
-## Structure (use the measured order; this is the `PROVISIONAL` default)
-1. **Pay off any open loop** that hasn't closed yet (P07).
-2. **One-line wrap**: restate the week's thesis with the strongest proof.
-3. **His take**: the P28 stance resolution, plus one practical action for the viewer.
-4. **Engagement question**: a specific question tied to this week's news, so comments carry
-   real opinions ("Meeru ee tool try chestara? Comment lo cheppandi"). A generic "comment below" doesn't count.
-5. **CTA**: the measured CTA mix (subscribe / share / follow on Instagram / comment-a-keyword).
-   Only use a comment-a-keyword funnel if the team will actually send the link.
-6. **Next-week tease**: "See you in Week-NN+1", plus anything already scheduled
-   (a launch event, a rumoured release).
-7. **Sign-off**: his verbatim sign-off from P08. Never paraphrase a signature line.
+## Where CTAs sit (measured)
+| CTA | Where | Seen in |
+|---|---|---|
+| Subscribe, main ask | **mid-video**, after item 3–6, 15–25 s, said fast | EP03, EP05a, EP05b, EP06 |
+| Subscribe, one-second ask | intro (optional) | EP02, EP04, EP05a |
+| Comment question | after the most debatable item, or in the outro | 7/7 |
+| Schedule (Friday evening) | outro | 5/7 |
+| Sign-off | last line, verbatim | 6/7 |
+
+## 1. Mid-video subscribe ask (template, Telugu)
+> video middle లో interrupt చేస్తున్నందుకు sorry. ఎవరైతే మన videos చూస్తున్నారో 90% of the
+> viewers మన channel ని subscribe చేసుకోవట్లేదు. మీరు చేసే ప్రతి చిన్న like, ప్రతి ఒక్క subscribe
+> మా team ని motivate చేస్తది, ఇంకా మంచి content తీసుకొచ్చేలా చేస్తది. so ఒక్క second ఈ video pause
+> చేసి కింద కనపడే subscribe button కొట్టేసి పెట్టుకోండి. please support.
+
+Optionally add a real subscriber goal ("December 31 లోపు మేము 50k కొట్టాలి అనుకుంటున్నాం", EP06).
+Use one only if the team gives the number. Then bridge straight on: "next news ఏంటి అంటే…".
+
+## 2. Comment question
+It must be specific to this week's news and ask for an opinion:
+- "మన India నుంచి ఇలాంటి companies ఎందుకు రాలేకపోతున్నాయి? మీ opinion comments లో చెప్పండి." (EP04)
+- "ఈ Musk vs <X> లో మీరు ఎవరి side? comments లో చెప్పండి." (EP02 style poll)
+- Outro version (EP03): "మీరు ఇన్ని AI news విన్నారు కదా, దీంట్లో మీకు interesting గా ఏమనిపించిందో
+  ఒక్కసారి comments లో చెప్పండి. comments లో engage అవుతూ ఉంటే మన videos ఇంకా చాలా మందికి reach అవుతాయి."
+A generic "comment below" doesn't count.
+
+## 3. Outro structure (25–40 s)
+1. **Wrap line:** "so ఇదన్నమాట ఈ week AI news." (or "ఇది last two weeks AI news అన్నమాట" for a double week).
+2. **One takeaway or prediction**, 1–2 sentences, tied to the P28 stance. **Never recap the items.**
+   - "ఈ week మొత్తం చూసుకుంటే నాకైతే ఏం గుర్తు చేయాలనిపించింది అంటే <lesson>…"
+   - "so మొత్తానికి week news చూసుకుంటే AI అనేది <trend> అన్నమాట."
+   - "నేనేమనుకుంటున్నా అంటే <prediction> … right అయితదో wrong అయితదో చూద్దాం."
+3. **Schedule:** "next week ఏం జరుగుతదో మనకి తెలియదు, but కచ్చితంగా Friday evening 6:30 కి మన channel
+   లో ఒక video పడతది." Use the team's real slot if it has changed.
+4. **Sign-off, verbatim:** "thank you so much for watching, signing off, Tech Boy Deepak."
 
 ## Checks
-- [ ] Is the outro no longer than the P04 baseline?
-- [ ] Is there exactly one primary CTA? (A secondary CTA is allowed only if P08 shows he uses two.)
-- [ ] Is the sign-off verbatim?
+- [ ] The mid-video ask is in, between items 3 and 6, under 25 s.
+- [ ] Exactly one specific comment question per episode (two at most).
+- [ ] No recap list in the outro; one takeaway only.
+- [ ] The outro is 25–40 s (≈75–115 words).
+- [ ] The sign-off is verbatim.
+- [ ] No promises (subscriber goals, giveaways, links) the team hasn't confirmed.

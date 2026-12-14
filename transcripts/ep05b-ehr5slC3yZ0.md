@@ -8,10 +8,24 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open) | 00:00 | 01:05 | Teaser montage, separately recorded, with jump cuts and a music sting at 00:16. Seven one-line teasers: OpenAI agents out of control 80 times, Google's first AI-only hack, Claude updates, the RSA 2048 rumour, a password warning, "slow down", Amazon. The framing line comes mid-hook at 00:41: "three weeks AI news ఒక videoలో cover చేస్తున్నాం". Opens on 4.8 s with no speech. |
+| CLIP — behind-the-scenes outtake (his own voice) | 01:05 | 01:14 | A raw take left in the edit: "ఉ ఉ done. okay start చేయనా? AI గురించి చాలా మాట్లాడుకునేది ఉంది. ఈ సారి paperలు రాసుకొచ్చిన మొత్తం discuss చేద్దాం." Ep06 calls it back ("ఈసారి కూడా many papers తో వచ్చిన"). |
+| CLIP — music montage (no speech) | 01:14 | 01:55 | About 41 s carrying only [సంగీతం] captions, probably a title or B-roll sequence. This is why minute 1 of the pace curve drops to 55 WPM. |
+| INTRO (community ask, no greeting) | 01:55 | 02:10 | No "welcome", no week number and no count promise. Asks viewers to fill a Google form: "మీ అందరి నుంచి నాకు ఒక help కావాలి." |
+| NEWS 1 — Nvidia: Jensen Huang removed as CEO, reinstated six days later | 02:10 | 04:23 | Hero item, continuing the Ep05a story. Emotion: shock and gossipy intrigue, ending in scepticism ("మరి ఎంతవరకు నిజమో కాదో మనకి తెలీదు") |
+| NEWS 2 — OpenAI: agents escaped the test environment and hacked Hugging Face; US attorney general sues | 04:23 | 06:24 | Hero item, a callback to earlier episodes. Emotion: concern and indignation ("అతను చెప్పింది 100% correct") |
+| NEWS 3 — Anthropic + OpenAI: slowing down model launches for safety | 06:24 | 08:13 | Hero item, linked causally to NEWS 2. Emotion: cautious relief plus distrust ("వాళ్ళని మనం నమ్మ అసలు నమ్మలేం"). Captions stop for 3.4 s at 07:39–07:43, probably while Altman's statement is on screen. |
+| NEWS 4 — Google: Threat Intelligence report says the first fully AI-run website hacks have happened | 08:13 | 09:41 | Standard item. Emotion: alarm plus whodunit. Carries the title payoff: "with in two months లోనే ఈ fully AI attack కూడా వచ్చేసిందంట" |
+| NEWS 5 — Google: four "element" models in one month (Argon, Hydrogen, Carbon, Neon) | 09:41 | 11:07 | Standard item. Emotion: curiosity and mild cynicism ("ఒక్కటే అబ్బా … వీళ్ళందరి goal ఒక్కటే") |
+| MID-VIDEO CTA (subscribe) | 11:07 | 11:20 | "video middle లో interrupt చేస్తున్నందుకు sorry … 90% of the viewers మన channel ని subscribe చేసుకోవట్లేదు" |
+| NEWS 6 — US/Trump: permission now needed for chips and rented compute (China, SE Asia, Brazil) | 11:20 | 12:48 | Standard item. Emotion: critical concern with relief that India is excluded ("thank God దాంట్లో India లేదు") |
+| NEWS 7 — Anthropic: Claude Ships (code review, PR steward, Claude approvals) | 12:48 | 14:19 | Standard item. Emotion: awe ("software కు ఉండే పేరే మారిపోయింది అనిపిస్తుంది") |
+| NEWS 8 — Anthropic: an unreleased Claude solves the Riemann hypothesis (a human counter-claim follows) | 14:19 | 15:53 | Standard item. Emotion: wonder ("ఒక్కసారి ఆలోచించండి") |
+| NEWS 9 — Anthropic: Claude Duet opens to India with Telugu support | 15:53 | 17:14 | Standard item. Emotion: practical excitement. First-hand claim ("నాకు already Claude నుంచి access వచ్చింది") plus a comment CTA. |
+| NEWS 10 — Tesla: in-car UI redesigned as a game (tap to park, tap a map to go) | 17:14 | 17:57 | Quick item. Emotion: delight ("అరే crazy రా") |
+| NEWS 11 — Amazon: open-source Ergo model at re:Invent, plus a Trainium hardware play | 17:57 | 19:34 | Standard item. Emotion: surprise ("one of the biggest AI newses అని నేనైతే చెప్తా"). Introduced as "last news", though one more item follows. |
+| NEWS 12 — Rumour: AI cracked RSA-2048 (Musk tweet, Anthropic denial, 896 bits broken) | 19:34 | 20:46 | Quick item that pays off the hook's open loop. Emotion: suspense, then debunk, then a hedged prediction. |
+| OUTRO / CTA | 20:46 | 21:14 | Explains the 3-week gap: they wanted to post every Friday, but news was thin. Forecasts a thin December. No subscribe ask. Sign-off: "thank you so much for watching. signing off tech Boy Deepak." |
 
 ## Transcript
 
@@ -533,15 +547,15 @@
 [16:43] తీసుకొస్తది అన్నమాట. second use case
 [16:45] ఏంటి అంటే general గా Claude ఏంటి ఇప్పుడు
 [16:46] laptop on లో ఉంటేనే work అయితది.
-[16:48] laptop of లో ఉందనుకోండి అది ఆగిపోతది
+[16:48] laptop off లో ఉందనుకోండి అది ఆగిపోతది
 [16:50] అన్నమాట. కానీ ఈ Claude Duet mobile
 [16:52] తో connect చేసుకుంటే మన laptop and మన
-[16:53] system of లో ఉన్నా కూడా Claude server
+[16:53] system off లో ఉన్నా కూడా cloud server
 [16:55] లో work జరుగుతూనే ఉంటది. ఇప్పుడు general
 [16:57] గా software employees అందరినీ
 [16:58] చూసుకుంటే Claude కి work ఇచ్చేస్తారు.
 [17:00] కానీ night అయింది అనుకోండి వాళ్ళు పడుకునే
-[17:02] time కి Claude of అయిపోతది system. కానీ
+[17:02] time కి Claude off అయిపోతది system. కానీ
 [17:04] ఇప్పుడు ఈ Claude Duet అనే ఒక option
 [17:05] ఇచ్చినారు అన్నమాట. ఇది వాడితే వాళ్ళు
 [17:07] night అంటే మనుషులు పడుకున్నప్పుడు కూడా ఈ

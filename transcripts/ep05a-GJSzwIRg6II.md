@@ -8,10 +8,24 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open: greeting + lead shock teaser) | 00:00 | 00:16 | Greeting comes first ("welcome to AI news week five."), then a shock claim: 1000 AI agents built an OS in eight days, "ఒక sci-fi movie లా అనిపించింది". Awe. No count spoken. |
+| HOOK — teaser montage (8 more teasers) | 00:16 | 01:01 | Rapid teaser list of the week, chained with "and"; two curiosity questions ("valuation ఎంతో తెలుసా?", "ఏం జరిగిందో తెలుసా?"). Shock and excitement ("shockలు మీద shockలు"). |
+| INTRO (wrap + "let's go" + music sting) | 01:01 | 01:09 | "ఇవి ఈ వారం చెప్పబోయే AI updates. ఇక మొదలుపెడదామా? let's go." Excitement. Week number already said at 00:00. |
+| CTA — subscribe/like ask (pre-roll) | 01:09 | 01:26 | "90% of the viewers మన page ని subscribe చేసుకోకుండా ..." plus "ఒక చిన్న subscribe button". Warm plea. |
+| NEWS 1 — Anthropic: Claude Fable 5.2 + Mythos 5.2 launch (1000 agents build an OS) | 01:26 | 03:49 | hero, awe. Mythos sub-item 02:06–02:37. Sets the open loop at 03:30 ("ఈ video lastలో ... చూపిస్తా"). |
+| NEWS 2 — Anthropic: IPO, valuation cut from $2T to $1.4T | 03:49 | 05:07 | hero, curiosity plus caution. Plugs his earlier video (cards). |
+| NEWS 3 — Google: Gemini 4 Carbon tops the leaderboard, falls to 4th in two weeks | 05:07 | 06:34 | hero, bemused disbelief turning to urgency ("అసలు ఇది running raceఆ"). |
+| NEWS 4 — Nvidia: CEO Jensen Huang affair and China-leak allegation | 06:34 | 08:20 | hero, shock plus concern, reported in a measured way ("reports ప్రకారం", "so it's proven thing"). |
+| NEWS 5 — LATE INSERT (unedited): Jensen Huang resigns; Anthropic officially announces IPO | 08:20 | 08:57 | quick x2, shock and urgency. "ఇది edit లేకుండా పెడుతున్న", "మీరు miss అవ్వద్దు అని". |
+| NEWS 6 — OpenAI: GPT six cyber (cyber-security model) | 08:57 | 10:27 | hero, concern turning to reassurance (defenders test it first). |
+| CTA — mid-video like/hype ask | 10:27 | 10:43 | "video middle లో interrupt చేస్తున్నందుకు sorry", "three Dots click చేసి hype చేస్తే". Apologetic warmth. |
+| NEWS 7 — Grok/ChatGPT: customer-care bots, AI calls AI (calling agents) | 10:43 | 12:10 | hero, amused wonder turning to business opportunity. Ends with a comment-demand CTA. |
+| NEWS 8 — Meta: Muse Ember, cheapest model (token prices) | 12:10 | 13:02 | quick, matter-of-fact ("దీంట్లో పెద్ద matter లేదు"), then an optimistic prediction and a comment prompt. |
+| NEWS 9 — Anthropic + OpenAI: Claude finance (bank account) and ChatGPT business | 13:02 | 14:54 | hero (paired: Claude 13:02–14:03, ChatGPT 14:03–14:54), practical curiosity. US-only now, India later. |
+| NEWS 10 — Google: Gemini Omni 1.2 Flash + Gemini Robotics 2.5 | 14:54 | 15:30 | quick, brisk with mild awe. Announced as "ఇది last update అన్నమాట". |
+| NEWS 11 — LATE INSERT (unedited): Google Gemini Hydrogen (agentic workflows) | 15:30 | 15:59 | quick, humour (element names: Argon, Carbon, Hydrogen). |
+| DEMO — screen-share: Fable 5.2 builds (browser games, Indiranagar 3D city) | 15:59 | 18:25 | hero, awe and delight ("O God", "see the graphics guys"). Pays off the 03:30 loop. Game-audio gaps at 16:39, 16:51, 18:03. |
+| OUTRO — future-of-games prediction + sign-off | 18:25 | 18:54 | Optimistic personal prediction. Sign-off verbatim: "and thank you so much for watching signing of tech Boy Deepak." No subscribe ask and no next-week tease. |
 
 ## Transcript
 
@@ -543,7 +557,7 @@
 [16:28] salt line అని ఒక gate అన్నమాట game
 [16:30] అన్నమాట. so ఈ game అయితే అసలు నిజంగా
 [16:34] call of Duty ఎంత మాండీ ఆడుంటారో
-[16:35] తెలియదు కానీ same Claude of Duty
+[16:35] తెలియదు కానీ same Call of Duty
 [16:37] level లో దింపింది graphics ఆ వర్షం
 [16:39] sound లు మీకు ఒకసారి చూపిస్తా చూడండి.
 [16:43] yeah so మీరు screen మీద చూస్తున్నారు కదా

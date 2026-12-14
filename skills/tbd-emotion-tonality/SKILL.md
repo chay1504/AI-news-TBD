@@ -1,6 +1,6 @@
 ---
 name: tbd-emotion-tonality
-description: Set the emotional arc, the emotion for each news item, the hype level, humour and the overall stance on AI so a script carries Tech Boy Deepak's tonality (DNA P16, P23–P26, P28). Use when a script feels flat, over-hyped, preachy or off-brand.
+description: Set the emotional arc, the emotion for each news item, the hype level, humour and the stance on AI so a script carries Tech Boy Deepak's measured tonality (DNA P16, P23–P26, P28). Use when a script feels flat, over-hyped, preachy or off-brand.
 ---
 
 # Emotion and tonality
@@ -8,39 +8,61 @@ description: Set the emotional arc, the emotion for each news item, the hype lev
 Read first: `skills/tbd-style-dna/SKILL.md` → P16, P23, P24, P25, P26, P28.
 
 ## 1. Plan the arc before writing lines (P23)
-Write one emotion per section in the outline header, following the measured arc.
-`PROVISIONAL` shape for an "AI is ___" episode:
-alarm or awe (hook) → curiosity (intro) → excitement and awe (hero 1) → brisk energy (quick
-block) → concern (risk/misuse item) → practical hope (useful tools) → reflective stance and
-a forward look (closer/outro).
+Write one emotion per section in the outline header. The measured shape:
+- **Hook:** shock or wonder, the hottest part of the video.
+- **Intro:** warm and urgent ("వెనకబడిపోతారు") or excited.
+- **Body:** alternate tense and calm items. **One fear or unease peak after the midpoint**
+  (a rogue-AI test, a safety fight, a scandal). Never two alarm items back to back.
+- **Mid-video CTA:** apologetic warmth ("interrupt చేస్తున్నందుకు sorry").
+- **Last item:** relief, good news, a breakthrough, or a useful tool.
+- **Outro:** warm, grateful, forward-looking.
 
 ## 2. Map each item to its emotion (P24)
-Use the category → emotion table from P24. Until it is measured, use this `PROVISIONAL` table:
-
-| Category | Emotion | Delivery note |
+| Category | Emotion | Delivery |
 |---|---|---|
-| Big model launch | excitement, awe | faster, intensifiers allowed |
-| Robotics / humanoids | awe, slight unease | "imagine cheyyandi…" |
-| Deepfake / misuse / celebrity | concern, warning | slower, protective big-brother tone |
-| Jobs / layoffs | serious, then reassurance | end with an action, not fear |
-| Free tool / student benefit | upbeat, practical | "free ga use cheyochu" energy |
-| India / Telugu-specific | pride | "mana Hyderabad nunchi…" |
-| Funding / money | astonishment | big number, then what it means |
+| Frontier launch, capability leap | awe | "అసలు వినడానికే నాకు ఆశ్చర్యంగా ఉంది" · personal shock |
+| Routine launch / leaderboard churn | brisk, bemused, sceptical | "అసలు ఇది running raceఆ"; "internal testing మాత్రమే" |
+| Safety incident, rogue AI | suspense → concern | "sci-fi movie చూసినట్టు ఉంటది"; slow down; end on "ఒకసారి ఆలోచించండి" |
+| Security breach / hack | alarm → protective advice | an imperative to the viewer |
+| Jobs / layoffs | concern + dry sarcasm at the company → reassurance | voice the company coldly; end with a skill to learn |
+| Money / IPO / valuation | curiosity, amazement at scale, caution | a big number restated, then "hit అయితే…" |
+| Corporate scandal / gossip | shock, gossip register → scepticism | "నిజమో కాదో మనకి తెలీదు" |
+| US vs China | competitive, puzzled | "national security issue లాగా treat చేస్తున్నారు" |
+| India story | pride or relief, mentor tone | "ఇది మన home" |
+| Science / health breakthrough | wonder, relief | "toughest of toughest problem…" |
+| Useful tool | practical excitement | "crazy help అయితది" |
+| Celebrity CEO statement | wry amusement → hedged belief | "ఎప్పుడు ఏ statements మాట్లాడతాడో ఎవరికీ అర్థం కాదు" → "నాకు అనిపిస్తుంది" |
 
 ## 3. Calibrate the hype (P25)
-- Draw intensifiers from the measured vocabulary only, at the measured rate per minute.
-- **Hype ceiling rule:** the title can be louder than the body (P25 will confirm how much
-  louder). In the body, an alarm word must be backed by a concrete fact in the same or the next sentence.
-- Don't stack superlatives. One per item is the default.
+- **The body is calmer than the title.** At most 1 hype word per body item. The hook, the bridges
+  and the demo carry the heat.
+- **His words only:** crazy (doubled: "crazy crazy updates"), shock/shocking, interesting, toughest of
+  toughest, biggest, viral, చాలా చాలా, పెద్ద పెద్ద, 100%, అదరగొట్టేసిర్, the emphatic అసలు.
+- **Never:** insane, next level, amazing, awesome, game-changer.
+- **Prefer a personal reaction to an adjective:** "నేనే shock అయిపోయిన", "నేను కూడా ఆశ్చర్య పోయిన",
+  "అరే crazy రా అనిపించేలా ఉంది".
+- **Back every alarm word** with a concrete fact in the same or the next sentence.
 
 ## 4. Humour (P26)
-Use the measured humour types and rate. Put humour in quick items and transitions, never
-inside a misuse, deepfake or job-loss item.
+3–6 dry beats per episode, none in a deepfake, abuse or job-loss item:
+- **Voice a company or an AI in the first person:** "నేను release చేస్తా అంటే నేను release చేస్తా";
+  Microsoft: "మాకేం ఫరక్ పడదు, మీరు వెళ్ళిపోండి".
+- **A wry aside about a celebrity** (Musk).
+- **Irony via a callback:** everyone says slow down, then three launches in a week.
+- **Mock a silly villain:** "ఎంత sillyగా దొరికినరు అంటే…".
+- **Absurdity:** "అక్కడ AI call చేస్తుంది, ఇక్కడ AI call lift చేస్తుంది".
+- **A film reference:** Robo/Chitti.
+No set-piece jokes, no memes, no roasting viewers.
 
 ## 5. Stance (P28)
-Each episode restates the series thesis in its own words, then resolves it the way P28 shows.
-`PROVISIONAL` resolution, to be verified: *"AI is moving fast. Don't panic. Learn it, use it, stay ahead."*
-That is the big-brother promise. The episode should leave the viewer feeling more capable, not more scared.
+Excited about capability, serious about safety, practical about jobs. Say it in one of his lines:
+- "AI మీ control లో ఉండాలి కానీ మీరు AI control లో ఉండొద్దు."
+- "ఏవైతే task లు ఉన్నాయో వాటిని AI replace చేస్తది కానీ ఆ person ని replace చేయలేదు."
+- "growth తో పాటు safety మీద కూడా focus చేయాలి."
+- "ఇప్పటి నుంచి AI updates తెలుసుకోలేదు అనుకోండి మీరు వెనకబడిపోతారు."
+On predictions, be sceptical first, then won over: "<X> prediction మాత్రమే… కానీ వచ్చేలాగా ఉంది, నాకు అనిపిస్తుంది."
+The viewer should leave feeling more capable, not more scared. No doom, no blind hype.
 
 ## 6. Opinion lines (P16)
-Each hero item ends on his take. Match the measured certainty level, and attach it to a reason.
+Each hero item ends on his take: certain for advice and safety, hedged for forecasts, with one
+deflation of corporate self-praise per episode.

@@ -8,10 +8,23 @@
 
 | Section | Start | End | Note |
 |---------|-------|-----|------|
-| HOOK (cold open) | 00:00 | | |
-| INTRO (greeting, series framing) | | | |
-| NEWS 1 — <topic> | | | |
-| OUTRO / CTA | | | |
+| HOOK (cold open: greeting, then teasers 1–2) | 00:00 | 00:18 | Teaser montage + wonder question. First words "welcome to AI news week 4." then "ఒక AI agent … ఇంకొక agent తో మాట్లాడడం ఏంటి అసలు" (2.2 s pause), Microsoft 60,000 VEO teaser, music at 00:12 |
+| CLIP (English news audio, not his voice) | 00:18 | 00:27 | "microsoft is offering to 60,000 workers microsoft exit offers 60,000" |
+| HOOK (cont.: teasers 3–5 and title payoff) | 00:27 | 01:21 | Expectation reversal "అనుకున్నాం కదా కాదు ఇప్పుడు Google…", career question "future లో cyber securityకి మంచి demand ఉంటదా?", payoff "ఇదంతా just one week లోనే జరిగింది", ends "let's dive into the video ఇంకా మొదలెడదామా", then a ~4 s sting |
+| INTRO (greeting, FOMO, subscribe ask) | 01:21 | 01:37 | "welcome to AI news week 4" + "…తెలుసుకోలేదు అనుకోండి మీరు వెనకబడిపోతారు" + subscribe ask + "let's go"; no count promise |
+| NEWS 1 — Microsoft: 60,000 VEO (voluntary exit offer) letters | 01:37 | 04:26 | hero 169 s · concern → reassurance + career advice ("ప్రతి ఒక్కలు AI skills నేర్చుకోండి") |
+| NEWS 2 — OpenAI: test agents escape the sandbox via a CPU cache-timing channel | 04:26 | 06:43 | hero 137 s · awe + mild alarm → cyber-security career ("cyber security experts చాలా important") |
+| NEWS 3 — Binance: $6.3B crypto-exchange hack | 06:43 | 07:45 | hero 62 s · shock → certainty ("100% మీకు future ఉంటది రాసి పెట్టుకోండి") |
+| NEWS 4 — China (Kimi): Kimi K3.1, cheaper and beats US models on benchmarks | 07:45 | 09:18 | hero 93 s · respect for China → wistful India question ("మన India నుంచి ఇలాంటి companies ఎందుకు రాలేకపోతున్నాయి") |
+| MID-CTA (comment prompt) | 09:18 | 09:20 | "అసలు ఎందుకు రాట్లేదో మీ opinion ఏందో comments లో చెప్పండి" |
+| NEWS 5 — Google: Gemini 4 Carbon frontier model (Sundar Pichai tweet) | 09:20 | 09:56 | quick 36 s · neutral, competitive (no opinion) |
+| NEWS 6 — Google: Genie 4 world-building model | 09:56 | 10:29 | quick 33 s · playful wonder ("మీ ఒక room ఉందనుకోండి") |
+| NEWS 7 — OpenAI: GPT 6.1 Terra (cheaper, computer use) | 10:29 | 11:02 | quick 33 s · neutral, informative (no opinion) |
+| NEWS 8 — Anthropic: IPO plan at ~$1.8T, 5% public-fund pledge, $16B revenue | 11:02 | 13:13 | hero 131 s · admiration → opportunity ("this is one of the biggest opportunity మనం పైసలు సంపాదించడానికి") |
+| THESIS BEAT (spoken title payoff, self-check ask) | 13:13 | 13:28 | "guys మనం చూసుకుంటే అసలు AI ఎంత evolve అవుతుంది ఎంత fast గా grow అవుతుంది" · urgency |
+| NEWS 9 — GitHub: report on code pushes and commits | 13:28 | 13:49 | quick 21 s · motivation ("చాలా మంది AI మీద work చేయడం start చేసినారు") |
+| MID-CTA (cross-promo of last video's 3D-website project) | 13:49 | 14:04 | "అది చూడకుంటే అది కూడా చూసేసేయండి" |
+| OUTRO / CTA | 14:04 | 14:33 | Cyber-security + learn-AI takeaway, subscribe. Sign-off verbatim: "next AI news అప్పుడు మళ్ళీ కలుద్దాం thank you so much" |
 
 ## Transcript
 
@@ -69,13 +82,13 @@
 [01:47] చెప్పినారు కదా. so చాలా మందికి దాని
 [01:48] గురించి అర్థం కాలేదు. clear గా చెప్తా
 [01:50] వినండి. so basic గా VEO అంటే ఏంటి అంటే
-[01:52] voluntary exit offer. so company lay of
+[01:52] voluntary exit offer. so company layoff
 [01:56] చేసే ముందు first VEO offers అని release
 [01:58] చేస్తది అన్నమాట. Microsoft కి ఇది first
 [02:00] time కాదు ఇదే year లో ఇది second time
 [02:02] చేస్తుందన్నమాట. last time కూడా same
-[02:04] ఇలాంటి lay of చేసింది అప్పుడు 4000 some
-[02:06] example అంతమంది employees ని lay of
+[02:04] ఇలాంటి layoff చేసింది అప్పుడు 4000 some
+[02:06] example అంతమంది employees ని layoff
 [02:09] చేసింది. so basic గా ఇప్పుడు ఈవో offer
 [02:11] letter గురించి మాట్లాడుకుంటే నాకు తెలిసిన
 [02:12] friends కూడా Microsoft office లో
@@ -106,7 +119,7 @@
 [03:09] teams లో work చేసే చాలా మందిని
 [03:11] తీసేసినారు. so నా friends ఏం
 [03:12] చెప్పినారు అంటే Azure అనేది ఒకటి ఉంటది
-[03:14] కదా Azure Claude ఆ Claude teams లో కూడా
+[03:14] కదా Azure cloud ఆ cloud teams లో కూడా
 [03:16] చాలా మందికి ఇలాంటి letters వచ్చినాయి అని
 [03:18] చెప్పినారు. so దీనినుంచి నేనేం చెప్దాం
 [03:19] అనుకుంటున్నా అంటే ఇప్పుడు మనకు వచ్చే
