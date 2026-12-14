@@ -207,7 +207,7 @@ Tags: Headline · Who · Context · What's new · How it works · Definition · 
 11. Question/CTA `[13:00] "అసలు దీని గురించి మీరేమనుకుంటున్నారో comments లో చెప్పండి."`
 
 **NEWS 9 — Claude finance + ChatGPT business (13:02–14:54)**
-1. Bridge + Callback `[13:02] "so next update వచ్చేసి ఇందాਕ చెప్పిన కదా Claude మన bank accounts చదివే capacity దానికి వచ్చేసింది అని."` (the caption really ends this word with the Gurmukhi letter ਕ; read it as ఇందాక)
+1. Bridge + Callback `[13:02] "so next update వచ్చేసి ఇందాక చెప్పిన కదా Claude మన bank accounts చదివే capacity దానికి వచ్చేసింది అని."` (the caption really ends this word with the Gurmukhi letter క; read it as ఇందాక)
 2. Headline ×2 `[13:07] "so Claude వాళ్ళు finance అని ఒకటి launch చేసినారు. Chat GPT వాళ్ళు business అని launch చేసినారు అన్నమాట."`
 3. Context/Opinion (race) `[13:11] "so basic గా ఏమైపోతది అంటే ఒకరు launch చేస్తే ఇంకొకరు launch చేస్తారు. అలానే నడుస్తూ ఉంటది AI race అనేది. ఎందుకంటే race లో ముందుండాలి అంటే అన్ని features అందరూ తీసుకురావాలి."`
 4. How it works `[13:18] "so basic గా Claude finance ఏం చేస్తది అంటే మీ bank account ని దీనికి connect చేయొచ్చు అన్నమాట."`
@@ -285,7 +285,7 @@ Beat presence across the 11 news segments:
 | 08:57 | "so next update వచ్చేసి OpenAI వాళ్ళు …" | "next" formula |
 | 10:41 | "thank you. so next update ఏంటి అంటే Grok వాళ్ళ bots ఉన్నాయి కదా" | after the CTA; self-question |
 | 12:09 | "comments లో demand చేయండి. so next update వచ్చేసి Meta's వాళ్ళ …" | after the CTA |
-| 13:01 | "comments లో చెప్పండి. so next update వచ్చేసి ఇందాਕ [= ఇందాక] చెప్పిన కదా Claude …" | after the CTA + callback |
+| 13:01 | "comments లో చెప్పండి. so next update వచ్చేసి ఇందాక [= ఇందాక] చెప్పిన కదా Claude …" | after the CTA + callback |
 | 14:54 | "so yeah ఇది last update అన్నమాట Gemini వాళ్ళు …" | "last" flag (false: 2 more segments follow) |
 | 15:30 | "and మళ్ళీ మొత్తం video అయిపోయినాక మళ్ళీ ఇంకొక update కూడా release చేసినారు" | meta (live insert) |
 | 15:59 | "ఇందాక చెప్పిన కదా Fable వాళ్ళు launch చేసిన కొన్ని crazy things … చూపిస్తా చూడండి." | callback to the open loop |
@@ -489,7 +489,7 @@ Token classes: Te = Telugu-script word, En = Latin-script word, Hy = hybrid (Eng
 | వచ్చేసి (copula) | 14 | 0.7 | 01:28 | "X వచ్చేసి Y" |
 | launch చేసినారు (+ fused) | 13 | — | 00:19 | stats.md: `launch చేసినారు` ×36 in 6 eps |
 | <Company> వాళ్ళు | 26 | — | — | companies spoken of as people: Google ×5, Anthropic ×5, Claude ×4 … |
-| ఇందాక చెప్పిన కదా | 4 | — | 01:28 | one instance ends in the Gurmukhi letter ਕ (13:04 "ఇందాਕ"), so n-gram tools count 3 |
+| ఇందాక చెప్పిన కదా | 4 | — | 01:28 | one instance ends in the Gurmukhi letter క (13:04 "ఇందాక"), so n-gram tools count 3 |
 | ఏంటి అంటే | 7 | — | 02:29 | |
 | ఏం చేస్తది అంటే | 4 | — | 09:11 | stats.md: ×21 in 5 eps |
 | twist ఏంటి అంటే | 2 | — | 05:31 | reveal device |
@@ -637,7 +637,7 @@ Token classes: Te = Telugu-script word, En = Latin-script word, Hy = hybrid (Eng
 - **"simple గా చెప్పాలి అంటే" = 0** here, against ×16 in 5 other episodes. Replaced by "so basic గా" ×7.
 - **0 student/exam/college examples.** The imagined viewer is a business owner or consumer.
 - **News 4 is the only item with no personal opinion**: scandal is handled as pure reporting.
-- Caption encoding glitch: Gurmukhi consonants inside Telugu words: "ఇందాਕ" ends in ਕ (13:04, reading copy), and "వెల్కਮ" ends in ਮ (00:00, ASR file). N-gram tools undercount "ఇందాక చెప్పిన కదా" (3 instead of 4).
+- Caption encoding glitch: Gurmukhi consonants inside Telugu words: "ఇందాక" ends in క (13:04, reading copy), and "వెల్కਮ" ends in ਮ (00:00, ASR file). N-gram tools undercount "ఇందాక చెప్పిన కదా" (3 instead of 4).
 - **ASR garble list:** 01:13 "videos చేస్తున్నారు" [చూస్తున్నారు?] · 01:41 "Fable 5. point తోని" · 04:46 "to trillion" (two) · 06:14/06:17/06:29 "to days/to weeks" (two) · 05:24 "Claude wall/GPT wall" [వాళ్ళ?] · 06:48 "mega speed" [company name?] · 08:39 "second that" [thing?] · 09:57 "tempt" · 10:47 "Dots Grok" [bots?] · 12:10 "Meta's వాళ్ళ" · 15:09 "బంద్ చేస్తూ" [burn?] · 16:34 "ఎంత మాండీ" [ఎంతమంది] · 16:35 "Claude of Duty" [Call of Duty, or a pun] · 17:51 "Tide right" · 17:54 "GT A five" (GTA 5) · 18:51 "signing of" (off).
 
 ---

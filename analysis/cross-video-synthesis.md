@@ -66,7 +66,7 @@ audience segments, takes on every item and hearsay marking all grew.
 | -తది vs -తుంది | 8 / 7 | 18 / 16 | 14 / 10 | 10 / 15 | 16 / 37 | 40 / 21 | 65 / 27 |
 | ఉంటది vs ఉంటుంది | 4 / 0 | 6 / 0 | 8 / 0 | 6 / 0 | 4 / 0 | 13 / 0 | 17 / 0 |
 | Mean words per sentence | ≈10 | 10.8 | 8–16 | ≈17 (mechanical) | 11 | 14.0 | 11.3 |
-| guys/bro to the audience | "hey guys" ×1 | 0 | 0 | 1 | 1 | 0 | 0 |
+| "guys" to the audience | 1 ("hey guys") | 0 | 0 | 1 | 2 (asides) | 0 | 0 |
 
 (Counts are regex counts over the reading copies by `tools/transcript_stats.py` and the sheets;
 the sheets' hand counts differ slightly where they count fused forms or exclude clips.)

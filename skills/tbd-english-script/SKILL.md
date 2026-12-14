@@ -23,7 +23,7 @@ the **English equivalents** table, which is the fixed mapping for his signature 
 - **Keep the self-Q&A engine:** "So what does this thing actually do? It…" / "Why did they call it
   Black October? Because…". About 2 per minute, like the Telugu.
 - **Address:** "you" and inclusive "we"; "my team" for tests; "our channel". No "guys" in narration
-  (he doesn't use it); "guys" is fine once in the hook or CTA if natural.
+  (he says it only 4 times in 7 episodes, in asides); once in an aside or a live insert is fine.
 - **Rhythm:** short question → longer answer → short punch. 10–14 words per sentence; hook lines under 10.
 - **Fixed lines (identical every week):**
   - mid-CTA: "Sorry to interrupt in the middle of the video. 90% of the people who watch our videos

@@ -3840,6 +3840,10 @@
   [
    "(?<=\\s)of (?=చేస)",
    "off "
+  ],
+  [
+   "ਕ",
+   "క"
   ]
  ],
  "_about_phrase_fixes": "Regex fixes applied per line after the word swap, for names the recognizer split across two words."

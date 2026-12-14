@@ -472,7 +472,9 @@ Findings:
 - **Polite plural మీరు/మీకు/మీ** (1.1–3.0 per minute) and **inclusive మనం/మన/మనకి** (1.4–3.0
   per minute). "మనం" is used for shared ignorance ("ఇన్ని రోజులు మనం అనుకున్నాం"), the nation, the
   channel ("మన page", "మన channel") and Telugu pride ("మన ఎన్టీఆర్ sir").
-- **No vocatives:** guys/friends/bro/anna for the audience are ≈0 after EP01 ("hey guys").
+- **Almost no vocatives:** "guys" 4 times in 7 episodes, all in greetings or asides (EP01 [00:00] "hey
+  guys welcome…", EP04 [13:13], EP05a [08:20] "so guys video మొత్తం edit అయిపోయినాక…", EP05a [18:08]
+  "see the graphics guys"); friends/bro/anna for the audience 0.
   "bro" appears only inside a voiced viewer objection: "అదేంటి bro … remove చేసిరు కదా" EP04 [04:09].
 - **Team "we":** "మా team", "మేము" (7/7), for tests and for the CTA ("మమ్మల్ని motivate చేస్తది").
 - **Segments of the audience:** "ఎవరైతే … ఉన్నారో వాళ్ళకి" (P12).
