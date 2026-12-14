@@ -29,9 +29,10 @@ Use one only if the team gives the number. Then bridge straight on: "next news �
 ## 2. Comment question
 It must be specific to this week's news and ask for an opinion:
 - "మన India నుంచి ఇలాంటి companies ఎందుకు రాలేకపోతున్నాయి? మీ opinion comments లో చెప్పండి." (EP04)
-- "ఈ Musk vs <X> లో మీరు ఎవరి side? comments లో చెప్పండి." (EP02 style poll)
-- Outro version (EP03): "మీరు ఇన్ని AI news విన్నారు కదా, దీంట్లో మీకు interesting గా ఏమనిపించిందో
-  ఒక్కసారి comments లో చెప్పండి. comments లో engage అవుతూ ఉంటే మన videos ఇంకా చాలా మందికి reach అవుతాయి."
+- template, EP02-style poll: "ఈ Musk vs <X> లో మీరు ఎవరి side? comments లో చెప్పండి."
+- Outro version, verbatim (EP03 [14:16]): "మీరు ఇన్ని AI news లో విన్నారు కదా ఈరోజు so దీంట్లో మీకు interesting
+  గా ఏమనిపించిందో మీరు ఒక్కసారి comments లో చెప్పండి దానికి మీ opinion ఏందో కూడా share చేయండి. చాలా మంది
+  చూస్తారు comments లో engage అవుతూ ఉంటే మన videos ఇంకా చాలా మందికి reach అవుతాయి."
 A generic "comment below" doesn't count.
 
 ## 3. Outro structure (25–40 s)

@@ -34,7 +34,7 @@ Pick the device by how hard the term is:
 | a fiddly mechanism | simple-గా frame | "simple గా చెప్పాలి అంటే, for example మీరు…" |
 | abstract | personal definition | "నా words లో చెప్పాలి అంటే <X> అంటే <plain idea> అన్నమాట." |
 | hardest of the week | analogy first, then map back | "<A> వచ్చేసి <X> అనుకుందాం… so exact గా ఇదే AI రూపంలో మాట్లాడుకుంటే…" |
-| too technical | concept fallback | "ఇది technical గా అర్థం కాకపోయినా పర్లేదు, మీరు గుర్తుంచుకోవాల్సింది ఏంటి అంటే…" |
+| too technical | concept fallback | "concept అర్థం కాకుండా నేను మీకు ఏం చెప్పాలి అనుకుంటున్నా అంటే <takeaway>" (EP04 [06:12]) |
 
 - Define each term the first time it appears in the episode, in ≤ 2 sentences, without more jargon.
 - If a definition needs another term, define that one first ("దానికంటే ముందు simple గా…", EP05b).
@@ -42,7 +42,7 @@ Pick the device by how hard the term is:
 
 ## Examples and analogies (P11)
 - **One concrete example per hero item**, from:
-  - office or IT jobs (managers, freshers, "website ఒక్క hour లో")
+  - office or IT jobs (managers, freshers, a website built in an hour)
   - home and phone life (Google Drive folders, a TV cable, a kirana shop's website)
   - Telugu cinema (Robo/Chitti and the red chip, for AI that builds AI)
   - school (exam, teacher–student)
@@ -60,7 +60,7 @@ Every hero item closes with a "you" line:
   - "conclusion ఏంటి అంటే…"
 - **An imperative in ≥3 items per episode:** "passwords ని change చేసుకోండి", "<skill> నేర్చుకోండి",
   "ఒకసారి try చేయండి". Tools get "<group> కి crazy help అయితది ఇది."
-- **India check:** "US లో already ఉంది, India కి soon వస్తది" / "thank God దాంట్లో India లేదు".
+- **India check:** "US లో ఉంది but India కి soon వచ్చేస్తది" (EP06 [09:24]) / "thank God దాంట్లో India లేదు" (EP05b [12:25]).
 - **Jobs:** frame them as "AI task లని replace చేస్తది కానీ person ని కాదు" + one skill to learn.
   Don't say "career".
 
@@ -77,7 +77,7 @@ Every hero item closes with a "you" line:
   "1 million dollars అంటే అక్షరాల 9 కోట్ల రూపాయలు". Use lakh/crore for Indian money and people.
   Note the exact figure and rate in `notes.md`.
 - **Speed suffixes:** "two days లోనే", "next weekఏ", "30 minutes లోనే".
-- **Percentages on a base of 100:** "ఒక 100 మంది ఉంటే దాంట్లో 27 మంది".
+- **Percentages on a base of 100:** "ఒక 100% company ఉంటే దాంట్లో 27%" (EP04 [02:40]).
 
 ## Sources and certainty (P15)
 | Status in research | How he says it |

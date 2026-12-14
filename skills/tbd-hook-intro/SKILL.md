@@ -47,7 +47,7 @@ usually not spoken; the hook delivers the title's *mood*.
 5. **Intro** (10–25 s, P02), 2–4 sentences:
    - "welcome back to AI news featuring Tech Boy Deepak." (current greeting)
    - One reason to stay: "ఇప్పటి నుంచి AI కి సంబంధించిన updates తెలుసుకోలేదు అనుకోండి మీరు
-     వెనకబడిపోతారు." or "ఈ week కూడా చాలా interesting గా ఉండబోతుంది. videoని last వరకు చూడండి."
+     వెనకబడిపోతారు." or "చాలా interesting గా ఉండబోతుంది. videoని last వరకు చూడండి."
    - Optional one-second subscribe ask: "మీరు AI లో updated గా ఉండాలి అనుకుంటే one second spend
      చేసి కింద subscribe button కొట్టేసేయండి." (Skip it if the mid-video CTA is in; see `tbd-outro-cta`.)
    - "let's go" → first news.

@@ -197,7 +197,7 @@ Findings:
 - **Teaser adjectives inside bridges:** "ఇది కూడా చాలా చాలా viral అయిన update అన్నమాట"
   EP01 [03:01]; "third update వచ్చేసి చాలా interesting గా ఉంటది" EP03 [04:29].
 - **Causal or callback bridges** (C2): "ఎప్పుడైతే … sue చేసిండో ఆ తర్వాత immediateగా…" EP05b
-  [06:24]; "మనం last video ఏ updates లో చూసుకుంటే" EP03 [05:40]; race motif "ఈ race లోకి Meta
+  [06:24]; "మనం last video ఏ updates లో చూసుకుంటే" EP03 [05:40]; race motif "race లోకి Meta
   కూడా enter అవుతుంది" EP02 [07:29].
 Rule: number the first 3 items ("first news వచ్చేసి…"), then use "next update వచ్చేసి
 <Company> నుంచి అన్నమాట" or "next news ఏంటి అంటే". Close a story with "అదన్నమాట <X> update" /
@@ -236,7 +236,7 @@ Findings:
 - **Opener:** "ఇదన్నమాట ఈ week AI news" / "ఇది last three week AI news అన్నమాట" (EP04
   [14:03], EP05b [20:46], EP06 [27:30], EP02 [15:53]).
 - **No recap of items.** At most one takeaway: EP04 [14:06] "ఈ week మొత్తం చూసుకుంటే నాకైతే ఏం
-  గుర్తు చేయాలనిపించింది అంటే cyber security…"; EP03 [14:29] "AI అనేది … ప్రతి దాంట్లోకి
+  గుర్తు చేయాలనిపించింది అంటే cyber security…"; EP03 [14:29] "ప్రతి దాంట్లోకి ఈ AI అనేది
   diversify అవుతుందన్నమాట"; EP05a a prediction.
 - **Schedule promise:** "Friday evening 6:30 కి మన channel లో ఒక video పడతది" EP06; "ప్రతి week
   Friday రోజు evening" EP03 (Friday in 5 episodes).
@@ -307,7 +307,7 @@ Findings:
 - **Domains:** daily life and household (TV cable, Google Drive folders, kirana shops' websites),
   office and IT jobs (managers, freshers, a website in an hour), Telugu and Indian cinema
   (Robo/Chitti and the red chip, EP03 [09:48], EP06 [03:49], EP05a; NTR, EP02), money in
-  Indian terms, school (exam, teacher–student, "ఒక 100% company ఉంటే 27%"), sport (running race).
+  Indian terms, school (exam, teacher–student, "ఒక 100% company ఉంటే దాంట్లో 27%"), sport (running race).
 - **Second-person hypotheticals "అనుకోండి"** (24 in 5 episodes; 9 each in EP05b and EP06):
   "laptop off లో ఉందనుకోండి అది ఆగిపోతది అన్నమాట" EP05b [16:48].
 - **Human-vs-AI time** as the example: "ఒక మనిషి ఇదే train model ని Blender లో తయారు చేయాలి
@@ -383,7 +383,7 @@ Confidence: C3 (English numerals, restating), C2 (rupee conversion by scale)
 Definition: how he signals where a claim comes from and how sure he is.
 Findings:
 - **Hearsay suffix -అంట/-ంట** marks second-hand claims at the verb ending: EP02 ×17, EP05a ×11,
-  EP05b ×29, EP06 ×17. "comment box లో Russian language ఉందంట". In EP02 it is used for scandals
+  EP05b ×29, EP06 ×17. "comment box లో Russian language ఉందంట" (EP05b [00:21]). In EP02 it is used for scandals
   and incidents, never for product launches, which get "అని claim చేస్తున్నారు / చెప్తున్నారు".
 - **Reported-speech frame:** "X ఏమన్నాడు అంటే / ఏం చెప్పినారు అంటే" (EP06 ×15).
 - **Rumour vs fact, explicitly:** "మరి ఇవన్నీ rumors ఆ అంటే rumors కాదు ఇదంతా నిజం" EP05b
@@ -524,7 +524,7 @@ Findings:
     EP05b and EP06, the other way in EP05a. He mixes both, leaning to -తది in newer episodes.
   - **ఉంటది**, never "ఉంటుంది" (58 vs 0 across all 7 episodes).
   - "-ినాయి" for non-human plurals ("వచ్చినాయి").
-  - Short forms "చేసిరు", "చెప్పిండ్రు", "తీసుకొచ్చిర్రు".
+  - Short forms "చేసిరు", "చెప్పిండ్రు", "చేసిర్రు".
 - **Hyderabadi words:** ఫరక్ (difference), పైసలు (money), దందా, "అదరగొట్టేసిర్".
 - **Not used:** bookish Sanskritised Telugu, "ఉంది కదండీ"-style politeness, coastal "-ారు".
 Rule: write all verbs in Telangana forms: చేసినారు (not చేశారు), చేసిండు (not చేశాడు), ఉంటది
@@ -703,6 +703,7 @@ Confidence: C3
     "thank you so much for watching, signing off, Tech Boy Deepak."
 11. **Emotion:** shock in the hook, alternate tense and calm, one fear peak after the middle,
     end on hope or a useful tool. Hype lives in the hook and bridges, not the body.
-12. **Stance:** "AI tasks ని replace చేస్తది, person ని కాదు. AI మీ control లో ఉండాలి."
+12. **Stance:** "ఏవైతే task లు ఉన్నాయో వాటిని AI replace చేస్తది కానీ ఆ person ని AI replace చేయలేదు."
+    "AI మీ control లో ఉండాలి."
 13. **Never:** "hey guys/bro" narration, coastal చేశారు/ఉంటుంది, insane/next level/amazing, a recap
     of all items, a fact not in the research.

@@ -46,11 +46,11 @@ Write one emotion per section in the outline header. The measured shape:
 ## 4. Humour (P26)
 3–6 dry beats per episode, none in a deepfake, abuse or job-loss item:
 - **Voice a company or an AI in the first person:** "నేను release చేస్తా అంటే నేను release చేస్తా";
-  Microsoft: "మాకేం ఫరక్ పడదు, మీరు వెళ్ళిపోండి".
+  Microsoft: "అయినా కూడా మాకేం ఫరక్ పడదు మీరు వెళ్ళిపోండి".
 - **A wry aside about a celebrity** (Musk).
 - **Irony via a callback:** everyone says slow down, then three launches in a week.
 - **Mock a silly villain:** "ఎంత sillyగా దొరికినరు అంటే…".
-- **Absurdity:** "అక్కడ AI call చేస్తుంది, ఇక్కడ AI call lift చేస్తుంది".
+- **Absurdity:** "ఇక్కడ AI call చేస్తుంది అక్కడ AI call ని lift చేస్తుంది".
 - **A film reference:** Robo/Chitti.
 No set-piece jokes, no memes, no roasting viewers.
 
@@ -59,7 +59,7 @@ Excited about capability, serious about safety, practical about jobs. Say it in 
 - "AI మీ control లో ఉండాలి కానీ మీరు AI control లో ఉండొద్దు."
 - "ఏవైతే task లు ఉన్నాయో వాటిని AI replace చేస్తది కానీ ఆ person ని replace చేయలేదు."
 - "growth తో పాటు safety మీద కూడా focus చేయాలి."
-- "ఇప్పటి నుంచి AI updates తెలుసుకోలేదు అనుకోండి మీరు వెనకబడిపోతారు."
+- "ఇప్పటి నుంచి AI కి సంబంధించిన updates తెలుసుకోలేదు అనుకోండి మీరు వెనకబడిపోతారు."
 On predictions, be sceptical first, then won over: "<X> prediction మాత్రమే… కానీ వచ్చేలాగా ఉంది, నాకు అనిపిస్తుంది."
 The viewer should leave feeling more capable, not more scared. No doom, no blind hype.
 

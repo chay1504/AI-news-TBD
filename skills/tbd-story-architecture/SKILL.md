@@ -69,7 +69,7 @@ For every candidate item, fill in one row:
 - **Hold back:** keep one juicy story for the last third.
 - **Callbacks:** at least one "ఇందాక చెప్పిన కదా…" within the episode, and one "last week / last
   video లో చూసుకున్నాం…" to an earlier episode, if the research links to it.
-- **Micro-reveals:** 1–2 "twist ఏంటి అంటే" or self-answered yes/no ("ఆగిండా? ఆగలేదు.").
+- **Micro-reveals:** 1–2 "twist ఏంటి అంటే" or self-answered yes/no ("ఆగిండా Elon Musk ఆగలేదు.").
 - **Demo:** promise it in the hook, re-promise it mid-video, deliver it last.
 - **Late-breaking news** after the script is locked goes in as a live insert: "so guys video
   మొత్తం edit అయిపోయినాక ఇంకో news వచ్చింది, అందుకే ఇది edit లేకుండా పెడుతున్న."
