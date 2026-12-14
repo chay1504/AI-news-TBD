@@ -16,10 +16,15 @@ If YouTube blocks your network too, use the manual route instead:
      or "0:12 text" on one line.
   3. Run:  python3 tools/fetch_transcripts.py --from-paste transcripts/paste/ep04.txt ep04
 
+If you already have YouTube caption files in json3 format (e.g. saved with yt-dlp
+--sub-format json3), import them, keeping word-level timings:
+    python3 tools/fetch_transcripts.py --from-json3 <file.json3> ep04
+
 Outputs, per episode:
-  transcripts/raw/<ep>-<id>.json   [{start, duration, text}]  (machine-readable)
-  transcripts/<ep>-<id>.md         [mm:ss] text lines, with a header and a
-                                   section-marker template for segmenting
+  transcripts/raw/<ep>-<id>.json   [{start, duration, text, words}]  (machine-readable, exact captions)
+  transcripts/asr/<ep>-<id>.md     [mm:ss] text lines, exactly as captioned (never edit)
+The reading copy transcripts/<ep>-<id>.md (English words restored to Latin script,
+section markers filled in) is made from the asr copy; see skills/tbd-transcript-ingest.
 """
 import json
 import re
@@ -28,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "transcripts" / "raw"
-OUT = ROOT / "transcripts"
+OUT = ROOT / "transcripts" / "asr"
 
 # Keep in sync with transcripts/videos.md
 VIDEOS = {
@@ -62,6 +67,7 @@ def parse_ts(ts: str) -> float:
 
 def write_outputs(ep: str, vid: str, segments: list, source: str, lang: str) -> None:
     RAW.mkdir(parents=True, exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     stem = f"{ep}-{vid}"
     (RAW / f"{stem}.json").write_text(
         json.dumps({"episode": ep, "video_id": vid, "source": source, "language": lang,
@@ -73,18 +79,8 @@ def write_outputs(ep: str, vid: str, segments: list, source: str, lang: str) -> 
         f"# {ep.upper()} — https://youtu.be/{vid}",
         "",
         f"- Source: {source} | Caption language: {lang} | Length: {fmt_ts(end)} | Lines: {len(segments)}",
-        "- Fill in the section markers below (see skills/tbd-transcript-ingest/SKILL.md).",
-        "",
-        "## Section markers (fill in)",
-        "",
-        "| Section | Start | End | Note |",
-        "|---------|-------|-----|------|",
-        "| HOOK (cold open) | 00:00 | | |",
-        "| INTRO (greeting, series framing) | | | |",
-        "| NEWS 1 — <topic> | | | |",
-        "| NEWS 2 — <topic> | | | |",
-        "| ... | | | |",
-        "| OUTRO / CTA | | | |",
+        "- Exact captions, unedited. The reading copy with English words restored and",
+        "  section markers is transcripts/" + stem + ".md (see skills/tbd-transcript-ingest/SKILL.md).",
         "",
         "## Transcript",
         "",
@@ -94,7 +90,7 @@ def write_outputs(ep: str, vid: str, segments: list, source: str, lang: str) -> 
         if text:
             lines.append(f"[{fmt_ts(seg['start'])}] {text}")
     (OUT / f"{stem}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"  wrote transcripts/{stem}.md and transcripts/raw/{stem}.json ({len(segments)} lines)")
+    print(f"  wrote transcripts/asr/{stem}.md and transcripts/raw/{stem}.json ({len(segments)} lines)")
 
 
 def fetch(ep: str, vid: str) -> None:
@@ -154,7 +150,37 @@ def from_paste(path: str, ep: str) -> None:
     write_outputs(ep, vid, segments, "manual paste from YouTube 'Show transcript'", "as pasted")
 
 
+def from_json3(path: str, ep: str) -> None:
+    """Import a YouTube json3 caption file (auto or manual), keeping word-level offsets."""
+    vid = VIDEOS[ep]
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    segments = []
+    for ev in data.get("events", []):
+        segs = ev.get("segs")
+        if not segs:
+            continue
+        text = "".join(s.get("utf8", "") for s in segs)
+        if not text.strip():
+            continue  # line-break append events
+        start = ev["tStartMs"] / 1000
+        words = [[round((ev["tStartMs"] + s.get("tOffsetMs", 0)) / 1000, 2), s.get("utf8", "").strip()]
+                 for s in segs if s.get("utf8", "").strip()]
+        segments.append({"start": round(start, 2), "duration": round(ev.get("dDurationMs", 0) / 1000, 2),
+                         "text": text.replace("\n", " "), "words": words})
+    for a, b in zip(segments, segments[1:]):  # rolling captions overlap; end each line where the next starts
+        a["duration"] = round(min(a["duration"], b["start"] - a["start"]), 2)
+    if not segments:
+        sys.exit(f"No caption lines found in {path}")
+    asr = "auto-generated" if any("acAsrConf" in s for ev in data.get("events", []) for s in ev.get("segs", []) or []) else "manual"
+    write_outputs(ep, vid, segments, f"YouTube captions json3 ({asr})", Path(path).suffixes[0].lstrip(".") if len(Path(path).suffixes) > 1 else "?")
+
+
 def main(argv: list) -> None:
+    if argv and argv[0] == "--from-json3":
+        if len(argv) != 3 or argv[2] not in VIDEOS:
+            sys.exit("usage: fetch_transcripts.py --from-json3 <file.json3> <ep id, e.g. ep04>")
+        from_json3(argv[1], argv[2])
+        return
     if argv and argv[0] == "--from-paste":
         if len(argv) != 3 or argv[2] not in VIDEOS:
             sys.exit("usage: fetch_transcripts.py --from-paste <file.txt> <ep id, e.g. ep04>")

@@ -2,14 +2,17 @@
 """
 Measure the parts of the style that can be counted, from timestamped transcripts.
 
-    python3 tools/transcript_stats.py transcripts/raw/*.json            # print report
-    python3 tools/transcript_stats.py transcripts/raw/*.json --out analysis/stats.md
+    python3 tools/transcript_stats.py transcripts/ep*.md --out analysis/stats.md   # reading copies (best)
+    python3 tools/transcript_stats.py transcripts/raw/*.json                       # exact captions
+
+Use the reading copies (English words restored to English letters) for a true
+Telugu-vs-English count. Raw caption JSON writes English words in Telugu letters.
 
 For each episode it reports:
   - length, word count, words per minute (WPM), and WPM per minute (the pace curve)
   - per-section time and WPM, if the section-marker table in transcripts/<ep>-<id>.md is filled in
   - script mix: share of Telugu-script tokens vs Latin (English) tokens
-  - pauses: gaps between caption lines longer than 1.5 s (rough breathing/emphasis proxy)
+  - pauses: gaps longer than 1.5 s (between words when word timings exist, else between lines)
   - the most frequent 2-, 3- and 4-word phrases (candidates for signature phrases)
 Then it repeats the phrase counts across all episodes, so phrases that recur
 in several episodes stand out.
@@ -17,8 +20,8 @@ in several episodes stand out.
 Caveats:
   - YouTube auto-captions have no punctuation, so questions and exclamations cannot be counted here.
     Count those by hand from the audio or a human transcript.
-  - Telugu auto-captions often write English words in Telugu script, so the script-mix figure
-    understates the English share. Treat it as a lower bound.
+  - On raw caption JSON, English words are in Telugu letters, so the script-mix figure is only a
+    lower bound. On the reading copies it is the real Telugu-vs-English word split.
 """
 import json
 import re
@@ -65,8 +68,22 @@ def ngrams(tokens: list, n: int) -> Counter:
     return Counter(" ".join(tokens[i:i + n]) for i in range(len(tokens) - n + 1))
 
 
+def load_md(path: Path) -> dict:
+    segs = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^\[(\d{1,2}:\d{2}(?::\d{2})?)\] (.*)$", line)
+        if m:
+            segs.append({"start": ts(m.group(1)), "duration": 0.0, "text": m.group(2)})
+    for a, b in zip(segs, segs[1:]):
+        a["duration"] = b["start"] - a["start"]
+    if segs:
+        segs[-1]["duration"] = 3.0
+    ep, _, vid = path.stem.partition("-")
+    return {"episode": ep, "video_id": vid, "segments": segs}
+
+
 def analyse(path: Path):
-    data = json.loads(path.read_text(encoding="utf-8"))
+    data = load_md(path) if path.suffix == ".md" else json.loads(path.read_text(encoding="utf-8"))
     segs = data["segments"]
     end = segs[-1]["start"] + (segs[-1].get("duration") or 0)
     all_tokens, per_min = [], Counter()
@@ -81,11 +98,17 @@ def analyse(path: Path):
                 tel += 1
             elif LATIN.search(t):
                 lat += 1
-        if i + 1 < len(segs):
+        if "words" not in s and i + 1 < len(segs):
             gap = segs[i + 1]["start"] - (s["start"] + (s.get("duration") or 0))
             if gap > 1.5:
                 pauses.append((s["start"], round(gap, 1)))
-    md = path.parent.parent / f"{path.stem}.md"
+    # With word-level timings (raw caption JSON), a pause is a start-to-start gap
+    # between consecutive words of more than 1.5 s.
+    words = [w for s in segs for w in s.get("words", [])]
+    for a, b in zip(words, words[1:]):
+        if b[0] - a[0] > 1.5:
+            pauses.append((a[0], round(b[0] - a[0], 1)))
+    md = path if path.suffix == ".md" else path.parent.parent / f"{path.stem}.md"
     sections = load_sections(md, end)
     sec_stats = []
     for name, a, b in sections:
@@ -109,7 +132,7 @@ def main(argv: list) -> None:
         report += [f"## {data['episode'].upper()} — {data['video_id']}", "",
                    f"- Length **{mmss(end)}**, words **{len(toks)}**, overall **{len(toks) / mins:.0f} WPM**",
                    f"- Script mix: Telugu-script tokens **{tel}**, Latin tokens **{lat}** "
-                   f"(Latin share {lat / max(tel + lat, 1):.0%}; a lower bound, see caveats)",
+                   f"(English share {lat / max(tel + lat, 1):.0%})",
                    f"- Pauses > 1.5 s: **{len(pauses)}** "
                    + (f"(first few: {', '.join(f'{mmss(a)} ({g}s)' for a, g in pauses[:8])})" if pauses else ""),
                    "", "**Pace curve (words per minute, by minute):** "
