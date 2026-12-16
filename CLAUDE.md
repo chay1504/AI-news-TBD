@@ -22,8 +22,8 @@ the series' own transcripts.
 | 5 | Emotion and tonality | `skills/tbd-emotion-tonality/SKILL.md` | Emotional arc, emotion per item, hype ceiling, humour, stance on AI | P16 P23–P26 P28 |
 | 6 | Transitions and pacing | `skills/tbd-transitions-pacing/SKILL.md` | Bridges, sentence rhythm, WPM, runtime fitting | P06 P21 P27 |
 | 7 | Outro and CTA | `skills/tbd-outro-cta/SKILL.md` | Wrap-up, take, engagement question, CTA, sign-off | P08 |
-| 8 | Telugu script writer | `skills/tbd-telugu-script/SKILL.md` | Spoken Telugu-English code-mix, phrases, address, dialect, format | P17–P22 |
-| 9 | English script writer | `skills/tbd-english-script/SKILL.md` | Natural Indian-English version, phrase mapping, 1:1 sections | P17–P22 |
+| 8 | Telugu script writer | `skills/tbd-telugu-script/SKILL.md` | Spoken Telugu-English code-mix in English letters: spellings, phrases, address, dialect, format | P17–P22 |
+| 9 | English script writer | `skills/tbd-english-script/SKILL.md` | English reference copy for the team: 1:1 sections, same facts, phrase mapping | P17–P22 |
 | 10 | Script QA | `skills/tbd-script-qa/SKILL.md` | 28-point scorecard against the DNA, plus a sounds-like-him test | all |
 | 11 | Transcript ingest | `skills/tbd-transcript-ingest/SKILL.md` | Fetch or paste, clean and segment transcripts | — |
 | 12 | Style analysis | `skills/tbd-style-analysis/SKILL.md` | Method to extract or refresh the DNA from transcripts | all |
@@ -50,13 +50,15 @@ the series' own transcripts.
 | `analysis/phrase-bank.md` | Verbatim phrases by function, plus fixed English equivalents |
 | `analysis/glossary.md` | How each AI term was explained on air |
 | `analysis/cross-video-synthesis.md` | Parameter-by-parameter patterns across episodes |
-| `research/` | Weekly research dumps (input) |
+| `research/` | Weekly research dumps (input; PDFs are kept with a `.txt` copy) |
 | `scripts/` | Weekly script output (`TEMPLATE.md` to copy) |
 | `tools/fetch_transcripts.py` | Import transcripts: YouTube json3 captions, pasted text, or a direct fetch |
 | `tools/restore_english.py` | Rebuild the reading copies from raw captions with the word map |
 | `tools/transcript_stats.py` | Measure WPM, pace, pauses, code-mix, section timings and recurring phrases |
+| `tools/script_stats.py` | Measure a Roman Tenglish script: words, runtime, English share, annamata, kada, forbidden forms |
+| `tools/roman_english_words.txt` | Extra English words for `script_stats.py` (add any it misses) |
 
-## Current status (2026-12-14)
+## Current status (2026-12-16)
 - ✅ All 7 episode transcripts are in `transcripts/` (timestamped, Telugu with English words in
   English letters, section markers filled).
 - ✅ Every episode is analysed on all 30 parameters (`analysis/per-video/`), merged in
@@ -66,8 +68,13 @@ the series' own transcripts.
   60–75 s teaser-montage hook · mid-video subscribe ask · fixed sign-off.
 - To add a new episode, follow `skills/tbd-transcript-ingest/SKILL.md`, then the "Adding a new
   episode" section of `skills/tbd-style-analysis/SKILL.md`.
+- First weekly scripts: `scripts/2026-12-16-week-11/` (Dec 10–16 research; titled Week-07
+  because YouTube titles count episodes, while the research doc counts calendar weeks).
 
-## Team preferences
-- Telugu script format: _not chosen yet_. Options: Telugu script with English words in Latin
-  script (default), or full Roman Tenglish.
-- English script audience: _not chosen yet_ (pan-India English viewers vs a reference copy).
+## Team preferences (decided 2026-12-16)
+- **Telugu script: everything in English letters** (Roman Tenglish), with the house spellings in
+  `skills/tbd-telugu-script/SKILL.md`. No Telugu letters in `te.md`.
+- **English script: a reference copy for the team**, section by section with the Telugu, to
+  check content and facts. It is not performed.
+- **Upload time:** the team writes it. Scripts leave `[TEAM: upload day + time]` in the outro.
+- **Demos/tutorials:** only some weeks, and the team writes them. Never script a demo.

@@ -90,6 +90,9 @@ the sheets' hand counts differ slightly where they count fused forms or exclude 
   EP06's news). Demos are cue-heavy.
 
 ## 7. Open questions for the team
+**Answered 2026-12-16** (recorded in CLAUDE.md): 1 everything in English letters · 2 a reference
+copy for the team · 3 the team writes the upload slot · 4 demos are occasional and written by the team.
+
 1. **Telugu script format** for the teleprompter: Telugu lipi with English in Latin (as the
    transcripts look), or full Roman Tenglish?
 2. **English script audience:** pan-India viewers (needs `[ALT]` swaps for Telugu cinema

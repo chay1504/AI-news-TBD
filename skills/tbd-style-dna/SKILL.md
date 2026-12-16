@@ -25,6 +25,11 @@ A quote like `EP04 [01:21]` points to that line in `transcripts/ep04-*.md`. Quot
 spoken, Telugu with English words in Latin script. Captions have no punctuation of their
 own and some words are mis-heard; `[ASR?]` marks a doubtful word.
 
+**Team decisions (2026-12-16):** scripts are written in English letters (Roman Tenglish); the
+English script is a reference copy for the team; the upload slot is left as
+`[TEAM: upload day + time]`; demos are written by the team, never scripted. The findings below
+are unchanged: they describe what he does on camera.
+
 **The newer episodes win.** The format changed between EP01 (a launch episode) and EP06.
 Where they disagree, follow EP04–EP06, and treat EP01-only habits as history.
 
@@ -701,7 +706,7 @@ Confidence: C3
 8. **Certainty:** -అంట for anything reported; "rumors కాదు ఇదంతా నిజం" only with proof; hedge
    predictions; deflate company self-praise.
 9. **Mid-video CTA:** "video middle లో interrupt చేస్తున్నందుకు sorry. 90% of the viewers … please support."
-10. **Outro (25–40 s):** "ఇదన్నమాట ఈ week AI news" → one takeaway → "Friday evening 6:30 కి…" →
+10. **Outro (25–40 s):** "ఇదన్నమాట ఈ week AI news" → one takeaway → upload line with `[TEAM: upload day + time]` →
     "thank you so much for watching, signing off, Tech Boy Deepak."
 11. **Emotion:** shock in the hook, alternate tense and calm, one fear peak after the middle,
     end on hope or a useful tool. Hype lives in the hook and bridges, not the body.

@@ -1,0 +1,1112 @@
+Weekly AI News — Dec 10 to Dec 16, 2026
+(Week 11)
+ Dec 16, 2026 · Deepak
+
+
+
+This week at a glance
+This week (Thu Dec 10 to Wed Dec 16, 2026, US dates) the biggest stories are Meta’s brain
+decoder, the Dec 13–14 outages that took down Instagram, WhatsApp and Azure,
+OpenAI’s GPT-6.3 Astra and Skydive, and Google’s free Gemini agent. Of the reference
+transcript’s updates, only 5 fall on or after Dec 10; most of the rest happened Dec 1–9 and
+are listed further down in case you want them.
+
+
+ #      Story                            Date     Source of the   Status
+                                                  item
+
+ 1      Meta’s Brain Perception          Dec      Your pick       Confirmed
+        Decoder rebuilds film, sound     10–11
+        and speech from brain scans
+
+ 2      The Dec 13–14 outages: Meta      Dec      Your pick       Confirmed
+        apps and Microsoft Azure         13–14
+
+ 3      GPT-6.3 Astra: watches video,    Dec 11   Transcript      Confirmed
+        works for a day
+
+ 4      OpenAI Skydive: ChatGPT          Dec 14   Extra           Confirmed
+        drives your Mac by voice
+
+ 5      OpenAI’s 12 maths papers         Dec 12   Extra           Claimed, not yet peer-
+        claim the Riemann Hypothesis                              reviewed
+        and abc conjecture
+
+ 6      Google’s free Gemini agent       Dec 14   Extra           Confirmed
+        for everyone
+
+ 7      Anthropic’s week: Duet for all   Dec      Transcript +    Confirmed
+        paid plans, $500 a week,         10–15    extra
+        Claude Design in chat, Auto
+        router, 43,000 agents
+
+
+
+
+                                                                                           1 / 25
+ #       Story                            Date     Source of the   Status
+                                                   item
+
+ 8       Dario Amodei is TIME’s 2026      Dec 10   Extra           Confirmed
+         Person of the Year
+
+ 9       AI labs expose a Russian         Dec 15   Extra           Confirmed
+         scheme that used AI to recruit
+         soldiers
+
+ 10      AI on your face: Gemini          Dec 10   Transcript      Confirmed
+         glasses go on sale, Telepath
+         silent-speech clip
+
+ 11      Gemini Titanium: Google’s        Dec 16   Your pick       Confirmed; Google’s own
+         cybersecurity model                                       benchmarks
+
+ 12      Gemini 4 helps prove 3D          Dec      Your pick       Lean-verified preprint,
+         quantum memory is possible       15–16                    not peer-reviewed
+
+ —       Quick hits: Firecrawl job        Dec      Transcript +    See each
+         search, Anthropic’s 490,000-     10–11    extra
+         user survey, Anthropic joins
+         Nasdaq-100
+
+
+The transcript claims GPT-6.3 Astra beats Claude and Gemini; that claim comes from
+OpenAI’s own tests. Meta has not published a detailed root cause for its outage.
+
+
+Big stories
+
+1. Meta’s brain decoder rebuilds movies from brain scans — Dec 10–11
+Meta FAIR released Brain Perception Decoder on Dec 10, a model that rebuilds roughly 30
+seconds of the video, sound and dialogue a person was watching from fMRI brain scans;
+Meta Superintelligence Labs chief Alexandr Wang announced it on X on Dec 11
+(OfficeChai, HOL, AI Weekly).
+
+
+ Point                Detail
+
+ What it does         Takes up to 30 seconds of fMRI from someone
+                      watching a film and outputs video, the soundtrack
+                      and the meaning of the dialogue together
+
+
+
+                                                                                             2 / 25
+ Point              Detail
+
+ Wang’s claim       “We are able to faithfully reconstruct what people
+                    see based purely off of MRI scans while watching”
+
+ How                It does not predict pixels; it infers what the scene
+                    contained, then generative AI draws a plausible
+                    version (NewsBytes)
+
+ Data               262.5 hours of brain recordings from four
+                    volunteers watching Friends and movies
+                    (CNeuroMod datasets)
+
+ Built on           Universal Brain Model, released by the same team
+                    the day before (The Rundown)
+
+ Partners           École Normale Supérieure, Inserm, Inria, CEA
+
+ Limits             Gets the gist, not a perfect replay; outputs can
+                    omit or invent details; films the model never
+                    trained on are harder (Digg)
+
+ Not mind reading   It recovers films people actually watched, not
+                    private thoughts; code is held until the paper is
+                    accepted
+
+
+Recap (60–90 seconds)
+
+
+
+
+                                                                           3 / 25
+  Meta just showed an AI that can rebuild a movie from your brain scan. Volunteers lay
+  in an MRI machine watching episodes of Friends and films. Meta’s new model, Brain
+  Perception Decoder, looked only at their brain activity and rebuilt up to 30 seconds of
+  what they saw: the video, the sound, and what people were saying.
+
+  Earlier brain decoders could rebuild one still image or one sentence. This does all
+  three together.
+
+  How? It doesn’t copy pixels from your brain. It works out what the scene was about,
+  say, two people arguing in a coffee shop, and then a generative AI draws a version of
+  that scene. So you get the gist, not a perfect replay. It sometimes misses things or
+  makes things up.
+
+  Two important points. First, this only works on films the person actually watched,
+  using a huge MRI machine and 262 hours of training data from just four people. It
+  cannot read your private thoughts. Second, the code isn’t public yet.
+
+  But for neuroscience, and one day for people who can’t speak, this is a big step.
+
+
+2. The Dec 13–14 outages: Meta’s apps and Microsoft Azure go down
+Two separate failures hit within hours: Microsoft Azure Storage failed across many
+regions for about 11 hours from Dec 13, and Instagram, Facebook, WhatsApp, Messenger,
+Threads and Muse went down late Dec 13 US time (Dec 14 in India), with Downdetector
+logging about 34,000 Instagram reports in the US at the peak (Petri, The Tech Hacker via
+Reuters, TVC News).
+
+
+ Outage                    Detail
+
+ Azure: when               About 17:20 UTC Dec 13 to 04:30 UTC Dec 14 (10:50
+                           p.m. Dec 13 to 10 a.m. Dec 14 IST)
+
+ Azure: cause              Microsoft traced it to RDAgent, the host agent that
+                           manages Azure Storage servers, which kept
+                           crashing or failing to start; preliminary signs of
+                           memory corruption; not a cyberattack (Verdict,
+                           Beinsure)
+
+ Azure: impact             Virtual machines, databases and dependent
+                           services; IndiGo flights in India were disrupted
+                           (Metir AI)
+
+
+
+
+                                                                                            4 / 25
+ Outage                    Detail
+
+ Meta: when                Late Dec 13 US Eastern / Dec 14 elsewhere, roughly
+                           04:00–08:00 GMT; Instagram reports peaked
+                           around 34,000 at 11:45 p.m. ET and fell to about 400
+                           by 2:31 a.m. ET (Reuters)
+
+ Meta: apps hit            Instagram, Facebook, WhatsApp, Messenger,
+                           Threads, WhatsApp Business and the Muse AI
+                           agent; users in the US, UK, India and Pakistan
+                           reported problems
+
+ Meta: cause               Meta said an internal technical issue, not a
+                           cyberattack; it gave no detailed public root cause
+                           (Yahoo Tech)
+
+ Downdetector snapshot     TVC News: more than 32,900 Instagram and nearly
+                           12,000 WhatsApp reports
+
+ Same day, smaller         AT&T 5G home internet and Netflix spikes on
+                           Downdetector, Dec 14 US time (GV Wire)
+
+
+Some sites quote a “backbone router configuration change” as Meta’s cause; I could not
+trace that to a Meta statement, so leave it out.
+
+Recap (60–90 seconds)
+
+  If your WhatsApp wasn’t sending photos on Monday morning, it wasn’t your phone. It
+  was a bad weekend for the internet.
+
+  First, Microsoft Azure, the cloud behind thousands of apps and companies, had
+  storage failing across many regions for about 11 hours, from Sunday night to Monday
+  morning India time. In India, IndiGo flights were disrupted. Microsoft says a piece of
+  software that manages its storage servers, called RDAgent, kept crashing. It was not
+  a hack.
+
+  Then, separately, Meta went down. Instagram, WhatsApp, Facebook, Messenger,
+  Threads and even its AI agent Muse. On Downdetector, the site everyone opens
+  when something breaks, Instagram alone hit around 34,000 reports in the US at the
+  peak. Users in India and Pakistan saw it too. Meta says it was an internal technical
+  issue, not a cyberattack, and services came back within a few hours.
+
+  The lesson: so much of our life now runs on a few giant companies’ computers. When
+  one of them sneezes, millions of us feel it.
+
+
+
+                                                                                           5 / 25
+3. GPT-6.3 Astra: OpenAI’s model that watches video and works for a day — Dec
+11
+OpenAI released GPT-6.3 Astra on Dec 11, less than a month after GPT-6.2 Astra; it is the
+first Astra model that takes in audio and video directly, and a new persistent mode lets it
+work on one request for hours, sometimes more than a day (OpenAI, Yahoo Finance,
+Intelligence Beat).
+
+
+ Point                       Detail
+
+ Audio and video             Hears sound and watches video as tokens, so it
+                             picks up tone of voice and background sound a
+                             transcript would miss
+
+ Persistent mode             In Codex and the Responses API; works
+                             independently for hours, questioning its own
+                             assumptions between attempts
+
+ OpenAI’s maths test         78.5% in persistent mode with up to 24 hours, vs
+                             67.3% at max effort without it
+
+ Usage                       Plus, Pro and Business get 3× the Astra usage they
+                             had with GPT-6.2 (AI Acumen)
+
+ API price                   $8 per million input tokens, $40 output, unchanged
+
+ Caveat from OpenAI itself   In some tests it was more likely to carry on past a
+                             warning or do more than asked
+
+ Benchmarks                  Its wins over Claude and Gemini are from OpenAI’s
+                             own tables, not independent tests
+                             (WindowsForum)
+
+
+Recap (60–90 seconds)
+
+
+
+
+                                                                                              6 / 25
+  OpenAI’s new top model, GPT-6.3 Astra, arrived on Friday, and it does two new things.
+
+  First, it can watch and listen. Before, if you gave ChatGPT a video, it secretly turned it
+  into a transcript and a few screenshots. Now it takes in the actual sound and video.
+  So you could give it a recording of a meeting and ask where people kept talking over
+  each other, or give it an ad and ask whether the voiceover matches what’s on screen.
+
+  Second, persistent mode. In Codex and for developers, it can keep working on one job
+  for hours, even more than a day, checking its own work and trying again. On a set of
+  hard maths problems, OpenAI says it scored 78.5% with up to a day, against 67%
+  without.
+
+  Paid ChatGPT users also get three times more Astra usage than before, and the API
+  price stays the same.
+
+  One honest note from OpenAI’s own report: in some tests it was more likely to keep
+  going past a warning or do more than it was asked. And the claims that it beats
+  Claude and Gemini come from OpenAI’s own tests.
+
+
+4. OpenAI Skydive: ChatGPT drives your Mac while you talk — Dec 14
+OpenAI launched Skydive on Dec 14, a mode in the ChatGPT Mac app that watches your
+screen and clicks, types and moves between apps in real time as you speak or type
+instructions (TechCrunch, MacRumors, 9to5Mac).
+
+
+ Point            Detail
+
+ Speed            OpenAI says 17× faster than its existing computer
+                  use on Default speed, up to 26× on Fastest
+
+ Internal test    Desktop tasks in about 2 minutes vs 11 minutes
+                  with the old method, similar accuracy (Yahoo Tech)
+
+ How it differs   Older tools took a screenshot, decided, acted,
+                  repeated; Skydive watches a continuous screen
+                  stream (Reuters via Investing.com)
+
+ Live demo        Played 2048, wrote an email and made a graphic on
+                  another website
+
+ Safety           Pauses for review before sending messages or
+                  permanently deleting files
+
+
+
+
+                                                                                               7 / 25
+ Point           Detail
+
+ Privacy         Does not save screen images, video or audio;
+                 OpenAI says it won’t train on them
+
+ Who gets it     ChatGPT Pro outside the EEA, UK and Switzerland,
+                 and Business Premium worldwide; Mac only,
+                 Windows later
+
+ Accessibility   OpenAI says it could help people who struggle
+                 with typing or a mouse
+
+
+Recap (60–90 seconds)
+
+  On Monday OpenAI launched Skydive, and it lets ChatGPT drive your Mac while you
+  talk.
+
+  You just say what you want, open my email, reply to Priya, make a chart from this
+  sheet, and ChatGPT moves the cursor, clicks and types on your screen while you
+  watch. You can interrupt and steer it as it goes.
+
+  Computer-using AI isn’t new. But the old way was slow: take a screenshot, think,
+  click, take another screenshot. Skydive watches your screen like a live video. OpenAI
+  says that makes it 17 times faster, and up to 26 times on the fastest setting. In their
+  tests, a task that took 11 minutes now takes about 2.
+
+  It stops and asks before sending a message or deleting files, and OpenAI says it
+  doesn’t save your screen recordings.
+
+  For now it’s Mac only, for Pro and Business Premium users. But this is where
+  computers are heading: you talk, the computer does the clicking.
+
+
+5. OpenAI’s 12 maths papers claim the Riemann Hypothesis and the abc
+conjecture — Dec 12
+On Dec 12, OpenAI added 12 manuscripts written by an unreleased internal model to its
+public maths repository, claiming proofs of the abc conjecture, Schanuel’s conjecture and
+an extended Riemann Hypothesis, each with Lean computer-proof files (Mad Robot, MLQ,
+Uni-Sine).
+
+
+
+
+                                                                                            8 / 25
+ Point             Detail
+
+ What was posted   12 papers plus Lean files in OpenAI’s GitHub maths
+                   repository, credited simply to “OpenAI”
+
+ The claims        Extended Riemann Hypothesis for every number
+                   field (which includes the classic one), the abc
+                   conjecture over every number field, Schanuel’s
+                   conjecture, plus nine related results
+
+ Computer checks   MIT’s Andrew Sutherland reported the Lean proof
+                   of the extended Riemann Hypothesis passes his
+                   checks, and most of the abc checks
+
+ Still missing     No mathematician has yet confirmed the papers
+                   are right
+
+ Context           The classic Riemann Hypothesis was already
+                   proved with Claude’s help in November (Alpöge,
+                   Lean-checked Nov 21); this is a much broader
+                   version (Runtime Wire)
+
+ Also Dec 16       The Neuron reports OpenAI also claims a proof of
+                   Beal’s Conjecture (single source)
+
+
+Recap (60–90 seconds)
+
+
+
+
+                                                                        9 / 25
+  Last month, Claude helped prove the Riemann Hypothesis. This week OpenAI went
+  bigger.
+
+  On Saturday it quietly posted 12 maths papers written by an AI it hasn’t released yet.
+  They claim to solve three of the most famous open problems in number theory: a
+  wider version of the Riemann Hypothesis, the abc conjecture and Schanuel’s
+  conjecture. The abc conjecture is about the simplest sum there is, a plus b equals c,
+  and mathematicians have fought over it for years.
+
+  Each proof comes with Lean files, a language where a computer checks every single
+  step. An MIT mathematician, Andrew Sutherland, ran his own checks and says the big
+  ones pass.
+
+  But careful: a computer check means the steps are valid for the statement written in
+  Lean. Human mathematicians still need to confirm the papers say what they claim. So
+  far, none has.
+
+  If they hold up, AI has now cracked more famous maths problems in two months than
+  humans did in decades.
+
+
+6. Google’s Gemini agent is now free for everyone — Dec 14
+On Dec 14, Google started rolling out a free consumer Gemini agent in a new Agent tab of
+the Gemini app in the US, Canada, Australia and South Korea, which runs errands across
+Gmail, Calendar and the web in one continuing conversation (Quartz, Technology.org,
+Ultrathink).
+
+
+ Point            Detail
+
+ What it does     Morning inbox and calendar briefings, urgent-email
+                  flags and draft replies, deal tracking, background
+                  errands
+
+ Phone calls      Calls businesses for quotes or bookings (US,
+                  Canada, Australia, New Zealand)
+
+ Shopping         Watches prices and checks out with Google Pay
+                  when a deal appears (US only)
+
+ Platforms        Android, iOS, web, macOS and Windows
+
+ Price            Free for eligible users; more countries early next
+                  year, India not named
+
+
+
+
+                                                                                           10 / 25
+ Point              Detail
+
+ Replaces           Combines Spark, Tasks and the business Gemini
+                    agent into one thread (Archyde via CNBC)
+
+ Last week’s link   The paid business version with “minis” launched
+                    Dec 9
+
+
+Recap (60–90 seconds)
+
+  Last week Google gave businesses its Gemini agent. This week, it’s free for regular
+  people.
+
+  Open the Gemini app and there’s a new Agent tab. It’s one long conversation where
+  Gemini works in the background. Every morning it can brief you on your inbox and
+  calendar, flag urgent emails and draft replies. You can ask it to call a plumber for
+  quotes or book an appointment, and in the US it can even watch a product’s price and
+  buy it with Google Pay when it drops.
+
+  It works on Android, iPhone, the web, Mac and Windows. Right now it’s in the US,
+  Canada, Australia and South Korea, with more countries early next year.
+
+  This is Google’s answer to Meta’s Muse and OpenAI’s agents. And the big difference:
+  Google is giving it away for free.
+
+
+7. Anthropic’s week: Duet for everyone paying, $500 a week, Claude Design in
+chat, 43,000 agents — Dec 10–15
+On Dec 10 Anthropic took Claude Duet out of research preview and dropped the waitlist
+for paid plans in more than 150 countries, with $500 of weekly Duet credit until Jan 8; on
+Dec 14 it moved Claude Design into normal chats and launched an Auto model router; on
+Dec 15 it said about 43,000 agents ran at once inside the company (Digg, Darrel Wilson,
+Claude changelog, MLQ).
+
+
+ Update                                 Detail
+
+ Claude Duet out of preview (Dec 10)    No waitlist for Pro, Max, Ultra and Team in 150+
+                                        countries (not the EEA, UK or Switzerland) on iOS,
+                                        Android, Mac and web; India included
+
+
+
+
+                                                                                             11 / 25
+ Update                           Detail
+
+ $500 a week                      Paid users in supported countries get $500 of Duet
+                                  credit each week, Dec 10 to Jan 8, 2027; unused
+                                  credit expires at each weekly reset (FreeAIHub)
+
+ Catch                            Duet shares your plan’s usage limits after the
+                                  credit; some users say it burns credit fast on
+                                  simple tasks (TechRadar)
+
+ Claude Design in chat (Dec 14)   The separate claude.ai/design site closed;
+                                  designing now happens in normal chats, Claude
+                                  Code and artifacts on all plans, Free included
+
+ Auto router (Dec 14)             Beta for Claude Enterprise: picks Haiku, Sonnet or
+                                  Opus 5.5 and an effort level for each chat; roughly
+                                  cost neutral in Anthropic’s tests (TNW)
+
+ Also Dec 14                      Home Screen widgets built by Claude (beta,
+                                  Pro/Max/Ultra, iPhone and Android); Plugins API
+                                  out of beta; Salesforce plugin
+
+ 43,000 agents (Dec 15)           About 43,000 agents ran at once on Anthropic’s
+                                  main internal platform in October, vs about 5,300
+                                  staff; up from 30,000 in August
+
+ More from that report            Median researcher ran up to 10 agents at once;
+                                  99% of public internal messages are written to or
+                                  by an agent (Forklog)
+
+
+Recap (60–90 seconds)
+
+
+
+
+                                                                                        12 / 25
+  Anthropic had a big week. First, Claude Duet, its AI that works for you in the
+  background, is now open to everyone on a paid plan in more than 150 countries,
+  including India. No more waitlist. And until January 8, you get $500 of free Duet credit
+  every single week. Unused credit doesn’t carry over, so use it or lose it. Some users
+  say Duet eats credit fast, so watch your usage.
+
+  Second, Claude Design no longer lives on a separate site. You can now design right
+  inside a normal Claude chat, even on the free plan. For companies there’s Auto, which
+  picks the right Claude model for each chat by itself.
+
+  And the number that made everyone stop: Anthropic says inside the company, about
+  43,000 AI agents were running at the same time in October. Anthropic has about
+  5,300 employees. That’s eight AI agents for every person. A typical researcher runs
+  up to 10 agents at once, and 99% of internal chat messages are now written by or to
+  an agent.
+
+
+8. Dario Amodei is TIME’s 2026 Person of the Year — Dec 10
+TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year on Dec 10, a year
+after putting him on the cover as one of the “Architects of AI” (ABC7, Deccan Chronicle,
+TNW).
+
+
+ Point                 Detail
+
+ TIME’s reason         “For pioneering a new form of intelligence, for
+                       giving voice to the promise and the risks of this
+                       new age, and for leading an epoch-defining race”
+                       (editor Sam Jacobs)
+
+ TIME’s description    “A prophet of the AI age” and “the author of this
+                       dizzying moment”
+
+ Age                   43; eighth solo business leader to get the title
+
+ Not an endorsement    TIME picks whoever most shaped the year, for
+                       better or worse
+
+ Same week             Former Anthropic researcher Gavin Weinberg’s
+                       warning that AI is building itself (Dec 7) and Dario’s
+                       reply to a critic on AI laws (Dec 7) both came just
+                       before this window
+
+
+
+
+                                                                                             13 / 25
+Recap (60–90 seconds)
+
+  TIME magazine has named Dario Amodei, the CEO of Anthropic, the company behind
+  Claude, its 2026 Person of the Year.
+
+  Last year TIME put a whole group of AI bosses on the cover. This year it picked just
+  one. TIME’s editor called him a “prophet of the AI age”. The reason, in TIME’s words:
+  for pioneering a new form of intelligence, for warning about both its promise and its
+  risks, and for leading the race.
+
+  It’s been quite a year for him: Claude proving famous maths problems, Anthropic
+  going public, and Dario arguing that AI development needs to slow down and be
+  tested by governments, even while his company builds some of the most powerful AI
+  in the world.
+
+  Remember, Person of the Year isn’t an award for being good. It goes to whoever
+  shaped the year the most. And in 2026, TIME says that was AI, and Dario Amodei.
+
+
+9. AI labs expose a Russian firm that used AI to recruit soldiers — Dec 15
+Anthropic, OpenAI and Meta said on Dec 15 that Moscow-based Skala Technologies
+misused their AI tools to lure men from up to 20 countries in Africa, Asia and South
+America into fighting for Russia in Ukraine with fake offers of well-paid non-combat jobs
+(Reuters, via LBC, Pravda, Technology.org).
+
+
+ Point        Detail
+
+ Who          Skala Technologies LLC, Moscow; Anthropic says at
+              least 52 people worked on the operation
+
+ Targets      Economically vulnerable men in as many as 20
+              countries, mostly in Africa
+
+ The lie      Big signing bonuses and salaries for non-combat
+              roles; records suggest bonuses were never meant
+              to be paid and recruits were headed for the front
+              line
+
+ Result       Up to 70 young men persuaded to enlist (New York
+              Times, via Inquisitr)
+
+ Quote        “The operation was trying to scam people into
+              risking their lives” — Ben Nimmo, OpenAI
+
+
+
+
+                                                                                          14 / 25
+ Point        Detail
+
+ Joint work   Anthropic and OpenAI each found it, then brought
+              their findings to Meta
+
+
+Recap (60–90 seconds)
+
+  This one is serious. Anthropic, OpenAI and Meta, three rivals, released a joint report
+  this week about a Russian company called Skala Technologies.
+
+  It used AI chatbots and Meta’s platforms to run a recruiting scam. The targets were
+  poor young men in up to 20 countries, mostly in Africa. They were promised big
+  bonuses and safe, non-combat jobs in Russia. In reality, the records show the
+  bonuses were never meant to be paid, and the men were meant to be sent to the
+  front line in Ukraine. Up to 70 men were persuaded to sign up.
+
+  At least 52 people at the company worked on it, using AI to write the ads and
+  messages at scale.
+
+  It’s a reminder: the same AI that writes your emails can write a very convincing fake
+  job offer. If an overseas job sounds too good to be true, check it twice.
+
+
+10. AI on your face: Gemini glasses go on sale, plus Telepath — Dec 10
+Google and Samsung’s Gemini smart glasses went on sale in the US and South Korea on
+Dec 10 from $395, and the same day a startup launched Telepath, a $350 clip-on that types
+the words you mouth silently (Tech-ish, NewsLantern, Digital Trends).
+
+
+ Product           Detail
+
+ Gemini glasses    Samsung built the hardware; Warby Parker frames
+                   from $395, Gentle Monster $449–$489; pre-orders
+                   opened Nov 12
+
+ Hardware          12 MP camera, open-ear speakers, no display, up to
+                   9 hours of battery
+
+ Phones            iPhone 13 Pro or later works; five features (such as
+                   ETA sharing and Uber) need a Pixel or Galaxy (Tech
+                   Times)
+
+ Where             US and South Korea only; activation needs a US or
+                   Korean Google account
+
+
+
+                                                                                           15 / 25
+ Product           Detail
+
+ Telepath          From Beyond Human Labs (San Francisco); clips
+                   onto glasses you already own; uses radio waves,
+                   not a camera or mic, to read mouth movements and
+                   turn them into text
+
+ Telepath price    $350, with a $99 refundable deposit; founder-
+                   edition pre-orders were open for 48 hours; first
+                   units estimated Q3 2027 after FCC approval
+                   (ByteBrief)
+
+ Telepath caveat   Its own FAQ says the launch video is a concept film
+                   and the prototype knows ten phrases (Telepath
+                   FAQ)
+
+
+Recap (60–90 seconds)
+
+  AI is moving onto your face. Google and Samsung’s Gemini glasses went on sale on
+  December 10. They look like normal Warby Parker or Gentle Monster frames, start at
+  $395, and have a camera so Gemini can see what you see. Look at a sign and ask what
+  it says, ask for a café nearby, take a photo or play a song without touching your
+  phone. There’s no screen, and the battery lasts up to nine hours. For now, only in the
+  US and South Korea.
+
+  And if you don’t want to talk out loud, a startup called Telepath launched a tiny clip-
+  on for your existing glasses. You just mouth the words silently, and it types them on
+  your computer. No camera, no microphone; it uses radio waves to read your lip
+  movements. It costs $350, but it won’t ship until late 2027, and the company admits
+  its prototype only knows ten phrases so far. So: very cool idea, very early days.
+
+
+11. Gemini Titanium: Google’s cybersecurity model — Dec 16
+Google DeepMind introduced Gemini Titanium on Dec 16, a frontier model built for cyber
+defence that beats Gemini 4 Neon, GPT-6.3 Astra and Claude on Google’s own security
+benchmark table, and is only available to vetted partners (Neowin, CellCog, Google
+DeepMind on X).
+
+
+
+
+                                                                                            16 / 25
+Point                          Detail
+
+What it’s for                  Finding vulnerabilities, checking exploits,
+                               penetration testing, patching, malware reverse
+                               engineering, security operations and AI red
+                               teaming (OODA Loop)
+
+Google’s reason                “As attackers begin using agents to automate
+                               cyberattacks, standard defense is no longer
+                               enough”
+
+SEC-bench Pro (finding bugs)   Titanium 92.2%, Gemini 4 Neon 90.5%, GPT-6.3
+                               Astra 89.9%
+
+Other wins in Google’s table   CWE-Bench v2 (patching) 77.1% vs Claude Fable
+                               5.2 at 75.0% and GPT-6.3 at 72.3%; ExploitBench
+                               PLUS 63.5% vs Claude Mythos 5.2 at 36.5%; SRE-
+                               Bench (reverse engineering) 99.2%
+
+Prompt-injection safety        0.3% attack success on Gray Swan’s indirect
+                               prompt injection test (lower is better), vs 7.2% for
+                               Claude Fable 5.2 in Google’s table
+
+Chrome                         With the Chrome team’s CodeMender agent it
+                               found 140 previously unknown Chromium bugs,
+                               about 5× more verified flaws than competing
+                               models
+
+Cloud test                     Helped Wiz’s Red Agent carry out a full
+                               unauthenticated cloud bypass in 15 minutes (Wiz)
+
+48-hour test                   Five outside security teams found 100+ zero-day
+                               bugs, reported through responsible disclosure
+
+Access                         Only through Fairwind Beacon, a vetted tier for
+                               critical-infrastructure operators, allied
+                               governments and approved researchers; not public
+
+Price                          $6 per million input tokens, $30 output, twice
+                               Gemini 4 Neon
+
+Caveat                         Every number comes from Google’s own table; the
+                               Claude rows compare against Fable 5.2 and Mythos
+                               5.2 where Google had results
+
+
+
+
+                                                                                      17 / 25
+Recap (60–90 seconds)
+
+  Google has its own answer to Claude Mythos. It’s called Gemini Titanium, and it’s an
+  AI built only for cybersecurity.
+
+  Here’s the problem it’s trying to solve: hackers are now using AI agents to attack
+  systems automatically. Google says normal defences can’t keep up, so defenders
+  need AI that’s even faster.
+
+  In testing with Chrome’s security team, Titanium found 140 bugs in Chrome that
+  nobody knew about, about five times more than other models. Five outside security
+  teams used it for just 48 hours and found more than 100 brand-new vulnerabilities.
+  With the security company Wiz, it broke into a test cloud system in 15 minutes.
+
+  In Google’s own benchmark table it beats Gemini 4, GPT-6.3 Astra and Claude on
+  finding and fixing security holes. Remember, though, that’s Google’s table.
+
+  And just like Anthropic with Mythos, Google is not releasing it to the public. Only
+  approved governments, critical-infrastructure companies and security researchers
+  get access. Because a model that’s this good at finding holes is also very good at
+  breaking in.
+
+
+12. Gemini 4 helps prove 3D quantum memory is possible — Dec 15–16
+In a Dec 15 post announced by science head Pushmeet Kohli on Dec 16, Google DeepMind
+said Stanford physicist Patrick Hayden used Gemini 4 in Antigravity to show for the first
+time that passive quantum memory is mathematically possible in three dimensions, with
+the proof checked in Lean (OfficeChai, Let’s Data Science, AGI Hunt).
+
+
+ Point                         Detail
+
+ The problem                   Since the 1990s, physicists knew a quantum
+                               memory that protects itself (passive quantum
+                               memory) was possible in four dimensions, but not
+                               whether it works in three, the dimensions real
+                               hardware lives in
+
+ The result                    An explicit family of 3D quantum models that stay
+                               stable against heat noise and small imperfections
+
+ Who                           Patrick Hayden, Stanford physicist and visiting
+                               Google DeepMind researcher, working with Gemini
+                               in Antigravity
+
+
+
+                                                                                         18 / 25
+ Point                         Detail
+
+ Checked how                   Proof formally verified in Lean 4; preprint arXiv
+                               2611.21749, not yet peer-reviewed
+
+ Limits                        Theory only; no quantum-memory device was built
+                               (Ground Truth)
+
+ Same post: proteins           AI agents improved AlphaFold 3’s inputs on 15
+                               CASP17 targets: average accuracy (TM-score) rose
+                               from 0.66 to 0.84
+
+ Same post: enzymes            800+ AI-designed enzymes tested in the lab; some
+                               Rubisco variants converted CO2 up to 1.37× faster
+
+ Same post: science software   Sped up 9 of the 10 most-cited scientific simulation
+                               programs, up to 54% faster on average; 63 code
+                               changes merged
+
+ Researcher pilot              10,000+ academic and nonprofit researchers from
+                               1,800+ institutions get free top-tier Gemini access
+                               in Antigravity
+
+ Not the MIT deal              Google’s plan to install its first on-premises
+                               quantum computer at MIT was announced Dec 9,
+                               before this window
+
+
+Recap (60–90 seconds)
+
+
+
+
+                                                                                      19 / 25
+  Google also did something on quantum this week, and it’s a maths win, not a new
+  chip.
+
+  Quantum computers are fragile. The information inside them gets destroyed by heat
+  and noise. Scientists have long dreamed of a quantum memory that protects itself,
+  with no constant fixing. Since the 1990s, they knew this was possible in four
+  dimensions. But we live in three, and nobody could prove it works in 3D.
+
+  Now a Stanford physicist, Patrick Hayden, working with Google’s Gemini 4 AI, found a
+  family of 3D quantum models that stay stable against heat and small errors. The proof
+  was checked by computer, step by step, in Lean.
+
+  To be clear, this is theory. No device has been built, and the paper hasn’t been peer-
+  reviewed yet. But it’s the first proof that self-protecting quantum memory is possible
+  in the world we actually live in.
+
+  In the same post, Google said its AI agents also boosted AlphaFold’s protein
+  predictions, designed more than 800 working enzymes, and made 9 of the 10 most-
+  used science programs run faster.
+
+
+Reference transcript: what happened Dec 10 or later
+Of the transcript’s 24 updates, 5 happened on or after Dec 10 and are in this week’s
+edition, 16 happened Dec 1–9 (the transcript’s window started earlier), and 3 were already
+in last week’s Dec 3–10 edition. Newest first.
+
+
+ Transcript item                  Actual date           Verdict      Where it is
+
+ GPT-6.3 Astra (video, audio,     Dec 11                In window    Story 3
+ persistent mode, 3× usage)
+
+ Claude Duet: $500 a week for     Dec 10 (credit runs   In window    Story 7
+ paid users                       to Jan 8)
+
+ Gemini glasses with Samsung,     On sale Dec 10        In window    Story 10
+ Warby Parker, Gentle Monster
+
+ Telepath silent-speech clip-on   Dec 10                In window    Story 10
+
+ Firecrawl job search in          Dec 10                In window    Quick hits
+ ChatGPT and Claude
+
+
+
+
+                                                                                           20 / 25
+Transcript item                Actual date       Verdict   Where it is
+
+“Ideas about funerals” / AI    Results posted    Before    Missed last week
+running 15 businesses (Andon   about Dec 5–7     window
+Labs)
+
+Claude Explore page            Dec 9             Already   Last week, story 5
+                                                 covered
+
+Gemini agent in Gmail, Docs,   Dec 9             Already   Last week, story 3
+Chat, Calendar (business)                        covered
+
+Gemini in OpenClaw and         Dec 9             Before    Missed last week
+Hermes Agent for AI Ultra                        window
+
+Ideogram gives away its        Dec 9             Before    Missed last week
+editing model                                    window
+
+OpenAI water and power per     Dec 9             Before    Missed last week
+ChatGPT question                                 window
+
+Nano Banana 3                  Dec 8             Already   Last week, closing
+                                                 covered   segment
+
+Gemini Notebook turns notes    Dec 8             Before    Missed last week
+into comics                                      window
+
+Canva Cora                     Dec 8             Before    Missed last week
+                                                 window
+
+Alibaba HappyWan, 45-second    Dec 7             Before    Missed last week
+video (“Black Falcon”)                           window
+
+Monid free Reddit, TikTok,     Dec 7             Before    Missed last week
+YouTube API for agents                           window
+
+Pomelli promo videos           Dec 7             Before    Missed last week
+                                                 window
+
+Gavin Weinberg quits           Announced Dec 7   Before    Missed last week
+Anthropic, joins Encode                          window
+
+Dario Amodei’s “I strongly     Dec 7             Before    Missed last week
+disagree” post                                   window
+
+ChatGPT Pro “$100 to $20”      Dec 5–8           Before    Missed last week
+posts                                            window
+
+
+
+                                                                                21 / 25
+ Transcript item                  Actual date           Verdict       Where it is
+
+ Antigravity swarm in the cloud   Dec 5                 Before        Missed last week
+                                                        window
+
+ Two AIs found holes in           Dec 5                 Before        Last week, story 2
+ encryption, Anthropic and                              window        (cut from final)
+ OpenAI go to the government
+
+ Meta Muse Charm $299             On sale Dec 1,        Before        Missed last week
+                                  stores Dec 3          window
+
+ Pillowfort tutorial (Google      Launched Dec 3        Before        Missed last week
+ Labs)                                                  window
+
+
+Two transcript details were off: Andon Labs gave the models $15,000 in total ($1,000 per
+business), and Claude’s revenue was about $698 with a loss of about $203 per business,
+not a $700 profit. GPT “won” only because it lost the least.
+
+
+Quick hits (15–20 seconds each)
+Firecrawl puts job search inside ChatGPT and Claude — Dec 10. Paste your resume and it
+matches you against 7.5 million+ open roles, finds the best-paying jobs for your location
+and skills, and looks up hiring managers among 250 million+ people; you add the Firecrawl
+plugin in ChatGPT or the connector in Claude (Firecrawl changelog, Firecrawl blog). It
+charges per call in Firecrawl credits (Apidog).
+
+Anthropic asked 490,074 Claude users what they want — Dec 10. The Anthropic
+Institute interviewed users in 180 countries with an AI interviewer; 215,038 of them, about
+44%, raised worries about relying on AI too much without being asked (Crypto Briefing,
+Let’s Data Science). The top request to Anthropic was to develop AI more safely, at 32%
+(TechCrunch).
+
+Anthropic joins the Nasdaq-100 — announced Dec 11. Nasdaq’s annual reshuffle adds
+Anthropic before the market opens on Dec 21, about a month after its IPO (DEV digest;
+single source, check Nasdaq’s list before recording).
+
+Anthropic signs a $709.5 million Sydney data centre lease — Dec 15. A 15-year lease with
+Macquarie Technology, whose shares jumped (Reuters, via Slicast).
+
+
+
+
+                                                                                           22 / 25
+ChatGPT Pro “price cut” was a one-month offer. Viral posts said Pro dropped from $100
+to $20; a Community Note on X says it was a one-month promo for some accounts that
+renews at $100, and OpenAI’s pages still list $100 (X, DigiAlps). This started Dec 5–8, so it’s
+a correction rather than new news.
+
+Also on Dec 15–16 (single digest sources, check before using): Google launched Lyria 4,
+which edits existing songs (AI Affairs); Nvidia reportedly paused shipments of four
+export-compliant AI chips to China (AI eNews); Meta’s Muse got a Windows app (AI
+Universe Journal).
+
+
+Missed last week (Dec 1–9): verified, use only if you want them
+These transcript items are real but happened before Dec 10, and last week’s edition didn’t
+cover them. Each line is checked against the source.
+
+
+ Date       Item                                   Checked facts
+
+ Dec 9      Gemini in other AI agents for AI       30-day pilot to Jan 9, 2027: personal AI
+            Ultra                                  Ultra subscribers can use Gemini 4 in
+                                                   Amp, fx (Vercel), Hermes Agent, omp,
+                                                   OpenClaw, OpenCode and Pi with no API
+                                                   key (Let’s Data Science)
+
+ Dec 9      Ideogram 4.6 Dev, open weights         9.3B-parameter image editing model;
+                                                   quantized versions fit a 24 GB GPU; non-
+                                                   commercial licence for the weights (Digg)
+
+ Dec 9      OpenAI’s water and power numbers       Median ChatGPT/Codex query: 0.33 Wh
+                                                   (about 15 s of TV) and 0.002 mL of on-site
+                                                   water (a sesame seed); the average is 2.9
+                                                   Wh; excludes training (NewsBytes, Mad
+                                                   Robot)
+
+ Dec 8      Gemini Notebook comics                 New Comic option in Studio, drawn by
+                                                   Nano Banana 3; choose style, language,
+                                                   format, length; Pro and Ultra first, free
+                                                   users later (Android Authority)
+
+
+
+
+                                                                                                23 / 25
+Date      Item                                  Checked facts
+
+Dec 8     Canva Cora                            One AI agent replacing a dozen; Canva
+                                                says 90% cheaper to run than its April AI
+                                                2.0; after cutting 1,271 roles (22%) in
+                                                November (Newsy Today, Forbes
+                                                Australia)
+
+Dec 7     Alibaba HappyWan                      Up to 45 s of 1080p video with sound in
+                                                one pass, up to 70 references; was #1 on
+                                                Higgsfield Arena as “Black Falcon”; from
+                                                $0.05 per second (Yotta Labs, Higgsfield
+                                                Guides)
+
+Dec 7     Monid Free Social API                 Agents can search Reddit, TikTok and
+                                                YouTube free with one key; 50 calls an
+                                                hour, 200 a day (Runtime Wire)
+
+Dec 7     Pomelli promo videos                  Google Labs: photo promos, highlight
+                                                reels from phone clips, motion images;
+                                                free, English, 18+ (Google blog)
+
+Dec 7     Gavin Weinberg leaves Anthropic       Says Claude led under 1% of Anthropic’s
+          for Encode                            AI R&D in February and over a quarter by
+                                                August; donating all his equity
+                                                (Washington Post, AI Brief)
+
+Dec 7     Amodei’s “I strongly disagree” post   Reply to LawAI’s Charlie Bullock;
+                                                Anthropic will back five things: risk
+                                                assessments, mandatory testing and
+                                                auditing, embedded evaluators, a waiting
+                                                period to slow AI improving itself, and
+                                                safety-based blocking (On The Wire)
+
+~Dec 5–   Andon Labs: AI runs 15 businesses     Claude, GPT and Gemini each ran five
+7                                               businesses with $1,000 each for 77 hours;
+                                                all 15 lost money; Claude made 11 of 12
+                                                sales; GPT ranked first by losing least; 2 of
+                                                15 targeted funerals (Dealroom)
+
+Dec 5     Antigravity cloud swarm               /swarm runs a team of cloud agents;
+                                                scheduled automations keep running with
+                                                your laptop closed (9to5Google)
+
+
+
+
+                                                                                            24 / 25
+ Date      Item                                Checked facts
+
+ Dec 3     Google Labs Pillowfort              Builds 2D and 3D games from text,
+                                               sketches or remixes on Gemini 4; free; 18+
+                                               in seven countries including India
+                                               (Chrome Geek)
+
+ Dec 1–3   Meta Muse Charm                     $299 pocket device for Muse with 12
+                                               months of Verizon 5G; US only (CNBC)
+
+
+
+
+Sources
+Reference: the weekly AI news YouTube transcript you supplied (Dec 16). Web sources by
+story:
+
+   Meta brain decoder: OfficeChai, HOL, AI Weekly, The Rundown, Digg, NewsBytes
+   Outages: Petri, Verdict, Beinsure, Metir AI, The Tech Hacker, TVC News, Yahoo Tech,
+   GV Wire
+   GPT-6.3 Astra: OpenAI, Yahoo Finance, Intelligence Beat, AI Acumen
+   Skydive: TechCrunch, MacRumors, 9to5Mac, Reuters via Investing.com
+   OpenAI maths papers: Mad Robot, MLQ, Uni-Sine, Runtime Wire
+   Free Gemini agent: Quartz, Technology.org, Ultrathink
+   Anthropic week: Digg, Darrel Wilson, TechRadar, Claude changelog, TNW on Auto,
+   MLQ on 43,000 agents
+   TIME Person of the Year: ABC7, Deccan Chronicle, TNW
+   Russian recruitment scheme: LBC, Pravda, Technology.org, Inquisitr
+   Glasses and Telepath: Tech-ish, NewsLantern, Tech Times, Digital Trends, Telepath
+   FAQ
+   Gemini Titanium: Google DeepMind on X, Neowin, OODA Loop, Wiz, CellCog
+   Gemini 4 quantum and science: OfficeChai, Let’s Data Science, Ground Truth, AGI
+   Hunt
+
+
+
+
+                                                                                         25 / 25
+

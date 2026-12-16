@@ -29,7 +29,8 @@ For every candidate item, fill in one row:
 - **9–11 segments.** That is 3–5 hero items, 3–5 standard and 2–4 quick.
 - **Hero 100–125 s** (≈290–360 words) · **standard 75–90 s** (≈220–260) · **quick 40–60 s** (≈120–170).
 - Hook 60–75 s · intro 10–25 s · mid-video CTA 15–25 s · outro 25–40 s.
-- Body 13–18 min. A demo or tutorial (optional, newest format) adds 2–4 min at the end.
+- Body 13–18 min. Demos and tutorials are written by the team, never by us (team decision,
+  2026-12-16), and sit outside this budget.
 - Words = seconds × 175 ÷ 60. Write the word budget per section in the script header.
 
 ## 3. Running order (P03)
@@ -42,7 +43,8 @@ For every candidate item, fill in one row:
 5. **Alternate tension and calm** (P23): never two alarm items back to back. Put one fear or
    unease peak after the midpoint.
 6. **Mid-video CTA** after item 3–6 (P08).
-7. **Closer**: good news, a breakthrough, or a useful tool, then the demo if there is one.
+7. **Closer**: good news, a breakthrough, or a useful tool. (If the team has a demo that week, it
+   follows the closer; leave a `[DEMO: team writes this part]` line.)
 8. Use 1–2 **cause chains** (item B happened because of item A) to bridge without a number.
 
 ## 4. Beat sheet per item (P05)
@@ -70,6 +72,7 @@ For every candidate item, fill in one row:
 - **Callbacks:** at least one "ఇందాక చెప్పిన కదా…" within the episode, and one "last week / last
   video లో చూసుకున్నాం…" to an earlier episode, if the research links to it.
 - **Micro-reveals:** 1–2 "twist ఏంటి అంటే" or self-answered yes/no ("ఆగిండా Elon Musk ఆగలేదు.").
-- **Demo:** promise it in the hook, re-promise it mid-video, deliver it last.
+- **Demo:** only when the user says there is one: promise it in the hook, re-promise it
+  mid-video; the team writes the demo itself.
 - **Late-breaking news** after the script is locked goes in as a live insert: "so guys video
   మొత్తం edit అయిపోయినాక ఇంకో news వచ్చింది, అందుకే ఇది edit లేకుండా పెడుతున్న."

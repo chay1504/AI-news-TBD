@@ -35,27 +35,31 @@ Pick the thesis → 3 titles → 3 thumbnail texts → hook → intro.
 ## 4. Body (`tbd-explainer-craft` + `tbd-emotion-tonality` + `tbd-transitions-pacing`)
 Write each item from its beat sheet: definitions and examples from explainer-craft,
 emotion and hype level from emotion-tonality, bridges and rhythm from transitions-pacing.
-Place the mid-video subscribe ask after item 3–6 (`tbd-outro-cta`). If the research has a tool
-the team can demo, end the body with the demo and promise it in the hook.
+Place the mid-video subscribe ask after item 3–6 (`tbd-outro-cta`).
+**No demo or tutorial in the script** (team decision, 2026-12-16): demos happen only some weeks and
+the team writes them. Only if the user says this week has one, add his demo promise to the hook
+and a single `[DEMO: team writes this part]` line before the outro.
 
 ## 5. Outro (`skills/tbd-outro-cta/SKILL.md`)
 
 ## 6. Language passes
-- Write the **Telugu script** first with `skills/tbd-telugu-script/SKILL.md`. It is the
-  native voice, and the analysis is based on it.
-- Then write the **English script** from the Telugu one with `skills/tbd-english-script/SKILL.md`.
-- If the user asks for Roman Telugu, use the `roman` option.
+- Write the **Telugu script** first with `skills/tbd-telugu-script/SKILL.md`, **all in English
+  letters** (team decision). It is the native voice and the one he records.
+- Then write the **English reference copy** from the Telugu one with
+  `skills/tbd-english-script/SKILL.md`: same sections and facts, for the team to check.
 
 ## 7. QA (`skills/tbd-script-qa/SKILL.md`)
-Run the scorecard on both scripts. Fix every item below threshold before delivering.
-Add the scorecard summary to the deliverable.
+Run `python3 tools/script_stats.py scripts/<folder>/te.md`, then the scorecard on the Telugu
+script. Check the English copy for 1:1 parity (sections, facts, `[CHECK]`s). Fix every item below
+threshold before delivering. Add the scorecard summary to `notes.md`.
 
 ## 8. Deliver
 Write to `scripts/YYYY-MM-DD-week-NN/` using `scripts/TEMPLATE.md`:
-- `te.md`: Telugu script
-- `en.md`: English script
-- `notes.md`: running order, titles, thumbnail texts, `[CHECK]` list, QA scorecard,
-  estimated runtime
+- `te.md`: Telugu script (English letters)
+- `en.md`: English reference copy
+- `notes.md`: running order, titles, thumbnail texts, `[CHECK]` list, open loops, what was
+  left out of the research and why, QA scorecard, estimated runtime
+- Leave the upload slot as `[TEAM: upload day + time]`; the team fills it.
 
 In chat, reply with the running order, the 3 title options, the `[CHECK]` list and the file
 paths. Don't paste both full scripts into chat unless asked.

@@ -14,7 +14,7 @@ lines, sign-offs. Real examples: EP03 [14:16]–end, EP06 [07:57] and [27:30]–
 | Subscribe, main ask | **mid-video**, after item 3–6, 15–25 s, said fast | EP03, EP05a, EP05b, EP06 |
 | Subscribe, one-second ask | intro (optional) | EP02, EP04, EP05a |
 | Comment question | after the most debatable item, or in the outro | 7/7 |
-| Schedule (Friday evening) | outro | 5/7 |
+| Schedule line (team fills the slot) | outro | 5/7 |
 | Sign-off | last line, verbatim | 6/7 |
 
 ## 1. Mid-video subscribe ask (template, Telugu)
@@ -41,14 +41,19 @@ A generic "comment below" doesn't count.
    - "ఈ week మొత్తం చూసుకుంటే నాకైతే ఏం గుర్తు చేయాలనిపించింది అంటే <lesson>…"
    - "so మొత్తానికి week news చూసుకుంటే AI అనేది <trend> అన్నమాట."
    - "నేనేమనుకుంటున్నా అంటే <prediction> … right అయితదో wrong అయితదో చూద్దాం."
-3. **Schedule:** "next week ఏం జరుగుతదో మనకి తెలియదు, but కచ్చితంగా Friday evening 6:30 కి మన channel
-   లో ఒక video పడతది." Use the team's real slot if it has changed.
+3. **Schedule:** keep his line, but leave the slot for the team (team decision, 2026-12-16: the team
+   writes the upload day and time itself):
+   "next week em jaruguthado manaki teliyadu, but kachithanga [TEAM: upload day + time] ki mana
+   channel lo oka video padathadi." (EP06 said "Friday evening 6:30"; never fill it in yourself.)
 4. **Sign-off, verbatim:** "thank you so much for watching, signing off, Tech Boy Deepak."
+
+Scripts are written in English letters (see `tbd-telugu-script`); the Telugu-letter lines in
+this file are his words as transcribed, to be written out in Roman.
 
 ## Checks
 - [ ] The mid-video ask is in, between items 3 and 6, under 25 s.
 - [ ] Exactly one specific comment question per episode (two at most).
 - [ ] No recap list in the outro; one takeaway only.
 - [ ] The outro is 25–40 s (≈75–115 words).
-- [ ] The sign-off is verbatim.
+- [ ] The sign-off is verbatim, and the upload slot is left as `[TEAM: upload day + time]`.
 - [ ] No promises (subscriber goals, giveaways, links) the team hasn't confirmed.

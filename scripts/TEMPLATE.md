@@ -1,52 +1,53 @@
-# AI Updates Week-NN — <Telugu | English> script
+# AI Updates Week-NN: <Telugu script (all in English letters) | English script (reference copy for the team)>
 
-Date: YYYY-MM-DD · Target runtime: mm:ss · Words: ____ · Estimated runtime: mm:ss (words ÷ 175 Telugu / 165 English)
+Date: YYYY-MM-DD · Covers <dates> · Target runtime: mm:ss · Words: ____ · Estimated runtime: mm:ss (Telugu words ÷ 175; run `tools/script_stats.py`)
 Title: AI is <state> <‼️|🚨> | AI Updates Week-NN
-Research: `research/YYYY-MM-DD-week-NN.md`
+Research: `research/YYYY-MM-DD-week-NN.<md|pdf>`
 
 ---
 
-## HOOK (0:00–~1:10) · shock/wonder · 6–9 teasers · ~160–220 words
-<teaser 1: reported shock (-అంట) or "అసలు … ఏంటి?">
+## HOOK (0:00–~1:05) · shock/wonder · 6–9 teasers · ~130–190 words
+<teaser 1: reported shock (-anta) or "asalu … enti?">
 (sting)
 <teaser 2>
 [CLIP: … (optional, 3–10 s)]
 …
-<closer: "ఇదంతా just one week లోనే జరిగింది…" or a demo promise>
-ఇక మొదలెడదామా? let's go.
+<closer: "idantha just one week lone jarigindi. nenu kuda aashcharyapoyina.">
+ika modaledadama? let's go.
 
 ## INTRO · 10–25 s · ~30–70 words
 welcome back to AI news featuring Tech Boy Deepak.
 <one FOMO or "interesting" line>
 
-## NEWS 1 — <Company>: <what> · HERO · emotion: … · ~110 s / ~320 words
+## NEWS 1: <Company>, <what> · HERO · emotion: … · ~110 s / ~320 words
 [ON SCREEN: …]
-<bridge + headline: "so first news వచ్చేసి…">
+<bridge + headline: "so first news vachesi…">
 <context>
 <what's new>
 <definition>
-<number, restated with "అంటే">
+<number, restated with "ante">
 <example>
 <twist (optional)>
 <his take>
-<"you" line: ఎవరైతే … వాళ్ళకి …>
-<closer: "అదన్నమాట <Company> నుంచి update.">
+<"you" line: evaraithe … unnaro vaallaki …>
+<closer: "adannamata <Company> nunchi update.">
 
-## NEWS 2 — … · STANDARD · ~80 s
+## NEWS 2: … · STANDARD · ~80 s
 
-## NEWS 3 — … · QUICK · ~50 s
+## NEWS 3: … · QUICK · ~50 s
 
 ## MID-VIDEO CTA · 15–25 s (after item 3–6)
-video middle లో interrupt చేస్తున్నందుకు sorry. … please support.
+video middle lo interrupt chesthunnanduku sorry. … please support.
 
 ## NEWS n …
 
-## DEMO (optional) · 2–4 min
+<No demo section. Demos are written by the team. Only if the user says this week has one:
+[DEMO: team writes this part]>
 
 ## OUTRO · 25–40 s · ~75–115 words
-so ఇదన్నమాట ఈ week AI news.
+so idannamata ee week AI news.
 <one takeaway or prediction>
-<Friday evening 6:30 line>
+next week em jaruguthado manaki teliyadu, but kachithanga [TEAM: upload day + time] ki mana channel lo oka video padathadi.
 thank you so much for watching, signing off, Tech Boy Deepak.
 
 ---

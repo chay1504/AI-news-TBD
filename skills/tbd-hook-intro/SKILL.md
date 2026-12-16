@@ -40,7 +40,8 @@ usually not spoken; the hook delivers the title's *mood*.
    - **Closer**, one of:
      - astonishment: "ఇదంతా just one week లోనే జరిగింది నేను కూడా ఆశ్చర్య పోయిన." /
        "ఒక్కొక్క update చూస్తుంటే మనం 2026 లో ఉన్నామా 2050 లో ఉన్నామా అర్థం అయితలేదు నాకు."
-     - demo promise: "video last లో <tool> ఎలా work చేస్తదో tutorial కూడా చూపిస్తా. అస్సలు miss అవ్వకండి."
+     - demo promise, only if the team says this week has a demo: "video last lo <tool> ela work
+       chesthado tutorial kuda chupistha. assalu miss avvakandi."
    - **Rally**: "ఇక మొదలెడదామా? let's go." or "వీటన్నిటి గురించి తెలుసుకుందాం, let's dive into the video."
    - No అన్నమాట in the hook. No greeting before line 1, except the optional "welcome to AI news
      week N" form (EP04, EP05a).
