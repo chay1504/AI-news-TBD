@@ -3,9 +3,9 @@
 Research: `research/2026-12-16-week-11.pdf` (your doc, "Week 11"). Scripts: `te.md` (Telugu, all in
 English letters, the one to shoot) · `en.md` (English reference copy for the team).
 
-**Week number:** your research doc says Week 11 because it counts calendar weeks. The YouTube titles
-count episodes, and the last upload was "AI Updates Week-06" (the Dec 3–10 edition the doc calls
-"last week"). So the title says **Week-07**. If you want Week-11 on YouTube, change only the title line.
+**Week number (decided):** the title says **Week-07** because YouTube titles count episodes and the
+last upload was "AI Updates Week-06". Your research doc says Week 11 because it counts calendar
+weeks; the folder names follow the doc.
 
 ## Running order (≈18:00 at 175 words per minute: 3,150 words, plus ~15 s of stings)
 | # | Segment | Size | Target | Emotion |

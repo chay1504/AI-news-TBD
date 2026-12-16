@@ -18,7 +18,10 @@ lives in the details.
 
 ## 1. Intake
 - Save the research dump as is to `research/YYYY-MM-DD-week-NN.md`, with no edits.
-- Work out the week number: the last `scripts/` folder + 1, or ask if unclear.
+- Work out the week number (team decision, 2026-12-16): **the title counts episodes**, i.e. the
+  last episode's title number + 1 (Dec 10–16, 2026 was "AI Updates Week-07"). The research doc
+  counts calendar weeks (that one was "Week 11"); the `research/` and `scripts/` folder names
+  follow the research doc's number. Don't ask again unless an episode is skipped or doubled.
 - List every distinct news item. Note the source and date for each when the dump gives them.
 - **Fact rule:** the script may only state facts that are in the research dump. Anything
   missing (a date, a number, availability in India, pricing) becomes `[CHECK: …]` in the
