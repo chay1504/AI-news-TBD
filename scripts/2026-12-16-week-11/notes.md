@@ -97,3 +97,14 @@ Callbacks: last week's Riemann story (NEWS 5), last week's Minis (NEWS 7), "titl
 Counts: English 42% · annamata 2.5/min · "ante" self-Q&A 3.1/min (includes restatements) · kada 0.9/min ·
 hearsay -anta 21 · est. runtime 18:00.
 English copy (`en.md`): sections match te.md one to one; same facts, numbers, hedges and `[CHECK]`s.
+
+## After the shoot (2026-12-18)
+He rewrote this script before shooting and sent the version he read: `shot.pdf`, transcribed word
+for word in `shot.md`. `te.md` and `en.md` stay as sent, as the record.
+- **Convergence:** 60% of his words were built on ours (20% kept, 40% edited); 40% are his own.
+- **What changed and why:** `analysis/feedback/2026-12-16-week-11.md`. The rules learned (L01–L18)
+  are in `analysis/feedback/README.md` and in the skills.
+- **Open loop for next week:** his viewer challenge after GPT-6.3 Astra: "maaku oka crazy task
+  ivvandi GPT 6.3 astra lo try chesi next week ai news lo cheptam". Next week's script needs
+  `[ADD: best viewer task + result]`.
+- **Demo:** this week had one (Skydive, at the end of the video), written by the team.

@@ -10,6 +10,15 @@ the series' own transcripts.
 2. It pulls in the other skills in order. The deliverable goes to
    `scripts/YYYY-MM-DD-week-NN/te.md`, `en.md` and `notes.md`.
 3. Hard rule: **only facts from the research dump.** Gaps become `[CHECK: …]`. Never fill AI news from memory.
+   Where he usually adds his own knowledge (his own tests, viral experiments, India launches), leave an
+   `[ADD: …]` slot for him instead.
+
+## When the user sends the script he actually shot (his rewrite) → do this
+1. Load `skills/tbd-feedback-loop/SKILL.md` and follow it: save it as `scripts/<week>/shot.*` and a
+   word-for-word `shot.md`, compare it with our `te.md` (`tools/compare_shot.py`), log what changed in
+   `analysis/feedback/`, and update the skills.
+2. Rules learned from his edits live in `analysis/feedback/README.md` (L01–). For the written script
+   they win over older rules. He will send one after every video for a few weeks.
 
 ## Skill index
 | # | Skill | Path | Use it for | DNA params |
@@ -27,6 +36,7 @@ the series' own transcripts.
 | 10 | Script QA | `skills/tbd-script-qa/SKILL.md` | 28-point scorecard against the DNA, plus a sounds-like-him test | all |
 | 11 | Transcript ingest | `skills/tbd-transcript-ingest/SKILL.md` | Fetch or paste, clean and segment transcripts | — |
 | 12 | Style analysis | `skills/tbd-style-analysis/SKILL.md` | Method to extract or refresh the DNA from transcripts | all |
+| 13 | **Feedback loop** | `skills/tbd-feedback-loop/SKILL.md` | After each shoot: compare his shot script with ours, log it, turn repeat edits into skill rules | all |
 
 `.claude/skills` is a link to `skills/`, so Claude Code also picks these up as project skills (e.g. `/tbd-research-to-script`).
 
@@ -51,14 +61,16 @@ the series' own transcripts.
 | `analysis/glossary.md` | How each AI term was explained on air |
 | `analysis/cross-video-synthesis.md` | Parameter-by-parameter patterns across episodes |
 | `research/` | Weekly research dumps (input; PDFs are kept with a `.txt` copy) |
-| `scripts/` | Weekly script output (`TEMPLATE.md` to copy) |
+| `scripts/` | Weekly script output (`TEMPLATE.md` to copy); after the shoot, `shot.pdf` + `shot.md` (his rewrite, word for word) |
+| `analysis/feedback/` | One file per shot script (what he changed and why) + `README.md`, the rules ledger and convergence table |
 | `tools/fetch_transcripts.py` | Import transcripts: YouTube json3 captions, pasted text, or a direct fetch |
 | `tools/restore_english.py` | Rebuild the reading copies from raw captions with the word map |
 | `tools/transcript_stats.py` | Measure WPM, pace, pauses, code-mix, section timings and recurring phrases |
-| `tools/script_stats.py` | Measure a Roman Tenglish script: words, runtime, English share, annamata, kada, forbidden forms |
+| `tools/script_stats.py` | Measure a Roman Tenglish script: words, English share, numbers, annamata, kadha, first person, forbidden forms, spelling drift from his own |
+| `tools/compare_shot.py` | Compare our `te.md` with his `shot.md`: kept / edited / new share, what he drew on, his new lines |
 | `tools/roman_english_words.txt` | Extra English words for `script_stats.py` (add any it misses) |
 
-## Current status (2026-12-16)
+## Current status (2026-12-18)
 - ✅ All 7 episode transcripts are in `transcripts/` (timestamped, Telugu with English words in
   English letters, section markers filled).
 - ✅ Every episode is analysed on all 30 parameters (`analysis/per-video/`), merged in
@@ -70,10 +82,19 @@ the series' own transcripts.
   episode" section of `skills/tbd-style-analysis/SKILL.md`.
 - First weekly scripts: `scripts/2026-12-16-week-11/` (Dec 10–16 research; titled Week-07
   because YouTube titles count episodes, while the research doc counts calendar weeks).
+- ✅ First feedback loop done (2026-12-18): his shot script for Week-07 is in
+  `scripts/2026-12-16-week-11/shot.md`. **60%** of his words were built on ours (20% kept, 40%
+  edited). 18 trial rules (L01–L18) went into the skills: his Roman spellings, annamata only at
+  closers, a ≈1,700–2,200-word written body, Telugu-cinema examples, no spoken benchmark %,
+  `[ADD]` slots for his own tests and finds, the viewer challenge, and his running order. See
+  `analysis/feedback/`.
 
 ## Team preferences (decided 2026-12-16)
-- **Telugu script: everything in English letters** (Roman Tenglish), with the house spellings in
-  `skills/tbd-telugu-script/SKILL.md`. No Telugu letters in `te.md`.
+- **Telugu script: everything in English letters** (Roman Tenglish), in **his own spellings**
+  (occhindi, aindi, chestadi, kadha, ardham; table in `skills/tbd-telugu-script/SKILL.md`, learned
+  from his shot script 2026-12-18). No Telugu letters in `te.md`.
+- **Human in the loop:** he rewrites each script in his own words before shooting and sends the
+  shot version afterwards. Each one goes through `tbd-feedback-loop`.
 - **English script: a reference copy for the team**, section by section with the Telugu, to
   check content and facts. It is not performed.
 - **Upload time:** the team writes it. Scripts leave `[TEAM: upload day + time]` in the outro.

@@ -30,6 +30,18 @@ English script is a reference copy for the team; the upload slot is left as
 `[TEAM: upload day + time]`; demos are written by the team, never scripted. The findings below
 are unchanged: they describe what he does on camera.
 
+**Human edits (from 2026-12-18):** after each shoot he sends the script he actually read, his
+rewrite of ours. `skills/tbd-feedback-loop/SKILL.md` compares it with what we sent, and
+`analysis/feedback/README.md` keeps the rules learned (L01–) and the convergence number.
+**This file describes how he speaks; the ledger describes how he writes the page he reads.**
+Where they differ, follow the ledger for the written script. Week-07 differences:
+- he writes annamata only at item closers (0.2/min written against 2.6/min spoken);
+- his written body is ≈1,700 words, and he expands it on camera;
+- he uses his own Roman spellings (occhindi, chestadi, kadha);
+- he writes more first person;
+- he picks Telugu-cinema examples.
+The numbers below stay as measured.
+
 **The newer episodes win.** The format changed between EP01 (a launch episode) and EP06.
 Where they disagree, follow EP04–EP06, and treat EP01-only habits as history.
 
@@ -61,7 +73,7 @@ Confidence: C1–C3
 | Hook (s) | 22 | 63 | 55 | 82 | 61 | 65 | 80 | **55–80 s** |
 | Intro (s) | 41 | 28 | 6 | 15 | 8 (+17 CTA) | 15 spoken | 10 (+47 graphic) | **10–25 s** |
 | Outro (s) | 32 | 56 | 50 | 29 | 29 | 28 | 22 | **25–40 s** |
-| అన్నమాట (incl. fused "-న్నమాట") | 29 | 37 | 39 | 41 | 54 | 49 | 75 | **≈2.6 per minute** |
+| అన్నమాట (incl. fused "-న్నమాట") | 29 | 37 | 39 | 41 | 54 | 49 | 75 | **≈2.6 per minute** spoken (written script: closers only, L02) |
 
 ---
 
@@ -714,3 +726,10 @@ Confidence: C3
     "AI మీ control లో ఉండాలి."
 13. **Never:** "hey guys/bro" narration, coastal చేశారు/ఉంటుంది, insane/next level/amazing, a recap
     of all items, a fact not in the research.
+14. **On the page he reads** (his shot scripts, `analysis/feedback/README.md`):
+    - his Roman spellings ("Second update occhesi…", "aindi", "chestadi", "kadha", "ardham");
+    - `UPDATE n` labels, a ≈1,700–2,200-word body;
+    - annamata only at closers ("Adanamaata ee <X>..");
+    - Telugu-cinema and office examples;
+    - human-scale numbers, one hedge line;
+    - room (`[ADD]`) for what he tried himself.

@@ -271,10 +271,76 @@ _He voices the viewer, a company or the AI in the first person, then answers._
 - `నా prediction right అయితదో wrong అయితదో may be తర్వాత చూద్దాం but this is my thing` · `naa prediction right ayithadho wrong ayithadho may be tharvaatha choodhdhaam but this is my thing` · whether I'm right or wrong, we'll see later, but this is my take · ×1 · EP05a · e.g. [EP05a 18:45] “…నా prediction right అయితదో wrong అయితదో may be తర్వాత చూద్దాం but this is…”
 - `next week ఏం జరుగుతదో మళ్ళీ మనకి తెలియదు but …` · `next week em jaruguthadho malli manaki theliyadhu but …` · we don't know what next week brings, but… · ×1 · EP06 · e.g. [EP06 27:37] “…next week ఏం జరుగుతదో మళ్ళీ మనకి తెలియదు but కచ్చితంగా Friday…”
 
+## Written forms from his shot scripts (how he types them)
+Not from transcripts: these are lines as **he typed them** in the script he shot (his rewrite of ours),
+in his own Roman spelling. Format: `as typed` · meaning · ×count · source. Use these forms in `te.md`.
+Source key: `Wk-07 U4` = `scripts/2026-12-16-week-11/shot.md`, UPDATE 4. Ledger: `analysis/feedback/README.md`.
+
+**Openers and bridges**
+- `<Company> nunchi occhina biggest Updates rendu unnai.` · <Company> has two big updates · ×1 · Wk-07 U1
+- `1st update … / Second update occhesi … / 6th update <Company> nunchi …` · numbered openers, deep into the list · ×3 · Wk-07 U1, U2, U6
+- `Idi kuda <Company> nunche .. idi kuda one of the best updates of the year ..` · this one's also from <Company> · ×1 · Wk-07 U5
+- `Inka <Company> nunchi konni updates unnai ..` · <Company> has a few more · ×1 · Wk-07 U7
+- `<Company> nunchi inkoka update occhesi …` · another one from <Company> · ×1 · Wk-07 U9
+- `Maths lo Open Ai vallu aite , science lo Google vallu pedda win tiskocchinaru.` · contrast bridge (ours, kept) · ×1 · Wk-07 U8
+- `Second one occhesi <X> ani okati occhindi ..` · the second feature is… · ×1 · Wk-07 U4
+
+**Closers (the only place he writes annamata)**
+- `Idhi <Company> nunchi occhina first update..` · that was <Company>'s first update · ×1 · Wk-07 U1
+- `Adanamaata ee <X> ..` · that's <X> for you · ×1 · Wk-07 U4
+- `So <Company> nunchi ivana maata ee week updates..` · so those were <Company>'s updates this week · ×1 · Wk-07 U6
+
+**Reactions and register**
+- `1st update nijanga okka roju nannu nidra poniyyaledu` · honestly, this one kept me up a whole night · ×1 · Wk-07 U1
+- `Nen kuda nammaledu but <Company> valle official ga oka video release chesinaru chudandi.` → clip → `Chusinar kadha .. idhi sangathi ..` · I didn't believe it either, but look… see? That's the thing · ×1 · Wk-07 U1
+- `Idi annitikante maza ocche update` · this is the most fun update of all · ×1 · Wk-07 U4
+- `crazy asalu..` / `Idhi best asalu ..` / `nijame asalu` · emphatic asalu · ×3 · Wk-07 U4, U6
+- `chaala ante chaala teliviga marutundi..` · it's getting really, really smart · ×1 · Wk-07 U4
+- `maza occhindi kadha, maza kante andharu … shock ayyi untaru..` · fun, right? More than fun, you're shocked · ×1 · Wk-07 U4
+- `ee year claude occhesi dummu dulipesindi` · Claude absolutely dominated this year (Hyderabadi slang) · ×1 · Wk-07 U6
+- `nijanga models anni adhara kottesinai` · the models really rocked · ×1 · Wk-07 U6
+- `Eesari cybersecurity lo gattigane chesinaru villu .` · they went hard on cybersecurity this time · ×1 · Wk-07 U9
+- `okka second prapancham aagipoinantha pani aindi` · it felt like the world stopped for a second · ×1 · Wk-07 U3
+- `<X> - jagratta ..` · be careful about <X> · ×1 · Wk-07 U10
+
+**Explaining**
+- `<X> andharki telsu kadha … ila oka machine untadi lopalki velli ostam .. adhe..` · familiarity in place of a definition · ×1 · Wk-07 U1
+- `Andharki telsindhe <fact>` · as everyone knows, … · ×1 · Wk-07 U3
+- `Simple ga cheppali ante …` · put simply · ×1 · Wk-07 U5
+- `Ippudu meeru Software developer ankondi ..` · say you're a software developer · ×1 · Wk-07 U5
+- `nene oka cinema chustunna pushpa , some fight scene chusina ..` · Telugu-film example · ×1 · Wk-07 U1
+- `mana ofc lo manager pani iste eroju sagam repu sagam cheddham ani manam ankunte idi emo 24 gantalu kasta padtundi.` · office example · ×1 · Wk-07 U4
+- `Oka 2-3 experiments chepta ..` → `Ivanni <X> capabilities…` · list beat · ×1 · Wk-07 U4
+- `Dhini tag line ee <tagline>. Ante …` · its tagline is… meaning… · ×1 · Wk-07 U5
+
+**First person and the team**
+- `Ee <X> em chestadi ante nen kuda use chesina. … Nen em chesina ante …` · I used it myself; here's what I did · ×1 · Wk-07 U2
+- `memu kuda try chesinam` · we tried it too · ×1 · Wk-07 U4
+- `maaku kuda mundhe occhindi kaani ippudu every one can access <X>.` · we got it early, now everyone can · ×1 · Wk-07 U6
+- `naak telsi …` · as far as I know · ×1 · Wk-07 U6
+
+**Takes and hedges**
+- `Dhini nunchi naakem ardham aindi ante … anpistundi ..` · what I take from this is… I feel · ×2 · Wk-07 U1, U6
+- `Naak em ardham aindi ante …` · what I understood is… · ×1 · Wk-07 U3
+- `claims ostunnai mari nijamo kaado telidu.` · the claims are out; true or not, we don't know · ×1 · Wk-07 U7
+- `Mari official bench marks lo inka idi ee rank lo undo telidu ..` · we don't know yet where it ranks on official benchmarks · ×1 · Wk-07 U9
+- `Mari idi <field> ki main step aitademo ani antunnaru ..` · people say this could be a key step for… · ×1 · Wk-07 U8
+
+**Engagement**
+- `Mee point ento comments lo cheppandi. Lekunte maaku oka crazy task ivvandi <model> lo try chesi next week ai news lo cheptam .` · viewer challenge · ×1 · Wk-07 U4
+- `FREE ga ne istunnaru meeru kuda try cheyyandi and 3 friends ki share cheste meeku <reward> free ga ostai , so share cheskondi mee friends ki kuda.` · pass on the offer · ×1 · Wk-07 U2
+- `Dhini gurinchi nen cheppadam kaana chupiste bauntadi ankunna .. video last lo ee <X> open chesi ela work chestundo chupista..` · demo promise · ×1 · Wk-07 U5
+- `Evar aite <X> interest undo ee field lo ippude Ai use cheyyadam start cheyyandi ..` · you line · ×1 · Wk-07 U9
+
 ## English equivalents (fixed mapping, used by tbd-english-script)
 | Telugu signature phrase | Always rendered in English as |
 |---|---|
 | `అన్నమాట` | Drop it. At most once per item: "…, that's it." / "so yeah." |
+| `Adanamaata ee <X>..` / `ivana maata ee week updates` | "So that's `<X>`." / "So those were this week's updates." |
+| `Chusinar kadha .. idhi sangathi` | "See? That's what it is." |
+| `maza ocche update` / `maza occhindi kadha` | "the most fun update" / "Fun, right?" |
+| `<X> - jagratta` | "Be careful: `<X>`." |
+| `Lekunte maaku oka crazy task ivvandi … next week cheptam` | "Or give us a crazy task to try on it, and we'll tell you how it went next week." |
 | `… కదా` | "…, right?" |
 | `అంటే … (restatement)` | "Meaning, …" / "In other words, …" |
 | `<X> ఏంటి అంటే …` | "What is `<X>`? It's…" / "Here's the thing: …" |

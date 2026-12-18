@@ -15,6 +15,12 @@ separately from the body, 55–80 s and 140–190 words. No "hi" first. It ends 
 line or a demo promise, then a rally ("ఇక మొదలెడదామా? let's go"). The title word itself is
 usually not spoken; the hook delivers the title's *mood*.
 
+**Week-07 shoot (his rewrite):** the doc he read from held only the UPDATE blocks, with no hook,
+intro or CTA. That fits the hook being recorded separately. Keep writing the hook and intro as a
+short block at the top of `te.md`, in his Roman spellings (`tbd-telugu-script`), with the teasers
+in the order of the final running order. Whether he records it as written is an open question in
+`analysis/feedback/README.md`.
+
 ## Order of work
 1. **Pick the week's state** from the ranked list (`tbd-story-architecture`): the one hero story
    that justifies a new "AI is ___" state.
@@ -41,7 +47,7 @@ usually not spoken; the hook delivers the title's *mood*.
      - astonishment: "ఇదంతా just one week లోనే జరిగింది నేను కూడా ఆశ్చర్య పోయిన." /
        "ఒక్కొక్క update చూస్తుంటే మనం 2026 లో ఉన్నామా 2050 లో ఉన్నామా అర్థం అయితలేదు నాకు."
      - demo promise, only if the team says this week has a demo: "video last lo <tool> ela work
-       chesthado tutorial kuda chupistha. assalu miss avvakandi."
+       chestado kuda chupista. asalu miss avvakandi."
    - **Rally**: "ఇక మొదలెడదామా? let's go." or "వీటన్నిటి గురించి తెలుసుకుందాం, let's dive into the video."
    - No అన్నమాట in the hook. No greeting before line 1, except the optional "welcome to AI news
      week N" form (EP04, EP05a).

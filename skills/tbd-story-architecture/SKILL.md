@@ -1,18 +1,20 @@
 ---
 name: tbd-story-architecture
-description: Select, rank, order and time-budget the week's AI news items, and lay out each item's beat structure in Tech Boy Deepak's measured style (DNA P03, P04, P05, P07, P30). Use when turning a research dump into a running order and segment skeletons.
+description: Select, rank, order and size the week's AI news items, and lay out each item's beat structure in Tech Boy Deepak's measured style (DNA P03, P04, P05, P07, P30) and the rules learned from his own shot scripts. Use when turning a research dump into a running order and segment skeletons.
 ---
 
-# Story architecture: selection, order, time budget and beats
+# Story architecture: selection, order, size and beats
 
-Read first: `skills/tbd-style-dna/SKILL.md` → P03, P04, P05, P07, P30. Numbers come from 7
-episodes; see "Numbers at a glance" in that file.
+Read first:
+- `skills/tbd-style-dna/SKILL.md` → P03, P04, P05, P07, P30. The numbers come from 7 episodes; see
+  "Numbers at a glance" there.
+- `analysis/feedback/README.md`, the rules learned from his rewrites (L-numbers below).
 
 ## 1. Triage the research dump
 For every candidate item, fill in one row:
 
-| # | Item (company: what) | Category | Source/date confirmed? | Who is affected (students / IT jobs / India / everyone) | Wow 1–5 | Visual/clip? | Hero / standard / quick |
-|---|---|---|---|---|---|---|---|
+| # | Item (company: what) | Category | Source/date confirmed? | Usable in India now? | Who is affected (students / IT jobs / India / everyone) | Wow 1–5 | Clip or visual? | Hero / standard / quick / heading |
+|---|---|---|---|---|---|---|---|---|
 
 - **Category** (P03): frontier model launch · product/tool you can use · AI safety or rogue-AI
   incident · security breach or hack · money (IPO, valuation, funding, layoffs) · corporate
@@ -22,57 +24,89 @@ For every candidate item, fill in one row:
   Chinese labs. Non-AI tech stories qualify if they are big and touch security or money (EP04
   Binance hack).
 - **Drop** anything with no confirmable source or date. A big unconfirmed story stays only as a
-  labelled rumour (P15: "talk వచ్చింది", "reports ప్రకారం").
-- **Fold** small follow-ups into a parent item ("దాంతో పాటుగా వీళ్ళు X అని ఒకటి launch చేశారు").
+  labelled rumour (P15: "talk occhindi", "reports prakaram").
+- **Drop US-only or not-yet-shipping hardware** (glasses on sale in the US, a clip-on shipping
+  next year) unless it is the week's wow story (L06, Wk-07: he cut both).
+- **Merge look-alikes** (L06). If two items do the same job for the viewer (two personal agents
+  that read your mail), keep the one Indians can use now, or the one he has used. Wk-07: he
+  dropped the free Gemini agent (not in India) for Meta Muse (launched in India, he uses it).
+- **Fold** small follow-ups into a parent item ("dhantho paatu villu X ani okati launch chesinaru").
+- **India launch flag.** If anything launched in India this week, it goes high, next to its
+  company's other story. If the research doesn't say, add a `[CHECK: India availability?]`.
 
-## 2. How many and how big (P04)
-- **9–11 segments.** That is 3–5 hero items, 3–5 standard and 2–4 quick.
-- **Hero 100–125 s** (≈290–360 words) · **standard 75–90 s** (≈220–260) · **quick 40–60 s** (≈120–170).
-- Hook 60–75 s · intro 10–25 s · mid-video CTA 15–25 s · outro 25–40 s.
-- Body 13–18 min. Demos and tutorials are written by the team, never by us (team decision,
-  2026-12-16), and sit outside this budget.
-- Words = seconds × 175 ÷ 60. Write the word budget per section in the script header.
+## 2. How many and how big (P04, L03)
+- **9–11 items.** That is 3–4 hero items, 3–5 standard and 2–4 quick. A warning can be a
+  **heading** item: the facts in 2–4 lines, and he tells the warning in his own words (L16).
+- **Written words, not speaking time, set the size.** He expands on camera with his own reactions,
+  annamatas and repeats, and the demo comes on top. His Week-07 shot script measured:
 
-## 3. Running order (P03)
-1. **Opener**: the most alarming or viral item, the one that hook line 1 is about. Number it:
-   "first news వచ్చేసి…".
-2. **Hero items in the first half.** EP05b put all three hero items first.
-3. **India story** goes 2nd, framed as "మన home" (EP06), or near the end after "ఇప్పటి వరకు మనం
-   America నుంచి వచ్చిన updates విన్నాం…" (EP02).
-4. **Company clusters**: same-company items sit together ("Google నుంచి second update…").
-5. **Alternate tension and calm** (P23): never two alarm items back to back. Put one fear or
-   unease peak after the midpoint.
-6. **Mid-video CTA** after item 3–6 (P08).
-7. **Closer**: good news, a breakthrough, or a useful tool. (If the team has a demo that week, it
-   follows the closer; leave a `[DEMO: team writes this part]` line.)
-8. Use 1–2 **cause chains** (item B happened because of item A) to bridge without a number.
+| Item type | Written words (his) | Examples (Wk-07) |
+|---|---|---|
+| Hero | **250–420** | Astra 418, Anthropic's week 373, Decoder 240 |
+| Standard | **100–160** | Muse 147, outages 115, quantum 112, Titanium 111 |
+| Quick | **70–110** | Maths papers 74, Skydive 99 (its demo carried the rest) |
+| Heading | 5–40 | "Fake jobs - jagratta .. using Ai for Fake job postings" |
+
+- **Written body: ≈1,700–2,200 words.** Our Week-07 draft had 2,858 and he cut it to 1,698.
+- Hook, intro, mid-video CTA and outro sit outside the body (see `tbd-hook-intro`,
+  `tbd-outro-cta`). Demos are written by the team, never by us (team decision, 2026-12-16).
+- Note the written word budget per item in the script header. Spoken runtime ≈ written words ÷
+  175 × his expansion factor. The factor is still unmeasured: send the live video to
+  `tbd-feedback-loop` to measure it.
+
+## 3. Running order (P03, L05)
+His Week-07 order, as he rewrote ours:
+1. **The biggest story's company, as a cluster.** Open with the company line, then its two stories
+   back to back: "Meta nunchi occhina biggest Updates rendu unnai." → decoder → Muse (L04).
+2. **The shared pain** everyone felt this week (an outage, a price change), opened on the
+   audience: "Software developers and professionals andharki ee issue telsu…".
+3. **The fun hero item**, the one with the most "maza" (a frontier model with viral experiments).
+   Then its same-company sibling.
+4. **A company's big week** (awards, IPO, free credits) in the first two-thirds, not held for last.
+5. **Claims and science** (maths papers, quantum): shorter, with hedges, after the middle.
+6. **A security pair to finish:** a security AI model → a scam or safety **warning**
+   ("<X> - jagratta"). That puts the fear peak near the end.
+7. **Demo** (team-written) after the warning, when there is one. It ends the video on something
+   useful, as P23 wants. With no demo, end on the useful item instead.
+- **Mid-video CTA** after item 3–6 (P08).
+- **Never two alarm items back to back**, except the planned security pair.
+- Use 1–2 **meaning bridges** (cause, contrast, callback): "Maths lo Open Ai vallu aite, science
+  lo Google vallu pedda win tiskocchinaru."
 
 ## 4. Beat sheet per item (P05)
 ```
-[NEWS n — <Company>: <what>]  (hero | standard | quick)  target __ s / __ words  · emotion: <P24>
-1. Bridge + headline: "next update వచ్చేసి <Company> నుంచి అన్నమాట. <Company> వాళ్ళు X అని ఒకటి launch చేసినారు."
-2. Context (hero only, 2–4 sentences): "అసలు ఏం జరిగింది అంటే…" / "ఇన్ని రోజులు … కానీ ఇప్పుడు…"
-3. What's new: "X speciality ఏంటి అంటే…" / "X ఏం చేస్తది అంటే…"
-4. Definition (P10): "so basic గా X అంటే ఏంటి అంటే…" or an inline "X అంటే Y"
-5. Number (P14): one number, restated with "అంటే"
-6. Example (P11): "మీరు … అనుకోండి" / human days vs AI hours
-7. Twist (optional): "కానీ twist ఏంటి అంటే…"
-8. His take (P16): "దీని నుంచి నాకేం అర్థమయింది అంటే…" (1–3 sentences)
-9. You line (P12): "ఎవరైతే … ఉన్నారో వాళ్ళకి…" + an action, and whether it reaches India
-10. Closer: "అదన్నమాట <Company> నుంచి update." → next bridge
-[ON SCREEN: …] for B-roll (not narrated) · [CLIP: …] for clips · 1–3 spoken screen cues per episode
+## UPDATE n: <Company>, <what> · hero | standard | quick | heading · ~__ words · emotion: <P24>
+1. Opener: ordinal or cluster line + headline: "Second update occhesi <Company> <Product> launch aindi.."
+2. (hero) Personal hook, only if true: "nijanga okka roju nannu nidra poniyyaledu" → else [ADD: your reaction?]
+3. What it does, for the viewer: "Ee <X> em chestadi ante …" / "Simple ga cheppali ante …"
+4. (hero, when there's an official clip) Clip and react: "Nen kuda nammaledu but … chudandi."
+   [CLIP: …] "Chusinar kadha .. idhi sangathi .."
+5. Context, 1–2 lines: "Inni rojulu … ippudu …" / "<X> andharki telsu kadha …"
+6. Example from his world: "Ippudu meeru <role> ankondi" / a Telugu film / office / bike / phone
+7. Numbers: the 1–3 human-scale ones (no benchmark %; those go [ON SCREEN])
+8. (hero) What people are saying / experiments: [ADD: viral experiments, CEO quip, tagline] or from research
+9. One hedge line if it's a claim: "mari nijamo kaado telidu"
+10. Take: "Dhini nunchi naakem ardham aindi ante … anpistundi.."
+11. You line or action: "Evar aite … interest undo …" / "meeru kuda try cheyyandi" / offer to share
+12. Closer: "Adanamaata ee <X>.." / "Idhi <Company> nunchi occhina first update.."
 ```
-- **Standard items** drop the twist and shorten the context.
-- **Quick items:** 1 → 3 → one example or definition → 10. No opinion needed.
-- Every hero item ends on his take or a "you" line, never on a bare fact.
+- **Standard:** 1 → 3 → 5 or 6 → 7 → 10 or 11 → 12.
+- **Quick:** 1 → 3 → one number or example → 9 if a claim → 12.
+- **Heading:** a title line plus 2–4 fact lines from the research, ending with "[He tells this one
+  in his own words]".
+- **Hero items** end on his take or a "you" line, never on a bare fact.
+- **Screen cues:** `[ON SCREEN: …]` for B-roll, `[CLIP: …]` for clips. 1–3 spoken screen cues per
+  episode ("chudandi", "chusinar kadha").
 
 ## 5. Retention plan (P07)
-- **Open loops:** each hook teaser is an open loop. List set-up → pay-off times in notes; all must close.
-- **Hold back:** keep one juicy story for the last third.
-- **Callbacks:** at least one "ఇందాక చెప్పిన కదా…" within the episode, and one "last week / last
-  video లో చూసుకున్నాం…" to an earlier episode, if the research links to it.
-- **Micro-reveals:** 1–2 "twist ఏంటి అంటే" or self-answered yes/no ("ఆగిండా Elon Musk ఆగలేదు.").
-- **Demo:** only when the user says there is one: promise it in the hook, re-promise it
-  mid-video; the team writes the demo itself.
-- **Late-breaking news** after the script is locked goes in as a live insert: "so guys video
-  మొత్తం edit అయిపోయినాక ఇంకో news వచ్చింది, అందుకే ఇది edit లేకుండా పెడుతున్న."
+- **Open loops:** each hook teaser is an open loop. List set-up → pay-off in notes; all must close.
+- **Callbacks:**
+  - at least one "Indaka cheppina kadha…" within the episode;
+  - one "Last video lo cheppinattu…" to an earlier episode, when the research links to it;
+  - **last week's viewer challenge** (L14): if last week asked "maaku oka crazy task ivvandi",
+    this week pays it off: `[ADD: best task from the comments + what happened]`.
+- **Micro-reveals:** 1–2 "ee sari shocking enti ante…" / "Inka best part enti ante…".
+- **Demo:** only when the user says there is one. Promise it inside its own item ("video last lo
+  … chupista..", L15). The team writes the demo itself.
+- **Late-breaking news** after the script is locked goes in as a live insert: "so video motham edit
+  aipoinaka inko news occhindi, anduke idi edit lekunda pedutunna."

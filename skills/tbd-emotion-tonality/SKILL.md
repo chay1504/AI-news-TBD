@@ -5,7 +5,9 @@ description: Set the emotional arc, the emotion for each news item, the hype lev
 
 # Emotion and tonality
 
-Read first: `skills/tbd-style-dna/SKILL.md` → P16, P23, P24, P25, P26, P28.
+Read first: `skills/tbd-style-dna/SKILL.md` → P16, P23, P24, P25, P26, P28, and
+`analysis/feedback/README.md` (L05, L13 apply here). Telugu-letter quotes are his spoken words;
+write them in Roman with `tbd-telugu-script`.
 
 ## 1. Plan the arc before writing lines (P23)
 Write one emotion per section in the outline header. The measured shape:
@@ -14,13 +16,20 @@ Write one emotion per section in the outline header. The measured shape:
 - **Body:** alternate tense and calm items. **One fear or unease peak after the midpoint**
   (a rogue-AI test, a safety fight, a scandal). Never two alarm items back to back.
 - **Mid-video CTA:** apologetic warmth ("interrupt చేస్తున్నందుకు sorry").
-- **Last item:** relief, good news, a breakthrough, or a useful tool.
+- **End of the body (L05, Wk-07):** a security pair, a cyber-defence model and then a scam or
+  safety **warning** ("Fake jobs - jagratta"). That puts the fear peak near the end and makes it
+  protective. Then the team's **demo**, when there is one, ends on something useful. With no demo,
+  close on relief, good news, a breakthrough, or a useful tool.
+- **The fun peak sits early:** the hero item with the most "maza" goes 3rd–5th (Wk-07: Astra).
 - **Outro:** warm, grateful, forward-looking.
 
 ## 2. Map each item to its emotion (P24)
 | Category | Emotion | Delivery |
 |---|---|---|
 | Frontier launch, capability leap | awe | "అసలు వినడానికే నాకు ఆశ్చర్యంగా ఉంది" · personal shock |
+| The week's fun model, viral experiments (L13) | **maza**: playful wonder | "Idi annitikante maza ocche update", "crazy asalu..", the experiments list, "maza occhindi kadha, maza kante andharu ee experiemnts vini shock ayyi untaru.." |
+| A company's big week (awards, IPO, free credits) (L13) | pride in an underdog, Hyderabadi praise | "nijame asalu ee year claude occhesi dummu dulipesindi.. claude Opus, fable 5.2 nijanga models anni adhara kottesinai.." |
+| Something he can't believe (L12) | disbelief → proof | "Nen kuda nammaledu but… chudandi." [CLIP] "Chusinar kadha .. idhi sangathi" |
 | Routine launch / leaderboard churn | brisk, bemused, sceptical | "అసలు ఇది running raceఆ"; "internal testing మాత్రమే" |
 | Safety incident, rogue AI | suspense → concern | "sci-fi movie చూసినట్టు ఉంటది"; slow down; end on "ఒకసారి ఆలోచించండి" |
 | Security breach / hack | alarm → protective advice | an imperative to the viewer |
@@ -36,11 +45,14 @@ Write one emotion per section in the outline header. The measured shape:
 ## 3. Calibrate the hype (P25)
 - **The body is calmer than the title.** At most 1 hype word per body item. The hook, the bridges
   and the demo carry the heat.
-- **His words only:** crazy (doubled: "crazy crazy updates"), shock/shocking, interesting, toughest of
-  toughest, biggest, viral, చాలా చాలా, పెద్ద పెద్ద, 100%, అదరగొట్టేసిర్, the emphatic అసలు.
+- **His words only:** crazy (doubled: "crazy crazy updates", or "crazy asalu"), shock/shocking,
+  interesting, toughest of toughest, biggest, best ("Idhi best asalu", "one of the best updates of
+  the year"), viral, maza, chaala chaala, chaala ante chaala, pedda pedda, 100%, adhara kottesinai,
+  dummu dulipesindi, gattigane chesinaru, full happy, kush, the emphatic asalu.
 - **Never:** insane, next level, amazing, awesome, game-changer.
 - **Prefer a personal reaction to an adjective:** "నేనే shock అయిపోయిన", "నేను కూడా ఆశ్చర్య పోయిన",
-  "అరే crazy రా అనిపించేలా ఉంది".
+  "అరే crazy రా అనిపించేలా ఉంది", "1st update nijanga okka roju nannu nidra poniyyaledu", "Nen kuda
+  nammaledu". A reaction he didn't say is an `[ADD: your reaction?]` slot, not a line we invent.
 - **Back every alarm word** with a concrete fact in the same or the next sentence.
 
 ## 4. Humour (P26)

@@ -18,7 +18,7 @@ Read first: the finished `te.md` for the week, and the **English equivalents** t
 |---|---|---|
 | Every section, in the same order, with the same headings as `te.md` | Each Telugu sentence as one English sentence, in the same order | Add, drop or reorder facts, numbers, hedges, opinions or jokes |
 | Every fact, number, date, name and price | Signature phrases with their fixed English equivalents | Word-for-word translationese ("What is it means" ✗) |
-| Every `[CHECK: …]`, `[TEAM: …]`, `[ON SCREEN]`, `[CLIP]`, `(sting)` mark | Telugu tags lightly: annamata → drop it, or "that's it" / "so yeah"; kada → "right?"; -anta → "apparently" / "reportedly" | Formal or corporate tone, "Hello viewers" |
+| Every `[CHECK: …]`, `[ADD: …]`, `[TEAM: …]`, `[ON SCREEN]`, `[CLIP]`, `(sting)` mark, and the `UPDATE n` headings | Telugu tags lightly: annamata → drop it, or "that's it" / "so yeah"; kada → "right?"; -anta → "apparently" / "reportedly" | Formal or corporate tone, "Hello viewers" |
 | The hearsay vs fact distinction (reported claims stay "reportedly") | Regional references as they are (no `[ALT]` swaps needed) | Americanisms ("y'all", "dude") |
 
 - **Voice:** plain spoken Indian English, warm, like him explaining to juniors. Keep the self-Q&A
@@ -38,6 +38,6 @@ Read first: the finished `te.md` for the week, and the **English equivalents** t
 ## Self-check
 - [ ] Do the sections line up 1:1 with the Telugu script, with the same headings?
 - [ ] Is every fact, number, hedge and opinion identical to the Telugu version?
-- [ ] Are all `[CHECK]` and `[TEAM]` marks carried over?
+- [ ] Are all `[CHECK]`, `[ADD]` and `[TEAM]` marks carried over?
 - [ ] Is every signature phrase rendered from the fixed English-equivalents table?
 - [ ] No translationese, and nothing added that isn't in `te.md`.

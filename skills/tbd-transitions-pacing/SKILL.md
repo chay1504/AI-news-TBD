@@ -6,6 +6,8 @@ description: Control the flow of a Weekly AI Updates script, with bridge phrases
 # Transitions, rhythm and pace
 
 Read first: `skills/tbd-style-dna/SKILL.md` → P06, P21, P27. Numbers come from `analysis/stats.md`.
+Rules learned from his own rewrites: `analysis/feedback/README.md` (L02–L04 apply here). The
+Telugu-letter lines below are his spoken words; his **written** forms are in Roman under each list.
 
 ## Bridges (P06)
 **Items 1–3 are numbered:**
@@ -20,7 +22,20 @@ Read first: `skills/tbd-style-dna/SKILL.md` → P06, P21, P27. Numbers come from
 - "దాని తర్వాత <Company> వాళ్ళ నుంచి ఇంకొక update ఏంటి అంటే…"
 - "and <Company> నుంచి second update వచ్చేసి <topic> కి సంబంధించి." (same company)
 
+**His written forms (Week-07 shot script, L04).** He numbers deep into the list and opens with the
+company:
+- cluster opener: "Meta nunchi occhina biggest Updates rendu unnai." → "1st update …" → "Second update
+  occhesi …"
+- same company again: "Idi kuda open ai nunche .. idi kuda one of the best updates of the year .."
+- an ordinal late in the list: "6th update claude nunchi …"
+- a company returning: "Inka Open ai nunchi konni updates unnai .."
+- "Google nunchi inkoka update occhesi …"
+- contrast: "Maths lo Open Ai vallu aite, science lo Google vallu pedda win tiskocchinaru."
+- inside an item, for the second feature: "Second one occhesi <X> ani okati occhindi .."
+
 **Close a story before the bridge:** "అదన్నమాట <Company> నుంచి update." / "so <X> గురించి అయితే ఇంతే."
+Written forms: "Idhi meta nunchi occhina first update..", "Adanamaata ee GPT 6.3 astra ..", "So
+antropic nunchi ivana maata ee week updates.."
 
 **Once or twice per episode, bridge by meaning instead of a number:**
 - by cause: "ఎప్పుడైతే <A> జరిగిందో ఆ తర్వాత immediateగా <B>…"
@@ -39,7 +54,11 @@ Read first: `skills/tbd-style-dna/SKILL.md` → P06, P21, P27. Numbers come from
 - **About 1 in 5 sentences is a fragment** of 5 words or fewer.
 - **Doubling for emphasis:** "crazy crazy", "చాలా చాలా", "పెద్ద పెద్ద", "toughest of toughest".
   At most 1–2 per item.
-- **అన్నమాట** ends about 1 in 6 body sentences, often fused ("launch చేసినారన్నమాట"). Never two in a row.
+- **అన్నమాట** ends about 1 in 6 body sentences **when he speaks** (≈2.6/min), often fused ("launch
+  చేసినారన్నమాట"). **In the written script, put it only at item closers (L02):** his own doc had 2
+  in 1,700 words, both closers. He adds the rest on camera. Writing them in makes the page read
+  unlike him.
+- **`..`** marks a breath pause inside a thought in his doc; use it the same way.
 - **"so"** opens many sentences. "కదా" tags a shared fact about once a minute.
 - **One long breathless advice sentence** per hero item is in character.
 
@@ -50,14 +69,19 @@ Read first: `skills/tbd-style-dna/SKILL.md` → P06, P21, P27. Numbers come from
   - quick items and lists 185–195
   - mid-video CTA 200+
   - empathetic or concept passages ≈165
-- **Runtime estimate** = words ÷ 175. A 16-minute episode ≈ 2,800 words; 20 minutes ≈ 3,500.
+- **Runtime estimate** = words ÷ 175 for *spoken* words. A 16-minute episode ≈ 2,800 spoken words.
+  **The written script is shorter (L03):** he expands it on camera. His Week-07 written body was
+  1,698 words. Size the written body at ≈1,700–2,200 words (`tbd-story-architecture` §2) until
+  the expansion factor is measured from a live video.
 - **Pauses over 1.5 s** happen only at hook cuts and stings. Mark `(sting)` between hook teasers
   and before the first news. Don't write pauses into the body.
 
 ## Density check
-After drafting, estimate the runtime from word count ÷ 175. If it runs more than 10% over
-target, cut in this order:
-1. extra context (P09)
-2. second examples
-3. the lowest-stakes quick item
+After drafting, check the written body against ≈1,700–2,200 words and the per-item sizes in
+`tbd-story-architecture`. If it runs over, cut in this order (this is what he cut in Week-07):
+1. caveat chains: keep one hedge line (L10)
+2. spoken benchmark percentages and speed multipliers: move them `[ON SCREEN]` (L09)
+3. formal definitions the story doesn't need (L08)
+4. extra context (P09) and second examples
+5. US-only or not-yet-shipping items, and look-alike items (L06)
 Never cut the hook, the "you" lines, or the take on a hero item.
